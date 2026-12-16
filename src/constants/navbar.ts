@@ -14,6 +14,11 @@ export const navItems = [
         icon: 'pi pi-chart-scatter',
       },
       {
+        label: 'menu.view.overview',
+        route: '/view/overview',
+        icon: 'pi pi-objects-column',
+      },
+      {
         label: 'menu.view.localization',
         route: '/view/localization/',
         icon: 'pi pi-globe',

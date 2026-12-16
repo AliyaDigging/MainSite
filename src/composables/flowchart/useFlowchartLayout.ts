@@ -98,8 +98,8 @@ function hasMediaLikeField(value: unknown): boolean {
  * Composable to run the layout algorithm on the graph.
  * It uses the `dagre` library to calculate the layout of the nodes and edges.
  */
-export function useFlowchartLayout() {
-  const { findNode } = useVueFlow()
+export function useFlowchartLayout(flowId?: string) {
+  const { findNode } = useVueFlow(flowId)
 
   const graph = ref(new dagre.graphlib.Graph())
 

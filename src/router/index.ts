@@ -16,6 +16,11 @@ const router = createRouter({
       props: true,
     },
     {
+      path: '/view/overview/:sectionId?',
+      name: 'view_overview',
+      component: () => import('../views/ViewOverview.vue'),
+    },
+    {
       path: '/view/localization/:gameId?/:versionId?',
       name: 'view_localization',
       component: () => import('../views/ViewL10n.vue'),

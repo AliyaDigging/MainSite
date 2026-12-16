@@ -5,6 +5,9 @@ import { Background } from '@vue-flow/background'
 import { MiniMap } from '@vue-flow/minimap'
 import { useWindowSize } from '@vueuse/core'
 import { useI18n } from 'vue-i18n'
+import { useRoute } from 'vue-router'
+import Button from 'primevue/button'
+import Message from 'primevue/message'
 
 import { useFlowchartLayout } from '@/composables/flowchart/useFlowchartLayout'
 import {
@@ -16,7 +19,6 @@ import { useFlowchartTheme } from '@/composables/flowchart/useFlowchartTheme'
 import { getGameConfig, getAllNodeTypes } from '../../registry/nodeRegistry'
 import '../../registry/gameConfigs'
 
-import { getJson } from '@/utils/fetch'
 import {
   symbolUseVueFlow,
   symbolFlowchartMetadata_Aliya2Demo,
@@ -76,6 +78,7 @@ const nodeTypes = computed(() => getAllNodeTypes(props.gameId))
 const vueflow = useVueFlow()
 const windowsize = useWindowSize()
 const i18n = useI18n()
+const route = useRoute()
 const vueflowLayout = useFlowchartLayout()
 const { cssNodeBgColor, cssNodeTextColor } = useFlowchartTheme()
 
@@ -85,6 +88,36 @@ const isShowMiniMap = ref(windowsize.width.value > 700)
 const isSearchVisible = ref(false)
 const flowchartSizeTier = ref<FlowchartSizeTier>('small')
 const hasMeasuredLayout = ref(false)
+const canvasReady = ref(false)
+const loadError = ref('')
+const focusError = ref('')
+let loadEpoch = 0
+let focusEpoch = 0
+let disposed = false
+let loadController: AbortController | null = null
+let highlightTimer: ReturnType<typeof setTimeout> | undefined
+const { highlightNode: jumpHighlightNode, clearHighlights: clearJumpHighlights } =
+  useFlowchartHighlight(JUMP_HIGHLIGHT)
+
+const requestedNodeId = computed(() => {
+  if (
+    route.name !== 'view_flowchart' ||
+    route.params.gameId !== props.gameId ||
+    route.params.versionId !== props.versionId ||
+    route.params.flowchartName !== props.flowchartName
+  )
+    return null
+  return typeof route.query.nodeId === 'string' && route.query.nodeId ? route.query.nodeId : null
+})
+
+function debugLog(message: string) {
+  if (route.query.debug === '1') console.info(message)
+}
+
+function resetJumpHighlight() {
+  clearTimeout(highlightTimer)
+  clearJumpHighlights()
+}
 
 const vueflowData = {
   nodes: ref<FlowchartDataNode[]>([]),
@@ -113,12 +146,22 @@ const flowKey = computed(() => store.makeKey(props.gameId, props.versionId, prop
 const isRestoredFromCache = ref(false)
 
 const fileUrl = computed(
-  () => `/data/${props.gameId}/${props.versionId}/flowcharts/vueflow/${props.flowchartName}.json`,
+  () =>
+    import.meta.env.BASE_URL +
+    'data/' +
+    encodeURIComponent(props.gameId) +
+    '/' +
+    encodeURIComponent(props.versionId) +
+    '/flowcharts/vueflow/' +
+    encodeURIComponent(props.flowchartName) +
+    '.json',
 )
 
 async function triggerRelayout() {
+  const epoch = loadEpoch
   await nextTick()
-  if (!isReady.value || vueflowData.nodes.value.length === 0) return
+  if (disposed || epoch !== loadEpoch || !isReady.value || vueflowData.nodes.value.length === 0)
+    return
 
   vueflowData.nodes.value = vueflowLayout.layout(
     vueflowData.nodes.value,
@@ -127,6 +170,7 @@ async function triggerRelayout() {
     { measureDom: true },
   )
   await nextTick()
+  if (disposed || epoch !== loadEpoch) return
   await fitInitialNode()
 }
 
@@ -144,15 +188,16 @@ function preProcessEdges(edges: FlowchartDataEdge[]) {
 }
 
 async function initFlowchart() {
+  const epoch = loadEpoch
   if (isRestoredFromCache.value) {
     isRestoredFromCache.value = false
-    nextTick(async () => {
-      const cached = store.getCachedState(flowKey.value)
-      if (cached?.viewport) {
-        vueflow.setViewport(cached.viewport)
-      }
-      store.setReady(flowKey.value)
-    })
+    await nextTick()
+    if (disposed || epoch !== loadEpoch) return
+    canvasReady.value = true
+    const cached = store.getCachedState(flowKey.value)
+    if (!(await focusRequestedNode()) && cached?.viewport)
+      await vueflow.setViewport(cached.viewport)
+    if (!disposed && epoch === loadEpoch) store.setReady(flowKey.value)
     return
   }
 
@@ -160,6 +205,7 @@ async function initFlowchart() {
   hasMeasuredLayout.value = true
 
   await nextTick()
+  if (disposed || epoch !== loadEpoch) return
   vueflowData.nodes.value = vueflowLayout.layout(
     vueflowData.nodes.value,
     vueflowData.edges.value,
@@ -167,11 +213,46 @@ async function initFlowchart() {
     { measureDom: true },
   )
   await nextTick()
+  if (disposed || epoch !== loadEpoch) return
+  canvasReady.value = true
   await fitInitialNode()
-  store.setReady(flowKey.value)
+  if (!disposed && epoch === loadEpoch) store.setReady(flowKey.value)
+}
+
+async function focusRequestedNode(): Promise<boolean> {
+  const nodeId = requestedNodeId.value
+  if (!nodeId || !canvasReady.value || !isReady.value) return false
+  const epoch = ++focusEpoch
+  const key = flowKey.value
+  await nextTick()
+  if (disposed || epoch !== focusEpoch || key !== flowKey.value || nodeId !== requestedNodeId.value)
+    return true
+  const target = vueflow.findNode(nodeId)
+  if (!target) {
+    focusError.value = i18n.t('view.outline.detailMissingNode', {
+      flowchart: props.flowchartName,
+      node: nodeId,
+    })
+    debugLog(focusError.value)
+    return true
+  }
+  focusError.value = ''
+  resetJumpHighlight()
+  await vueflow.fitView({ nodes: [nodeId], minZoom: 0.5, maxZoom: 1, duration: 0 })
+  if (disposed || epoch !== focusEpoch || key !== flowKey.value || nodeId !== requestedNodeId.value)
+    return true
+  vueflow.removeSelectedElements()
+  vueflow.addSelectedNodes([target])
+  jumpHighlightNode(nodeId)
+  highlightTimer = setTimeout(clearJumpHighlights, 3000)
+  debugLog(
+    i18n.t('view.outline.debug.detailFocus', { flowchart: props.flowchartName, node: nodeId }),
+  )
+  return true
 }
 
 async function fitInitialNode() {
+  if (await focusRequestedNode()) return
   if (vueflowData.nodes.value.length > 0) {
     const initialNode = vueflowData.nodes.value[1] ?? vueflowData.nodes.value[0]
     await vueflow.fitView({ nodes: [initialNode.id] })
@@ -180,65 +261,105 @@ async function fitInitialNode() {
 
 defineExpose({ triggerRelayout })
 
-watch(
-  fileUrl,
-  async (newValue) => {
-    if (newValue.endsWith('/.json') || !props.flowchartName) {
-      isReady.value = false
-      hasMeasuredLayout.value = false
-      vueflowData.nodes.value = []
-      vueflowData.edges.value = []
-      vueflowData.metadata.value = {
-        counts: { node: -1, edge: -1, otherFlowcharts: -1 },
-        variableNames: {},
-        flowchartRefs: [],
-        currName: '',
-        currId: '',
-        articyInternal: { title: '', description: '', articyId: '', channelId: null },
-      }
-    } else {
-      const cached = store.getCachedState(flowKey.value)
-      if (cached) {
-        vueflowData.nodes.value = cached.nodes
-        vueflowData.edges.value = cached.edges
-        vueflowData.metadata.value = cached.metadata
-        flowchartSizeTier.value = getFlowchartSizeTier(cached.nodes.length, cached.edges.length)
-        isShowMiniMap.value = shouldShowMiniMapByDefault(
-          flowchartSizeTier.value,
-          windowsize.width.value,
-        )
-        isRestoredFromCache.value = true
-        hasMeasuredLayout.value = true
-        isReady.value = true
-        return
-      }
+watch(requestedNodeId, () => {
+  focusEpoch += 1
+  focusError.value = ''
+  resetJumpHighlight()
+  if (canvasReady.value && isReady.value) void focusRequestedNode()
+})
 
-      isReady.value = false
-      hasMeasuredLayout.value = false
-      await nextTick()
-      const fetchedData = await getJson<FlowchartData>(fileUrl.value, 5)
-      vueflowData.nodes.value = fetchedData.data.nodes as FlowchartDataNode[]
-      vueflowData.edges.value = preProcessEdges(fetchedData.data.edges)
-      vueflowData.metadata.value = fetchedData.metadata
-      flowchartSizeTier.value = getFlowchartSizeTier(
-        vueflowData.nodes.value.length,
-        vueflowData.edges.value.length,
-      )
-      isShowMiniMap.value = shouldShowMiniMapByDefault(
-        flowchartSizeTier.value,
-        windowsize.width.value,
-      )
-      vueflowData.nodes.value = vueflowLayout.layout(
-        vueflowData.nodes.value,
-        vueflowData.edges.value,
-        'TB',
-        { measureDom: false },
-      )
-      isReady.value = true
+async function loadFlowchart() {
+  const epoch = ++loadEpoch
+  focusEpoch += 1
+  loadController?.abort()
+  loadController = null
+  resetJumpHighlight()
+  loadError.value = ''
+  focusError.value = ''
+  canvasReady.value = false
+  isReady.value = false
+  hasMeasuredLayout.value = false
+  isRestoredFromCache.value = false
+  if (!props.flowchartName) {
+    vueflowData.nodes.value = []
+    vueflowData.edges.value = []
+    vueflowData.metadata.value = {
+      counts: { node: -1, edge: -1, otherFlowcharts: -1 },
+      variableNames: {},
+      flowchartRefs: [],
+      currName: '',
+      currId: '',
+      articyInternal: { title: '', description: '', articyId: '', channelId: null },
     }
-  },
-  { immediate: true },
-)
+    return
+  }
+  const cached = store.getCachedState(flowKey.value)
+  if (cached) {
+    vueflowData.nodes.value = cached.nodes
+    vueflowData.edges.value = cached.edges
+    vueflowData.metadata.value = cached.metadata
+    flowchartSizeTier.value = getFlowchartSizeTier(cached.nodes.length, cached.edges.length)
+    isShowMiniMap.value = shouldShowMiniMapByDefault(
+      flowchartSizeTier.value,
+      windowsize.width.value,
+    )
+    isRestoredFromCache.value = true
+    hasMeasuredLayout.value = true
+    isReady.value = true
+    return
+  }
+  const controller = new AbortController()
+  loadController = controller
+  const timeout = setTimeout(() => controller.abort(), 30000)
+  try {
+    await nextTick()
+    if (disposed || epoch !== loadEpoch) return
+    const response = await fetch(fileUrl.value, { signal: controller.signal })
+    if (!response.ok) throw new Error(i18n.t('view.outline.httpError', { status: response.status }))
+    const fetchedData = (await response.json()) as FlowchartData
+    if (disposed || epoch !== loadEpoch) return
+    if (
+      !fetchedData?.metadata ||
+      !Array.isArray(fetchedData.data?.nodes) ||
+      !Array.isArray(fetchedData.data?.edges)
+    ) {
+      throw new Error(i18n.t('view.outline.detailInvalidData'))
+    }
+    vueflowData.nodes.value = fetchedData.data.nodes
+    vueflowData.edges.value = preProcessEdges(fetchedData.data.edges)
+    vueflowData.metadata.value = fetchedData.metadata
+    flowchartSizeTier.value = getFlowchartSizeTier(
+      vueflowData.nodes.value.length,
+      vueflowData.edges.value.length,
+    )
+    isShowMiniMap.value = shouldShowMiniMapByDefault(
+      flowchartSizeTier.value,
+      windowsize.width.value,
+    )
+    vueflowData.nodes.value = vueflowLayout.layout(
+      vueflowData.nodes.value,
+      vueflowData.edges.value,
+      'TB',
+      { measureDom: false },
+    )
+    isReady.value = true
+  } catch (error) {
+    if (disposed || epoch !== loadEpoch) return
+    loadError.value = i18n.t('view.outline.detailLoadFailed', {
+      detail: controller.signal.aborted
+        ? i18n.t('view.outline.detailTimeout')
+        : error instanceof Error
+          ? error.message
+          : String(error),
+    })
+    debugLog(loadError.value)
+  } finally {
+    clearTimeout(timeout)
+    if (loadController === controller) loadController = null
+  }
+}
+
+watch(fileUrl, loadFlowchart, { immediate: true })
 
 watch(
   isDraggable,
@@ -249,6 +370,11 @@ watch(
 )
 
 onBeforeUnmount(() => {
+  disposed = true
+  loadEpoch += 1
+  focusEpoch += 1
+  loadController?.abort()
+  resetJumpHighlight()
   if (isReady.value && props.flowchartName && store.shouldCacheStateOnUnmount(flowKey.value)) {
     store.cacheState(flowKey.value, {
       nodes: vueflowData.nodes.value,
@@ -261,15 +387,12 @@ onBeforeUnmount(() => {
   flowchartBus.off('fit-in-view')
 })
 
-const { highlightNode: jumpHighlightNode, clearHighlights: clearJumpHighlights } =
-  useFlowchartHighlight(JUMP_HIGHLIGHT)
-
 flowchartBus.on('fit-in-view', ({ nodeId, highlighted, highlightDuration }) => {
   vueflow.fitView({ nodes: [nodeId] })
   if (highlighted) {
-    clearJumpHighlights()
+    resetJumpHighlight()
     jumpHighlightNode(nodeId)
-    setTimeout(() => clearJumpHighlights(), highlightDuration ?? 3000)
+    highlightTimer = setTimeout(clearJumpHighlights, highlightDuration ?? 3000)
   }
 })
 
@@ -284,8 +407,15 @@ const {
 
 <template>
   <div style="width: 100%; height: 100%">
-    <FlowchartEmptyState v-if="!isReady" />
+    <Message v-if="loadError" severity="error" :closable="false">
+      <p>{{ loadError }}</p>
+      <Button :label="i18n.t('view.outline.retry')" icon="pi pi-refresh" @click="loadFlowchart" />
+    </Message>
+    <FlowchartEmptyState v-else-if="!isReady" />
     <div v-else class="flowchart-comp">
+      <Message v-if="focusError" severity="warn" :closable="false" class="focus-error">{{
+        focusError
+      }}</Message>
       <Variable_UsagePopover />
       <VueFlow
         :nodes="vueflowData.nodes.value"
@@ -329,8 +459,16 @@ const {
 
 <style scoped>
 .flowchart-comp {
+  position: relative;
   height: 100%;
   width: calc(100%);
+}
+.focus-error {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  max-width: calc(100% - 24px);
+  z-index: 5;
 }
 </style>
 
