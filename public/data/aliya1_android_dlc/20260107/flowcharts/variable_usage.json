@@ -1,0 +1,482 @@
+{
+  "IsOpen": {
+    "name": "IsOpen",
+    "fileId": "114554242223421212",
+    "type": "number",
+    "usages": {
+      "Dlc_Aliya_1-1": [
+        {
+          "type": "define",
+          "blockId": "114554242223421212",
+          "blockType": "DefineVariable"
+        }
+      ],
+      "Dlc_Kelly_1-1": [
+        {
+          "type": "define",
+          "blockId": "114448444188459736",
+          "blockType": "DefineVariable"
+        }
+      ]
+    }
+  },
+  "Dlc_Aliya_1_1": {
+    "name": "Dlc_Aliya_1_1",
+    "fileId": "114739861180830126",
+    "type": "number",
+    "usages": {
+      "Dlc_Aliya_1-1": [
+        {
+          "type": "define",
+          "blockId": "114739861180830126",
+          "blockType": "DefineVariable"
+        },
+        {
+          "type": "read",
+          "blockId": "114641069942558580",
+          "blockType": "WaitTimeForCondition",
+          "ifCondition": {
+            "operator": 0,
+            "valueAgainst": 1
+          }
+        }
+      ],
+      "Dlc_Team_1-1": [
+        {
+          "type": "define",
+          "blockId": "114999096958548346",
+          "blockType": "DefineVariable"
+        },
+        {
+          "type": "write",
+          "blockId": "114899864724230978",
+          "blockType": "SetVariable",
+          "valueAssigned": 1
+        }
+      ]
+    }
+  },
+  "Kelly_1_1_6": {
+    "name": "Kelly_1_1_6",
+    "fileId": "114321721237289363",
+    "type": "number",
+    "usages": {
+      "Dlc_Kelly_1-1": [
+        {
+          "type": "define",
+          "blockId": "114321721237289363",
+          "blockType": "DefineVariable"
+        },
+        {
+          "type": "write",
+          "blockId": "114299248230858948",
+          "blockType": "SetVariable",
+          "valueAssigned": 1
+        },
+        {
+          "type": "read",
+          "blockId": "114552385971237720",
+          "blockType": "If",
+          "ifCondition": {
+            "operator": 0,
+            "valueAgainst": 1
+          }
+        }
+      ]
+    }
+  },
+  "Var": {
+    "name": "Var",
+    "fileId": "114820860941079896",
+    "type": "number",
+    "usages": {
+      "Dlc_Kelly_1-2": [
+        {
+          "type": "define",
+          "blockId": "114820860941079896",
+          "blockType": "DefineVariable"
+        }
+      ]
+    }
+  },
+  "Dlc_Kelly_1_2_0": {
+    "name": "Dlc_Kelly_1_2_0",
+    "fileId": "114737513851663882",
+    "type": "number",
+    "usages": {
+      "Dlc_Kelly_1-2": [
+        {
+          "type": "define",
+          "blockId": "114737513851663882",
+          "blockType": "DefineVariable"
+        },
+        {
+          "type": "write",
+          "blockId": "114541756989788197",
+          "blockType": "SetVariable",
+          "valueAssigned": 0
+        },
+        {
+          "type": "read",
+          "blockId": "114992594705029055",
+          "blockType": "If",
+          "ifCondition": {
+            "operator": 0,
+            "valueAgainst": 1
+          }
+        },
+        {
+          "type": "read",
+          "blockId": "114030999595421978",
+          "blockType": "If",
+          "ifCondition": {
+            "operator": 0,
+            "valueAgainst": 2
+          }
+        },
+        {
+          "type": "read",
+          "blockId": "114280284250943288",
+          "blockType": "If",
+          "ifCondition": {
+            "operator": 0,
+            "valueAgainst": 3
+          }
+        },
+        {
+          "type": "write",
+          "blockId": "114668974832640661",
+          "blockType": "SetVariable",
+          "valueAssigned": 1
+        }
+      ]
+    }
+  },
+  "Dlc_Outside_1_3": {
+    "name": "Dlc_Outside_1_3",
+    "fileId": "114932532587849888",
+    "type": "number",
+    "usages": {
+      "Dlc_Outside_1-2": [
+        {
+          "type": "define",
+          "blockId": "114932532587849888",
+          "blockType": "DefineVariable"
+        },
+        {
+          "type": "read",
+          "blockId": "114235952761608940",
+          "blockType": "WaitTimeForCondition",
+          "ifCondition": {
+            "operator": 0,
+            "valueAgainst": 1
+          }
+        }
+      ],
+      "Dlc_Team_1-1": [
+        {
+          "type": "define",
+          "blockId": "114437402238849082",
+          "blockType": "DefineVariable"
+        },
+        {
+          "type": "write",
+          "blockId": "114476003207276545",
+          "blockType": "SetVariable",
+          "valueAssigned": 1
+        }
+      ]
+    }
+  },
+  "Dlc_Outside_1_3_23_1": {
+    "name": "Dlc_Outside_1_3_23_1",
+    "fileId": "114059313328707128",
+    "type": "number",
+    "usages": {
+      "Dlc_Outside_1-3": [
+        {
+          "type": "define",
+          "blockId": "114059313328707128",
+          "blockType": "DefineVariable"
+        },
+        {
+          "type": "read",
+          "blockId": "114065974904929248",
+          "blockType": "If",
+          "ifCondition": {
+            "operator": 0,
+            "valueAgainst": 0
+          }
+        },
+        {
+          "type": "read",
+          "blockId": "114719450920700541",
+          "blockType": "If",
+          "ifCondition": {
+            "operator": 0,
+            "valueAgainst": 1
+          }
+        },
+        {
+          "type": "write",
+          "blockId": "114034875857489273",
+          "blockType": "SetVariable",
+          "valueAssigned": 1
+        }
+      ],
+      "Dlc_Outside_1-4": [
+        {
+          "type": "define",
+          "blockId": "114825734820643120",
+          "blockType": "DefineVariable"
+        }
+      ]
+    }
+  },
+  "Dlc_Outside_1_3_23_2": {
+    "name": "Dlc_Outside_1_3_23_2",
+    "fileId": "114360559384578424",
+    "type": "number",
+    "usages": {
+      "Dlc_Outside_1-3": [
+        {
+          "type": "define",
+          "blockId": "114360559384578424",
+          "blockType": "DefineVariable"
+        },
+        {
+          "type": "read",
+          "blockId": "114198232806007274",
+          "blockType": "If",
+          "ifCondition": {
+            "operator": 0,
+            "valueAgainst": 0
+          }
+        },
+        {
+          "type": "read",
+          "blockId": "114719450920700541",
+          "blockType": "If",
+          "ifCondition": {
+            "operator": 0,
+            "valueAgainst": 1
+          }
+        },
+        {
+          "type": "write",
+          "blockId": "114221341230809871",
+          "blockType": "SetVariable",
+          "valueAssigned": 1
+        }
+      ],
+      "Dlc_Outside_1-4": [
+        {
+          "type": "define",
+          "blockId": "114825243086339963",
+          "blockType": "DefineVariable"
+        }
+      ]
+    }
+  },
+  "Dlc_Outside_1_3_23_3": {
+    "name": "Dlc_Outside_1_3_23_3",
+    "fileId": "114201545111403478",
+    "type": "number",
+    "usages": {
+      "Dlc_Outside_1-3": [
+        {
+          "type": "define",
+          "blockId": "114201545111403478",
+          "blockType": "DefineVariable"
+        },
+        {
+          "type": "read",
+          "blockId": "114016971596561329",
+          "blockType": "If",
+          "ifCondition": {
+            "operator": 0,
+            "valueAgainst": 0
+          }
+        },
+        {
+          "type": "read",
+          "blockId": "114719450920700541",
+          "blockType": "If",
+          "ifCondition": {
+            "operator": 0,
+            "valueAgainst": 1
+          }
+        },
+        {
+          "type": "write",
+          "blockId": "114438998642189982",
+          "blockType": "SetVariable",
+          "valueAssigned": 1
+        }
+      ],
+      "Dlc_Outside_1-4": [
+        {
+          "type": "define",
+          "blockId": "114070401539835413",
+          "blockType": "DefineVariable"
+        }
+      ]
+    }
+  },
+  "PlayerInput": {
+    "name": "PlayerInput",
+    "fileId": "114999196814678409",
+    "type": "string",
+    "usages": {
+      "Dlc_Player_1-1": [
+        {
+          "type": "define",
+          "blockId": "114999196814678409",
+          "blockType": "DefineVariable"
+        },
+        {
+          "type": "write",
+          "blockId": "114941972305075484",
+          "blockType": "PlayerInputWithOutDeleteField"
+        }
+      ]
+    }
+  },
+  "Input": {
+    "name": "Input",
+    "fileId": "114685759830426035",
+    "type": "string",
+    "usages": {
+      "Dlc_Test1_1-1": [
+        {
+          "type": "define",
+          "blockId": "114685759830426035",
+          "blockType": "DefineVariable"
+        }
+      ]
+    }
+  },
+  "Time": {
+    "name": "Time",
+    "fileId": "114836543602998733",
+    "type": "number",
+    "usages": {
+      "Dlc_Test1_1-1": [
+        {
+          "type": "define",
+          "blockId": "114836543602998733",
+          "blockType": "DefineVariable"
+        }
+      ],
+      "Dlc_Test2_1-1": [
+        {
+          "type": "define",
+          "blockId": "114290230849433098",
+          "blockType": "DefineVariable"
+        },
+        {
+          "type": "write",
+          "blockId": "114091109034974230",
+          "blockType": "SetVariable",
+          "valueAssigned": 1
+        }
+      ],
+      "Dlc_Test2_1-2": [
+        {
+          "type": "define",
+          "blockId": "114183212373465205",
+          "blockType": "DefineVariable"
+        },
+        {
+          "type": "write",
+          "blockId": "114592186573589771",
+          "blockType": "SetVariable",
+          "valueAssigned": 1
+        }
+      ],
+      "Dlc_Test3_1-1": [
+        {
+          "type": "define",
+          "blockId": "114688210264573142",
+          "blockType": "DefineVariable"
+        },
+        {
+          "type": "write",
+          "blockId": "114069688399849411",
+          "blockType": "SetVariable",
+          "valueAssigned": 1
+        }
+      ],
+      "Dlc_TextFile1_TextFile": [
+        {
+          "type": "define",
+          "blockId": "114375254913388061",
+          "blockType": "DefineVariable"
+        }
+      ],
+      "Dlc_TextFile2_TextFile": [
+        {
+          "type": "define",
+          "blockId": "114220532942081509",
+          "blockType": "DefineVariable"
+        }
+      ]
+    }
+  },
+  "IsSet": {
+    "name": "IsSet",
+    "fileId": "114127372830308885",
+    "type": "number",
+    "usages": {
+      "Dlc_Test1_1-1": [
+        {
+          "type": "define",
+          "blockId": "114127372830308885",
+          "blockType": "DefineVariable"
+        }
+      ]
+    }
+  },
+  "TestInput2": {
+    "name": "TestInput2",
+    "fileId": "114576671142818350",
+    "type": "string",
+    "usages": {
+      "Dlc_Test2_1-1": [
+        {
+          "type": "define",
+          "blockId": "114576671142818350",
+          "blockType": "DefineVariable"
+        }
+      ],
+      "Dlc_Test2_1-2": [
+        {
+          "type": "define",
+          "blockId": "114585333810697720",
+          "blockType": "DefineVariable"
+        }
+      ],
+      "Dlc_Test3_1-1": [
+        {
+          "type": "define",
+          "blockId": "114410086157713300",
+          "blockType": "DefineVariable"
+        }
+      ],
+      "Dlc_TextFile1_TextFile": [
+        {
+          "type": "define",
+          "blockId": "114528413387637873",
+          "blockType": "DefineVariable"
+        }
+      ],
+      "Dlc_TextFile2_TextFile": [
+        {
+          "type": "define",
+          "blockId": "114090549741623483",
+          "blockType": "DefineVariable"
+        }
+      ]
+    }
+  }
+}

@@ -1,8 +1,8 @@
 {
   "metadata": {
     "counts": {
-      "node": 34,
-      "edge": 32,
+      "node": 33,
+      "edge": 33,
       "otherFlowcharts": 0
     },
     "flowchartRefs": [],
@@ -236,49 +236,6 @@
         }
       },
       {
-        "id": "114952388062602020",
-        "position": {
-          "x": 0,
-          "y": 0
-        },
-        "type": "EndIf",
-        "data": {
-          "fileId": "114952388062602020",
-          "itemId": 27
-        }
-      },
-      {
-        "id": "114992594705029055",
-        "position": {
-          "x": 0,
-          "y": 0
-        },
-        "type": "If",
-        "data": {
-          "fileId": "114992594705029055",
-          "itemId": 21,
-          "anyOrAllConditions": 0,
-          "conditions": [
-            {
-              "compareOperator": 0,
-              "anyVar": {
-                "variable": "114737513851663882",
-                "data": {
-                  "stringData": {
-                    "stringRef": "0",
-                    "stringVal": null
-                  },
-                  "integerData": {
-                    "integerRef": "0",
-                    "integerVal": 1
-                  }
-                }
-              }
-            }
-          ]
-        }
-      },
-      {
         "id": "114349848007886733_VirtualElse",
         "position": {
           "x": 0,
@@ -288,6 +245,18 @@
         "data": {
           "fileId": "114349848007886733_VirtualElse",
           "itemId": 123456789
+        }
+      },
+      {
+        "id": "114952388062602020",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "EndIf",
+        "data": {
+          "fileId": "114952388062602020",
+          "itemId": 27
         }
       },
       {
@@ -344,6 +313,18 @@
           "fileId": "114108771911431166",
           "itemId": 23,
           "targetBlock": "114951416634400261"
+        }
+      },
+      {
+        "id": "114992594705029055_VirtualElse",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "Else",
+        "data": {
+          "fileId": "114992594705029055_VirtualElse",
+          "itemId": 123456789
         }
       },
       {
@@ -415,49 +396,6 @@
         }
       },
       {
-        "id": "114946974300858190",
-        "position": {
-          "x": 0,
-          "y": 0
-        },
-        "type": "EndIf",
-        "data": {
-          "fileId": "114946974300858190",
-          "itemId": 34
-        }
-      },
-      {
-        "id": "114280284250943288",
-        "position": {
-          "x": 0,
-          "y": 0
-        },
-        "type": "If",
-        "data": {
-          "fileId": "114280284250943288",
-          "itemId": 35,
-          "anyOrAllConditions": 0,
-          "conditions": [
-            {
-              "compareOperator": 0,
-              "anyVar": {
-                "variable": "114737513851663882",
-                "data": {
-                  "stringData": {
-                    "stringRef": "0",
-                    "stringVal": null
-                  },
-                  "integerData": {
-                    "integerRef": "0",
-                    "integerVal": 3
-                  }
-                }
-              }
-            }
-          ]
-        }
-      },
-      {
         "id": "114030999595421978_VirtualElse",
         "position": {
           "x": 0,
@@ -467,6 +405,18 @@
         "data": {
           "fileId": "114030999595421978_VirtualElse",
           "itemId": 123456789
+        }
+      },
+      {
+        "id": "114946974300858190",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "EndIf",
+        "data": {
+          "fileId": "114946974300858190",
+          "itemId": 34
         }
       },
       {
@@ -526,18 +476,6 @@
         }
       },
       {
-        "id": "114855735939111813",
-        "position": {
-          "x": 0,
-          "y": 0
-        },
-        "type": "EndIf",
-        "data": {
-          "fileId": "114855735939111813",
-          "itemId": 37
-        }
-      },
-      {
         "id": "114280284250943288_VirtualElse",
         "position": {
           "x": 0,
@@ -547,6 +485,18 @@
         "data": {
           "fileId": "114280284250943288_VirtualElse",
           "itemId": 123456789
+        }
+      },
+      {
+        "id": "114855735939111813",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "EndIf",
+        "data": {
+          "fileId": "114855735939111813",
+          "itemId": 37
         }
       },
       {
@@ -690,18 +640,18 @@
         "animated": false
       },
       {
-        "id": "114613587312362967->114713031770261940",
-        "type": "default",
-        "source": "114613587312362967",
-        "target": "114713031770261940",
-        "markerEnd": "arrow",
-        "animated": false
-      },
-      {
         "id": "114541756989788197->114613587312362967",
         "type": "default",
         "source": "114541756989788197",
         "target": "114613587312362967",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "114613587312362967->114713031770261940",
+        "type": "default",
+        "source": "114613587312362967",
+        "target": "114713031770261940",
         "markerEnd": "arrow",
         "animated": false
       },
@@ -729,14 +679,6 @@
         }
       },
       {
-        "id": "114684215740699739->114451603900509756",
-        "type": "default",
-        "source": "114684215740699739",
-        "target": "114451603900509756",
-        "markerEnd": "arrow",
-        "animated": false
-      },
-      {
         "id": "114349848007886733_Then->114684215740699739",
         "type": "default",
         "source": "114349848007886733_Then",
@@ -752,6 +694,14 @@
         }
       },
       {
+        "id": "114684215740699739->114451603900509756",
+        "type": "default",
+        "source": "114684215740699739",
+        "target": "114451603900509756",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
         "id": "114349848007886733->114349848007886733_VirtualElse",
         "type": "default",
         "source": "114349848007886733",
@@ -765,6 +715,14 @@
         "labelBgStyle": {
           "fill": "red"
         }
+      },
+      {
+        "id": "114349848007886733_Then->114952388062602020",
+        "type": "default",
+        "source": "114349848007886733_Then",
+        "target": "114952388062602020",
+        "markerEnd": "arrow",
+        "animated": false
       },
       {
         "id": "114349848007886733_VirtualElse->114952388062602020",
@@ -787,8 +745,30 @@
         "type": "default",
         "source": "114992594705029055",
         "target": "114992594705029055_Then",
-        "markerEnd": "arrow",
-        "animated": false
+        "markerEnd": "arrowclosed",
+        "animated": false,
+        "label": "comp.flowchart.flow.edge.true",
+        "style": {
+          "stroke": "green"
+        },
+        "labelBgStyle": {
+          "fill": "green"
+        }
+      },
+      {
+        "id": "114992594705029055_Then->114108771911431166",
+        "type": "default",
+        "source": "114992594705029055_Then",
+        "target": "114108771911431166",
+        "markerEnd": "arrowclosed",
+        "animated": false,
+        "label": "comp.flowchart.flow.edge.true",
+        "style": {
+          "stroke": "green"
+        },
+        "labelBgStyle": {
+          "fill": "green"
+        }
       },
       {
         "id": "114108771911431166->114951416634400261",
@@ -799,25 +779,32 @@
         "animated": false
       },
       {
-        "id": "114992594705029055_Then->114108771911431166",
+        "id": "114992594705029055->114992594705029055_VirtualElse",
         "type": "default",
-        "source": "114992594705029055_Then",
-        "target": "114108771911431166",
-        "markerEnd": "arrow",
-        "animated": false
+        "source": "114992594705029055",
+        "target": "114992594705029055_VirtualElse",
+        "markerEnd": "arrowclosed",
+        "animated": true,
+        "label": "comp.flowchart.flow.edge.false.virtual",
+        "style": {
+          "stroke": "red"
+        },
+        "labelBgStyle": {
+          "fill": "red"
+        }
       },
       {
-        "id": "114992594705029055_Then->114357773029974395",
+        "id": "114992594705029055_VirtualElse->114357773029974395",
         "type": "default",
-        "source": "114992594705029055_Then",
+        "source": "114992594705029055_VirtualElse",
         "target": "114357773029974395",
         "markerEnd": "arrow",
-        "animated": false
+        "animated": true
       },
       {
-        "id": "114992594705029055_Then->114030999595421978",
+        "id": "114357773029974395->114030999595421978",
         "type": "default",
-        "source": "114992594705029055_Then",
+        "source": "114357773029974395",
         "target": "114030999595421978",
         "markerEnd": "arrow",
         "animated": false
@@ -838,14 +825,6 @@
         }
       },
       {
-        "id": "114260387145891046->114157496954976659",
-        "type": "default",
-        "source": "114260387145891046",
-        "target": "114157496954976659",
-        "markerEnd": "arrow",
-        "animated": false
-      },
-      {
         "id": "114030999595421978_Then->114260387145891046",
         "type": "default",
         "source": "114030999595421978_Then",
@@ -861,10 +840,10 @@
         }
       },
       {
-        "id": "114946974300858190->114280284250943288",
+        "id": "114260387145891046->114157496954976659",
         "type": "default",
-        "source": "114946974300858190",
-        "target": "114280284250943288",
+        "source": "114260387145891046",
+        "target": "114157496954976659",
         "markerEnd": "arrow",
         "animated": false
       },
@@ -892,9 +871,9 @@
         "animated": true
       },
       {
-        "id": "114992594705029055_Then->114280284250943288",
+        "id": "114946974300858190->114280284250943288",
         "type": "default",
-        "source": "114992594705029055_Then",
+        "source": "114946974300858190",
         "target": "114280284250943288",
         "markerEnd": "arrow",
         "animated": false
@@ -915,14 +894,6 @@
         }
       },
       {
-        "id": "114344811992564728->114999217993440644",
-        "type": "default",
-        "source": "114344811992564728",
-        "target": "114999217993440644",
-        "markerEnd": "arrow",
-        "animated": false
-      },
-      {
         "id": "114280284250943288_Then->114344811992564728",
         "type": "default",
         "source": "114280284250943288_Then",
@@ -936,6 +907,14 @@
         "labelBgStyle": {
           "fill": "green"
         }
+      },
+      {
+        "id": "114344811992564728->114999217993440644",
+        "type": "default",
+        "source": "114344811992564728",
+        "target": "114999217993440644",
+        "markerEnd": "arrow",
+        "animated": false
       },
       {
         "id": "114280284250943288->114280284250943288_VirtualElse",
