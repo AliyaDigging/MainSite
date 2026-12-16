@@ -34,6 +34,8 @@ export type Item_Entry = {
    * ALL OF THE DATA OF THE KEYS/FIELDS
    * ARE FROM `Articy_Item_Entry.fields`
    */
+  id: string; // NewsId/DocumentId
+
   name: {
     "en-us": string; // "Name en" if possible, otherwise "Name"
     "zh-cn": string; // "Name zh-CN"
@@ -49,8 +51,8 @@ export type Item_Entry = {
   type: "Document" | "News";
 };
 export type ItemData = {
-  news: Record<string, Item_Entry>;
-  documents: Record<string, Item_Entry>;
+  news: Record<string, Item_Entry>; // key is NewsId
+  documents: Record<string, Item_Entry>; // key is DocumentId
 };
 
 /**
