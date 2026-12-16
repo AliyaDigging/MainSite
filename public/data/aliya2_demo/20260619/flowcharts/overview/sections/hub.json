@@ -1,0 +1,748 @@
+{
+  "version": 1,
+  "sectionId": "hub",
+  "chapterId": "chapter-2",
+  "kind": "hub",
+  "title": {
+    "zh-cn": "并行交织会话（2.3.1 / 3.1 / 3.2.1）",
+    "en-us": "Interleaved Chats (2.3.1 / 3.1 / 3.2.1)"
+  },
+  "channelIds": [
+    "Aliya",
+    "Cally",
+    "Team"
+  ],
+  "bounds": {
+    "width": 2800,
+    "height": 306
+  },
+  "swimGroups": [
+    {
+      "id": "2.3.1",
+      "title": {
+        "zh-cn": "2.3.1 Cally的初步成果汇报",
+        "en-us": "2.3.1 Cally的初步成果汇报"
+      },
+      "channelIds": [
+        "Cally"
+      ],
+      "memberBeatIds": [
+        "beat:hub:25:25_1",
+        "beat:hub:25:25_91"
+      ],
+      "bounds": {
+        "x": 32,
+        "y": 32,
+        "width": 664,
+        "height": 242
+      }
+    },
+    {
+      "id": "3.1",
+      "title": {
+        "zh-cn": "3.1 回到房间，Aliya与玩家对话",
+        "en-us": "3.1 回到房间，Aliya与玩家对话"
+      },
+      "channelIds": [
+        "Aliya"
+      ],
+      "memberBeatIds": [
+        "beat:hub:14:14_1",
+        "beat:hub:14:14_101",
+        "beat:hub:14:14_113",
+        "beat:hub:14:14_98"
+      ],
+      "bounds": {
+        "x": 760,
+        "y": 32,
+        "width": 1280,
+        "height": 242
+      }
+    },
+    {
+      "id": "3.2.1",
+      "title": {
+        "zh-cn": "3.2.1 Ryoko分配工作",
+        "en-us": "3.2.1 Ryoko分配工作"
+      },
+      "channelIds": [
+        "Team"
+      ],
+      "memberBeatIds": [
+        "beat:hub:17:17_52",
+        "beat:hub:3:16_1"
+      ],
+      "bounds": {
+        "x": 2104,
+        "y": 32,
+        "width": 664,
+        "height": 242
+      }
+    }
+  ],
+  "routeBoxes": [],
+  "incomingLinks": [
+    {
+      "otherSectionId": "1.3",
+      "kind": "sequence",
+      "count": 1,
+      "variables": [],
+      "localBeatIds": [
+        "beat:hub:25:25_1"
+      ]
+    },
+    {
+      "otherSectionId": "2.2",
+      "kind": "sequence",
+      "count": 1,
+      "variables": [],
+      "localBeatIds": [
+        "beat:hub:3:16_1"
+      ]
+    },
+    {
+      "otherSectionId": "2.2",
+      "kind": "unlock",
+      "count": 1,
+      "variables": [
+        "Aliya.C3_1Team_Aliya"
+      ],
+      "localBeatIds": [
+        "beat:hub:14:14_1"
+      ]
+    },
+    {
+      "otherSectionId": "3.2",
+      "kind": "unlock",
+      "count": 1,
+      "variables": [
+        "Team.C3_2Kane_team"
+      ],
+      "localBeatIds": [
+        "beat:hub:3:16_1"
+      ]
+    }
+  ],
+  "outgoingLinks": [
+    {
+      "otherSectionId": "3.3",
+      "kind": "sequence",
+      "count": 1,
+      "variables": [],
+      "localBeatIds": [
+        "beat:hub:14:14_113"
+      ]
+    }
+  ],
+  "beats": [
+    {
+      "id": "beat:hub:14:14_1",
+      "sectionId": "hub",
+      "swimGroupId": "3.1",
+      "routeGroupId": null,
+      "kind": "story",
+      "label": "3.1回到房间，Aliya与玩家对话",
+      "summary": "3.1回到房间，Aliya与玩家对话 → {name}，我现在要回寝室了 联络要断掉一会儿了 等会再聊吧 OK 差不多得多久？ 到时候要聊啥 我感觉现在心情有点郁闷 不清楚 好多想和你说的话，一时讲不清 可能会在外面小转一会儿 等我先回去吧 顺便看看新庭院什么结构",
+      "significance": "normal",
+      "channelId": "Aliya",
+      "originConversationId": "14",
+      "actualJumpInfo": {
+        "flowchartId": "14",
+        "nodeId": "14_1"
+      },
+      "memberNodeIds": [
+        "outline:14:14_1",
+        "outline:14:14_3",
+        "outline:14:14_79",
+        "outline:14:14_97"
+      ],
+      "position": {
+        "x": 804,
+        "y": 102
+      },
+      "style": {
+        "width": "268px",
+        "height": "108px"
+      },
+      "badges": {
+        "minorChoices": 0,
+        "waitMinutes": 0,
+        "totalWaitSeconds": 0,
+        "waits": [
+          {
+            "outlineNodeId": "outline:14:14_79",
+            "varName": "Aliya.C3_1Team_Aliya",
+            "condition": "Aliya.C3_1Team_Aliya = true",
+            "isExternal": false,
+            "initialSatisfied": false
+          }
+        ],
+        "flagsSet": [
+          {
+            "varName": "Cally.C2_3_1Aliya_Cally",
+            "kind": "gate",
+            "valueAssigned": true,
+            "outlineNodeId": "outline:14:14_97"
+          }
+        ],
+        "flagsChecked": [
+          {
+            "varName": "Aliya.C3_1Team_Aliya",
+            "kind": "gate",
+            "checkKind": "wait",
+            "expression": "Aliya.C3_1Team_Aliya = true",
+            "outlineNodeId": "outline:14:14_79"
+          }
+        ],
+        "activations": []
+      }
+    },
+    {
+      "id": "beat:hub:14:14_101",
+      "sectionId": "hub",
+      "swimGroupId": "3.1",
+      "routeGroupId": null,
+      "kind": "story",
+      "label": "回应：喂喂喂，起床啦！开会了 / 有人错过会议咯",
+      "summary": "喂喂喂，起床啦！开会了 有人错过会议咯 嗯…… 嗯？ 啊啊啊！！！开会了！",
+      "significance": "normal",
+      "channelId": "Aliya",
+      "originConversationId": "14",
+      "actualJumpInfo": {
+        "flowchartId": "14",
+        "nodeId": "14_102"
+      },
+      "memberNodeIds": [
+        "outline:14:14_101",
+        "outline:14:14_102",
+        "outline:14:14_112"
+      ],
+      "position": {
+        "x": 1112,
+        "y": 102
+      },
+      "style": {
+        "width": "268px",
+        "height": "108px"
+      },
+      "badges": {
+        "minorChoices": 0,
+        "waitMinutes": 0,
+        "totalWaitSeconds": 0,
+        "waits": [
+          {
+            "outlineNodeId": "outline:14:14_101",
+            "varName": "Aliya.C3_1Team_Aliya_2",
+            "condition": "Aliya.C3_1Team_Aliya_2 = true",
+            "isExternal": false,
+            "initialSatisfied": false
+          }
+        ],
+        "flagsSet": [
+          {
+            "varName": "Team.C3_2_1Aliya_team",
+            "kind": "gate",
+            "valueAssigned": true,
+            "outlineNodeId": "outline:14:14_112"
+          }
+        ],
+        "flagsChecked": [
+          {
+            "varName": "Aliya.C3_1Team_Aliya_2",
+            "kind": "gate",
+            "checkKind": "wait",
+            "expression": "Aliya.C3_1Team_Aliya_2 = true",
+            "outlineNodeId": "outline:14:14_101"
+          }
+        ],
+        "activations": []
+      }
+    },
+    {
+      "id": "beat:hub:14:14_113",
+      "sectionId": "hub",
+      "swimGroupId": "3.1",
+      "routeGroupId": null,
+      "kind": "story",
+      "label": "等待：Aliya.C3_1Team_Aliya_1 = true",
+      "summary": "阻塞等待 Aliya.C3_1Team_Aliya_1 = true；候选来源不代表一定执行。",
+      "significance": "normal",
+      "channelId": "Aliya",
+      "originConversationId": "14",
+      "actualJumpInfo": {
+        "flowchartId": "14",
+        "nodeId": "14_113"
+      },
+      "memberNodeIds": [
+        "outline:14:14_113"
+      ],
+      "position": {
+        "x": 1420,
+        "y": 102
+      },
+      "style": {
+        "width": "268px",
+        "height": "108px"
+      },
+      "badges": {
+        "minorChoices": 0,
+        "waitMinutes": 0,
+        "totalWaitSeconds": 0,
+        "waits": [
+          {
+            "outlineNodeId": "outline:14:14_113",
+            "varName": "Aliya.C3_1Team_Aliya_1",
+            "condition": "Aliya.C3_1Team_Aliya_1 = true",
+            "isExternal": false,
+            "initialSatisfied": false
+          }
+        ],
+        "flagsSet": [],
+        "flagsChecked": [
+          {
+            "varName": "Aliya.C3_1Team_Aliya_1",
+            "kind": "gate",
+            "checkKind": "wait",
+            "expression": "Aliya.C3_1Team_Aliya_1 = true",
+            "outlineNodeId": "outline:14:14_113"
+          }
+        ],
+        "activations": []
+      }
+    },
+    {
+      "id": "beat:hub:14:14_98",
+      "sectionId": "hub",
+      "swimGroupId": "3.1",
+      "routeGroupId": null,
+      "kind": "story",
+      "label": "等待后：在外面越转心里越烦躁",
+      "summary": "啊 回房间了 在外面越转心里越烦躁 脑子里面零碎的东西好多 也好乱 本来以为会回到以前在庭院里的简单生活 但是现在好像又要尝试艰难地逃跑了 …… 你不想离开这里吗？ 开始焦虑之后的行动了？ 我当然想啦！ 超级焦虑！ 但是…… 一想到接下来要去完成一项这么艰难的事情 怎么说呢 就觉得…… 很没把握…… 我想想怎么比喻 就好像本来在太空轻松地飘着 但现在要尝试手动着陆一样 如果失败就是机毁人亡了 会有很大的心理压力 你相信Kane和Ryoko他们的判断和执行力吗？ 这是很正常的，也许你可以跟Kane和Ryoko说一下你的心情？ 当然…… 我可不想跟他们说这些 他们都是很专业的人 是厉害的前辈 他们到现在不知道经过了多少代的克隆了 肯定储存了大把的经验 我总觉得他们有些事情不太愿意跟我说 就好像我还是一个小孩子…… 远远不够成熟…… 我的每代克隆体记忆加在一起才堪堪24岁而已 真的只是个小屁孩…",
+      "significance": "normal",
+      "channelId": "Aliya",
+      "originConversationId": "14",
+      "actualJumpInfo": {
+        "flowchartId": "14",
+        "nodeId": "14_10"
+      },
+      "memberNodeIds": [
+        "outline:14:14_10",
+        "outline:14:14_100",
+        "outline:14:14_94",
+        "outline:14:14_98"
+      ],
+      "position": {
+        "x": 1728,
+        "y": 102
+      },
+      "style": {
+        "width": "268px",
+        "height": "108px"
+      },
+      "badges": {
+        "minorChoices": 0,
+        "waitMinutes": 0,
+        "totalWaitSeconds": 0,
+        "waits": [
+          {
+            "outlineNodeId": "outline:14:14_98",
+            "varName": "Aliya.C3_1Cally_Aliya",
+            "condition": "Aliya.C3_1Cally_Aliya = true",
+            "isExternal": false,
+            "initialSatisfied": false
+          }
+        ],
+        "flagsSet": [
+          {
+            "varName": "Cally.C2_3_1Aliya_Cally_1",
+            "kind": "gate",
+            "valueAssigned": true,
+            "outlineNodeId": "outline:14:14_100"
+          },
+          {
+            "varName": "Team.C3_2Aliya_team",
+            "kind": "gate",
+            "valueAssigned": true,
+            "outlineNodeId": "outline:14:14_94"
+          }
+        ],
+        "flagsChecked": [
+          {
+            "varName": "Aliya.C3_1Cally_Aliya",
+            "kind": "gate",
+            "checkKind": "wait",
+            "expression": "Aliya.C3_1Cally_Aliya = true",
+            "outlineNodeId": "outline:14:14_98"
+          }
+        ],
+        "activations": []
+      }
+    },
+    {
+      "id": "beat:hub:17:17_52",
+      "sectionId": "hub",
+      "swimGroupId": "3.2.1",
+      "routeGroupId": null,
+      "kind": "story",
+      "endingKind": "waitForever",
+      "label": "3.2.1Ryoko分配工作",
+      "summary": "3.2.1Ryoko分配工作 → 永久等待：3.2.1Ryoko分配工作 → 我去潜入仓库？ 上面应该有发货地和收货地的信息 这样就可以知道我们现在所处的位置了 等等等等 我去潜入仓库？ $emoji{震惊} 我相信你能做到的 这 特殊时期，我们等不起 只能硬上了 @{name}，之后你就和Aliya一起行动吧 我和Kane还要去处理其他的环节 我查了一下 虽然现在{name}可以以某种神秘方式连接上各种信号 但还是以你的平板为支点的 也就是说…… 你要是把平板摔坏了，{name}就永远失联了 你可得把他照顾好了 这个平板应该不容易坏吧，你们都一千年后的科技了 我要VIP待遇！ 这也代表你们永远和外面失联了？ 一般都不会坏的 你现在已经是very important person了 是这样没错 除非扔进锅里水煮 事实上就是这样 现在我们都得指望你了 那肯定死透了 你是任务能否成功的关键 之",
+      "significance": "normal",
+      "channelId": "Team",
+      "originConversationId": "16",
+      "actualJumpInfo": {
+        "flowchartId": "17",
+        "nodeId": "16_3"
+      },
+      "memberNodeIds": [
+        "outline:17:16_3",
+        "outline:17:16_4",
+        "outline:17:17_11",
+        "outline:17:17_52"
+      ],
+      "position": {
+        "x": 2148,
+        "y": 102
+      },
+      "style": {
+        "width": "268px",
+        "height": "108px"
+      },
+      "badges": {
+        "minorChoices": 0,
+        "waitMinutes": 0,
+        "totalWaitSeconds": 0,
+        "waits": [
+          {
+            "outlineNodeId": "outline:17:17_52",
+            "varName": "Team.C3_2_1Aliya_team",
+            "condition": "Team.C3_2_1Aliya_team = true",
+            "isExternal": false,
+            "initialSatisfied": false
+          }
+        ],
+        "flagsSet": [
+          {
+            "varName": "Aliya.C3_1Team_Aliya_1",
+            "kind": "gate",
+            "valueAssigned": true,
+            "outlineNodeId": "outline:17:16_3"
+          }
+        ],
+        "flagsChecked": [
+          {
+            "varName": "Team.C3_2_1Aliya_team",
+            "kind": "gate",
+            "checkKind": "wait",
+            "expression": "Team.C3_2_1Aliya_team = true",
+            "outlineNodeId": "outline:17:17_52"
+          }
+        ],
+        "activations": []
+      }
+    },
+    {
+      "id": "beat:hub:25:25_1",
+      "sectionId": "hub",
+      "swimGroupId": "2.3.1",
+      "routeGroupId": null,
+      "kind": "story",
+      "label": "2.3.1Cally的初步成果汇报",
+      "summary": "2.3.1Cally的初步成果汇报 → {name}！ 怎么了？ 何事？ 又遇到麻烦了？ Cally！ 我尝试反抗了 没有遇到麻烦啦 恭喜恭喜！ 什么样的反抗？ 终于开窍了？ 这次有同事要把工作推给我的时候 我直接拒绝了 我还说了句狠话 “你自己的工作你自己完成” 很大的进步！ 总算迈出第一步了 这……只是这样吗？ 我说完后他就走掉了 还不够吗…… 说出口后的感觉真好 但是这次我没有接下这个任务 原来也没有我想象的那么恐怖 我感觉，还不错？ 真好 没事，对你来说已经很好了 如果是我的话我会往他脸上吐唾沫 你看，你一味的忍让只会换来更大的压迫。一旦开始反抗，你失去的只会是枷锁 万里长征始于足下嘛，你已经踏出最重要的一步了 那个…… 那样感觉会被通报批评的把……哈哈…… {name}…… 嗯？ 怎么啦？ 没事，你直接说吧 就…… 那啥…… 你…… 能陪我…… 过生日吗？ 可以啊 我吗？ 没人愿",
+      "significance": "normal",
+      "channelId": "Cally",
+      "originConversationId": "25",
+      "actualJumpInfo": {
+        "flowchartId": "25",
+        "nodeId": "25_1"
+      },
+      "memberNodeIds": [
+        "outline:25:25_1",
+        "outline:25:25_4",
+        "outline:25:25_88",
+        "outline:25:25_89",
+        "outline:25:25_90",
+        "outline:25:25_93"
+      ],
+      "position": {
+        "x": 76,
+        "y": 102
+      },
+      "style": {
+        "width": "268px",
+        "height": "108px"
+      },
+      "badges": {
+        "minorChoices": 0,
+        "waitMinutes": 12,
+        "totalWaitSeconds": 720,
+        "waits": [
+          {
+            "outlineNodeId": "outline:25:25_88",
+            "varName": "Cally.C2_3_1Aliya_Cally",
+            "condition": "Cally.C2_3_1Aliya_Cally = true",
+            "isExternal": false,
+            "initialSatisfied": false
+          }
+        ],
+        "flagsSet": [
+          {
+            "varName": "Aliya.C3_1Cally_Aliya",
+            "kind": "gate",
+            "valueAssigned": true,
+            "outlineNodeId": "outline:25:25_90"
+          }
+        ],
+        "flagsChecked": [
+          {
+            "varName": "Cally.C2_3_1Aliya_Cally",
+            "kind": "gate",
+            "checkKind": "wait",
+            "expression": "Cally.C2_3_1Aliya_Cally = true",
+            "outlineNodeId": "outline:25:25_88"
+          }
+        ],
+        "activations": []
+      }
+    },
+    {
+      "id": "beat:hub:25:25_91",
+      "sectionId": "hub",
+      "swimGroupId": "2.3.1",
+      "routeGroupId": null,
+      "kind": "story",
+      "endingKind": "waitForever",
+      "label": "2.3.1Cally的初步成果汇报：这个地方应该不会被发现",
+      "summary": "准备好了 这个地方应该不会被发现 姑且算是准备了一个蛋糕…… 需要我做什么吗？ 你现在在哪？ 什么样子的蛋糕 额 额 额 祝福一下？ 厕所…… 临时自制的一个小蛋糕 $image{Cally在厕所过生日} 啊…… 有点尴尬…… 还有点惨兮兮的…… 生日快乐！ Cally生日快乐啊！ 哪惨兮兮了，生日就该快快乐乐的，生日快乐！ 谢谢你！ 本来以为要一个人在这里吃蛋糕了…… 你和公司其他人这么合不来吗？ 今天没有其他人祝你生日快乐吗？ 我…… 没有 我是在地球上的小地方出生的 我能感觉到其他人是有些嫌弃我的 可能是我太土了吧 和他们聊不来…… 他们对你偏见也太深了吧 凭啥看不起小地方出身的人？ 一点都聊不来？ 也没办法啦…… 几乎完全没有啥共同话题 能进泰瑞的大多家里都是泰瑞的 思考方式都不同…… 或者有钱去贵族学校读书的 只有极少数像我这样的是硬考上来的哈哈…… 我家是种果树的，能花钱供我一",
+      "significance": "normal",
+      "channelId": "Cally",
+      "originConversationId": "25",
+      "actualJumpInfo": {
+        "flowchartId": "25",
+        "nodeId": "25_37"
+      },
+      "memberNodeIds": [
+        "outline:25:25_37",
+        "outline:25:25_87",
+        "outline:25:25_91",
+        "outline:25:25_92",
+        "outline:25:25_94"
+      ],
+      "position": {
+        "x": 384,
+        "y": 102
+      },
+      "style": {
+        "width": "268px",
+        "height": "108px"
+      },
+      "badges": {
+        "minorChoices": 0,
+        "waitMinutes": 15,
+        "totalWaitSeconds": 900,
+        "waits": [
+          {
+            "outlineNodeId": "outline:25:25_91",
+            "varName": "Cally.C2_3_1Aliya_Cally_1",
+            "condition": "Cally.C2_3_1Aliya_Cally_1 = true",
+            "isExternal": false,
+            "initialSatisfied": false
+          }
+        ],
+        "flagsSet": [
+          {
+            "varName": "Team.C2_3_1Cally_team",
+            "kind": "gate",
+            "valueAssigned": true,
+            "outlineNodeId": "outline:25:25_92"
+          }
+        ],
+        "flagsChecked": [
+          {
+            "varName": "Cally.C2_3_1Aliya_Cally_1",
+            "kind": "gate",
+            "checkKind": "wait",
+            "expression": "Cally.C2_3_1Aliya_Cally_1 = true",
+            "outlineNodeId": "outline:25:25_91"
+          }
+        ],
+        "activations": []
+      }
+    },
+    {
+      "id": "beat:hub:3:16_1",
+      "sectionId": "hub",
+      "swimGroupId": "3.2.1",
+      "routeGroupId": null,
+      "kind": "story",
+      "label": "分配任务",
+      "summary": "分配任务 → @Aliya @{name} 该安排剩下每个人任务了 Kane你想办法去处理庭院的备用电路 这事也只有你能干了 我去搞定武器库权限的事情 中间可能会拜托{name}帮下忙 我能帮上什么忙啊 OK，只要是我能做的 那Aliya会去做什么？ 到时候你会知道的 到时候就拜托你了 Aliya就去仓库找找看有没有货运单 @Aliya @Aliya 她可能没看到，我去叫一下她 她在睡觉呢，我去把她叫醒 → 3.2.1Ryoko分配工作",
+      "significance": "normal",
+      "channelId": "Team",
+      "originConversationId": "17",
+      "actualJumpInfo": {
+        "flowchartId": "17",
+        "nodeId": "17_1"
+      },
+      "memberNodeIds": [
+        "outline:17:17_1",
+        "outline:17:17_3",
+        "outline:17:17_43",
+        "outline:17:17_44",
+        "outline:17:17_50",
+        "outline:17:17_53",
+        "outline:3:16_1"
+      ],
+      "position": {
+        "x": 2456,
+        "y": 102
+      },
+      "style": {
+        "width": "268px",
+        "height": "108px"
+      },
+      "badges": {
+        "minorChoices": 0,
+        "waitMinutes": 0,
+        "totalWaitSeconds": 0,
+        "waits": [
+          {
+            "outlineNodeId": "outline:17:17_3",
+            "varName": "Team.C3_2Aliya_team",
+            "condition": "Team.C3_2Aliya_team = true",
+            "isExternal": false,
+            "initialSatisfied": false
+          },
+          {
+            "outlineNodeId": "outline:17:17_43",
+            "varName": "Team.C3_2Kane_team",
+            "condition": "Team.C3_2Kane_team = true",
+            "isExternal": false,
+            "initialSatisfied": false
+          },
+          {
+            "outlineNodeId": "outline:17:17_44",
+            "varName": "Team.C2_3_1Cally_team",
+            "condition": "Team.C2_3_1Cally_team = true",
+            "isExternal": false,
+            "initialSatisfied": false
+          }
+        ],
+        "flagsSet": [
+          {
+            "varName": "Aliya.C3_1Team_Aliya_2",
+            "kind": "gate",
+            "valueAssigned": true,
+            "outlineNodeId": "outline:17:17_50"
+          }
+        ],
+        "flagsChecked": [
+          {
+            "varName": "Team.C3_2Aliya_team",
+            "kind": "gate",
+            "checkKind": "wait",
+            "expression": "Team.C3_2Aliya_team = true",
+            "outlineNodeId": "outline:17:17_3"
+          },
+          {
+            "varName": "Team.C3_2Kane_team",
+            "kind": "gate",
+            "checkKind": "wait",
+            "expression": "Team.C3_2Kane_team = true",
+            "outlineNodeId": "outline:17:17_43"
+          },
+          {
+            "varName": "Team.C2_3_1Cally_team",
+            "kind": "gate",
+            "checkKind": "wait",
+            "expression": "Team.C2_3_1Cally_team = true",
+            "outlineNodeId": "outline:17:17_44"
+          }
+        ],
+        "activations": []
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "gate:beat:hub:14:14_1->beat:hub:25:25_1:Cally.C2_3_1Aliya_Cally",
+      "source": "beat:hub:14:14_1",
+      "target": "beat:hub:25:25_1",
+      "kind": "gate",
+      "label": "⛓ Cally.C2_3_1Aliya_Cally = true",
+      "flagNames": [
+        "Cally.C2_3_1Aliya_Cally"
+      ]
+    },
+    {
+      "id": "gate:beat:hub:14:14_101->beat:hub:17:17_52:Team.C3_2_1Aliya_team",
+      "source": "beat:hub:14:14_101",
+      "target": "beat:hub:17:17_52",
+      "kind": "gate",
+      "label": "⛓ Team.C3_2_1Aliya_team = true",
+      "flagNames": [
+        "Team.C3_2_1Aliya_team"
+      ]
+    },
+    {
+      "id": "gate:beat:hub:14:14_98->beat:hub:25:25_91:Cally.C2_3_1Aliya_Cally_1",
+      "source": "beat:hub:14:14_98",
+      "target": "beat:hub:25:25_91",
+      "kind": "gate",
+      "label": "⛓ Cally.C2_3_1Aliya_Cally_1 = true",
+      "flagNames": [
+        "Cally.C2_3_1Aliya_Cally_1"
+      ]
+    },
+    {
+      "id": "gate:beat:hub:14:14_98->beat:hub:3:16_1:Team.C3_2Aliya_team",
+      "source": "beat:hub:14:14_98",
+      "target": "beat:hub:3:16_1",
+      "kind": "gate",
+      "label": "⛓ Team.C3_2Aliya_team = true",
+      "flagNames": [
+        "Team.C3_2Aliya_team"
+      ]
+    },
+    {
+      "id": "gate:beat:hub:17:17_52->beat:hub:14:14_113:Aliya.C3_1Team_Aliya_1",
+      "source": "beat:hub:17:17_52",
+      "target": "beat:hub:14:14_113",
+      "kind": "gate",
+      "label": "⛓ Aliya.C3_1Team_Aliya_1 = true",
+      "flagNames": [
+        "Aliya.C3_1Team_Aliya_1"
+      ]
+    },
+    {
+      "id": "gate:beat:hub:25:25_1->beat:hub:14:14_98:Aliya.C3_1Cally_Aliya",
+      "source": "beat:hub:25:25_1",
+      "target": "beat:hub:14:14_98",
+      "kind": "gate",
+      "label": "⛓ Aliya.C3_1Cally_Aliya = true",
+      "flagNames": [
+        "Aliya.C3_1Cally_Aliya"
+      ]
+    },
+    {
+      "id": "gate:beat:hub:25:25_91->beat:hub:3:16_1:Team.C2_3_1Cally_team",
+      "source": "beat:hub:25:25_91",
+      "target": "beat:hub:3:16_1",
+      "kind": "gate",
+      "label": "⛓ Team.C2_3_1Cally_team = true",
+      "flagNames": [
+        "Team.C2_3_1Cally_team"
+      ]
+    },
+    {
+      "id": "gate:beat:hub:3:16_1->beat:hub:14:14_101:Aliya.C3_1Team_Aliya_2",
+      "source": "beat:hub:3:16_1",
+      "target": "beat:hub:14:14_101",
+      "kind": "gate",
+      "label": "⛓ Aliya.C3_1Team_Aliya_2 = true",
+      "flagNames": [
+        "Aliya.C3_1Team_Aliya_2"
+      ]
+    }
+  ]
+}

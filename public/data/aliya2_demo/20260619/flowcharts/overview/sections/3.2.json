@@ -1,0 +1,434 @@
+{
+  "version": 1,
+  "sectionId": "3.2",
+  "chapterId": "chapter-1",
+  "kind": "standard",
+  "title": {
+    "zh-cn": "3.2 群消息和Oleg两边传话",
+    "en-us": "3.2 群消息和Oleg两边传话"
+  },
+  "channelIds": [
+    "Kane",
+    "Oleg"
+  ],
+  "bounds": {
+    "width": 332,
+    "height": 860
+  },
+  "swimGroups": [],
+  "routeBoxes": [],
+  "incomingLinks": [
+    {
+      "otherSectionId": "2.2",
+      "kind": "unlock",
+      "count": 1,
+      "variables": [
+        "Kane.C2_2Team_Kane_1"
+      ],
+      "localBeatIds": [
+        "beat:3.2:29:29_1"
+      ]
+    },
+    {
+      "otherSectionId": "2.3",
+      "kind": "unlock",
+      "count": 1,
+      "variables": [
+        "Kane.C3_2Oleg_Kane_1"
+      ],
+      "localBeatIds": [
+        "beat:3.2:29:29_1"
+      ]
+    }
+  ],
+  "outgoingLinks": [
+    {
+      "otherSectionId": "hub",
+      "kind": "unlock",
+      "count": 1,
+      "variables": [
+        "Team.C3_2Kane_team"
+      ],
+      "localBeatIds": [
+        "beat:3.2:29:29_14"
+      ]
+    }
+  ],
+  "beats": [
+    {
+      "id": "beat:3.2:29:29_1",
+      "sectionId": "3.2",
+      "swimGroupId": null,
+      "routeGroupId": null,
+      "kind": "story",
+      "label": "群消息和Oleg两边传话",
+      "summary": "3.2群消息和Oleg两边传话 → @{name}，联系上Oleg没 Oleg.OlegConnect=true Oleg.OlegConnect=false Oleg.OlegConnect=true：联系上了 Oleg.OlegConnect=true：正在说话呢 Oleg.OlegConnect=false：还没联系 Oleg.OlegConnect=false：我忘记他账号了 Oleg.OlegConnect=false：麻烦尽快了 Oleg.OlegConnect=false：$num{Oleg} → Oleg需要我证明我认识你… 快告诉我一些只有你和Oleg知道的事情！ 你朋友的疑心病太重了！他完全不相信我 $emoji{欸欸欸} 我想想啊… 你这么对他说… 他第一次和他妻子约会的时候借了我的裤子 他自己的因为第一次约会太紧张，在做深蹲放松的时候撕裂了 这样他应该就会相信你了 ",
+      "significance": "normal",
+      "channelId": "Kane",
+      "originConversationId": "29",
+      "actualJumpInfo": {
+        "flowchartId": "29",
+        "nodeId": "29_1"
+      },
+      "memberNodeIds": [
+        "outline:29:29_1",
+        "outline:29:29_20",
+        "outline:29:29_23",
+        "outline:29:29_3",
+        "outline:29:31_1",
+        "outline:29:31_14"
+      ],
+      "position": {
+        "x": 32,
+        "y": 32
+      },
+      "style": {
+        "width": "268px",
+        "height": "108px"
+      },
+      "badges": {
+        "minorChoices": 0,
+        "waitMinutes": 0,
+        "totalWaitSeconds": 0,
+        "waits": [
+          {
+            "outlineNodeId": "outline:29:29_20",
+            "varName": "Kane.C3_2Oleg_Kane_1",
+            "condition": "Kane.C3_2Oleg_Kane_1 = true",
+            "isExternal": false,
+            "initialSatisfied": false
+          },
+          {
+            "outlineNodeId": "outline:29:29_23",
+            "varName": "Kane.C2_2Team_Kane_1",
+            "condition": "Kane.C2_2Team_Kane_1 = true",
+            "isExternal": false,
+            "initialSatisfied": false
+          }
+        ],
+        "flagsSet": [
+          {
+            "varName": "Oleg.C3_2Kane_Oleg_1",
+            "kind": "gate",
+            "valueAssigned": true,
+            "outlineNodeId": "outline:29:31_14"
+          }
+        ],
+        "flagsChecked": [
+          {
+            "varName": "Kane.C3_2Oleg_Kane_1",
+            "kind": "gate",
+            "checkKind": "wait",
+            "expression": "Kane.C3_2Oleg_Kane_1 = true",
+            "outlineNodeId": "outline:29:29_20"
+          },
+          {
+            "varName": "Kane.C2_2Team_Kane_1",
+            "kind": "gate",
+            "checkKind": "wait",
+            "expression": "Kane.C2_2Team_Kane_1 = true",
+            "outlineNodeId": "outline:29:29_23"
+          },
+          {
+            "varName": "Oleg.OlegConnect",
+            "kind": "external",
+            "checkKind": "afterWait",
+            "expression": "OlegConnect = true",
+            "outlineNodeId": "outline:29:29_3"
+          }
+        ],
+        "activations": []
+      }
+    },
+    {
+      "id": "beat:3.2:29:29_14",
+      "sectionId": "3.2",
+      "swimGroupId": null,
+      "routeGroupId": null,
+      "kind": "story",
+      "endingKind": "waitForever",
+      "label": "回应：Oleg建议可以通过仓库… / 我们可以通过仓库货单来确…",
+      "summary": "Oleg建议可以通过仓库货物的货单了解你们所在的位置 我们可以通过仓库货单来确定基地的位置 这个主意不错，我去和Ryoko讨论一下 看看具体怎么分工 → 永久等待：3.2群消息和Oleg两边传话",
+      "significance": "normal",
+      "channelId": "Kane",
+      "originConversationId": "29",
+      "actualJumpInfo": {
+        "flowchartId": "29",
+        "nodeId": "29_12"
+      },
+      "memberNodeIds": [
+        "outline:29:29_12",
+        "outline:29:29_14",
+        "outline:29:29_21",
+        "outline:29:29_22"
+      ],
+      "position": {
+        "x": 32,
+        "y": 720
+      },
+      "style": {
+        "width": "268px",
+        "height": "108px"
+      },
+      "badges": {
+        "minorChoices": 0,
+        "waitMinutes": 0,
+        "totalWaitSeconds": 0,
+        "waits": [
+          {
+            "outlineNodeId": "outline:29:29_14",
+            "varName": "Kane.C3_2Oleg_Kane_4",
+            "condition": "Kane.C3_2Oleg_Kane_4 = true",
+            "isExternal": false,
+            "initialSatisfied": false
+          }
+        ],
+        "flagsSet": [
+          {
+            "varName": "Team.C3_2Kane_team",
+            "kind": "gate",
+            "valueAssigned": true,
+            "outlineNodeId": "outline:29:29_21"
+          }
+        ],
+        "flagsChecked": [
+          {
+            "varName": "Kane.C3_2Oleg_Kane_4",
+            "kind": "gate",
+            "checkKind": "wait",
+            "expression": "Kane.C3_2Oleg_Kane_4 = true",
+            "outlineNodeId": "outline:29:29_14"
+          }
+        ],
+        "activations": []
+      }
+    },
+    {
+      "id": "beat:3.2:29:29_16",
+      "sectionId": "3.2",
+      "swimGroupId": null,
+      "routeGroupId": null,
+      "kind": "story",
+      "label": "Kane对话框-3",
+      "summary": "感觉还是不怎么信任我？ 事情进展不顺利，有没有有说服力的证据？ Oleg这个人容易对他人起疑 把这个发给他 $image{Ryoko和Kane的合影} 对了，问问他Milia怎么样？ Milia是他的妻子，也是我以前在谷神星矿区的朋友",
+      "significance": "normal",
+      "channelId": "Kane",
+      "originConversationId": "30",
+      "actualJumpInfo": {
+        "flowchartId": "29",
+        "nodeId": "30_1"
+      },
+      "memberNodeIds": [
+        "outline:29:29_16",
+        "outline:29:30_1",
+        "outline:29:30_6"
+      ],
+      "position": {
+        "x": 32,
+        "y": 376
+      },
+      "style": {
+        "width": "268px",
+        "height": "108px"
+      },
+      "badges": {
+        "minorChoices": 0,
+        "waitMinutes": 0,
+        "totalWaitSeconds": 0,
+        "waits": [
+          {
+            "outlineNodeId": "outline:29:29_16",
+            "varName": "Kane.C3_2Oleg_Kane_3",
+            "condition": "Kane.C3_2Oleg_Kane_3 = true",
+            "isExternal": false,
+            "initialSatisfied": false
+          }
+        ],
+        "flagsSet": [
+          {
+            "varName": "Oleg.C3_2Kane_Oleg_3",
+            "kind": "gate",
+            "valueAssigned": true,
+            "outlineNodeId": "outline:29:30_6"
+          }
+        ],
+        "flagsChecked": [
+          {
+            "varName": "Kane.C3_2Oleg_Kane_3",
+            "kind": "gate",
+            "checkKind": "wait",
+            "expression": "Kane.C3_2Oleg_Kane_3 = true",
+            "outlineNodeId": "outline:29:29_16"
+          }
+        ],
+        "activations": []
+      }
+    },
+    {
+      "id": "beat:3.2:8:13_35",
+      "sectionId": "3.2",
+      "swimGroupId": null,
+      "routeGroupId": null,
+      "kind": "story",
+      "label": "回应：你第一次和你妻… / 听说你第一次约… / 你第一次和K…",
+      "summary": "你第一次和你妻子约会的时候向Kane借了裤子 听说你第一次约会的故事很有趣啊~ 你第一次和Kane约会的时候，向他借了裤子 …… 说下去 白痴… 找我什么事 他还说你是因为约会紧张，才把裤子撕裂的 我们有一件事情想请你帮忙 Kane说这件事情只能找你帮忙 直接点 没兴趣 找我什么事 那你干嘛还要问我？！ 可是Kane确实需要你的帮助 那怎样你才愿意帮忙呢？ 我没兴趣帮一个消失了十几年又突然出现的人 另外，他为什么不主动联系我？ 他现在无法对外联系，只能由我来转述 Kane已经死了，而我是能够和死去亡灵对话的通灵者 他正在执行秘密研究，不能让任何人追踪到他的位置 是么 很好，我的好奇心已经消失了 你可以滚了 你说话一直都这么讨人嫌么？ 应该会有很多人觉得你很友善吧？ 好吧… ……",
+      "significance": "normal",
+      "channelId": "Oleg",
+      "originConversationId": "13",
+      "actualJumpInfo": {
+        "flowchartId": "8",
+        "nodeId": "13_36"
+      },
+      "memberNodeIds": [
+        "outline:8:13_35",
+        "outline:8:13_36",
+        "outline:8:13_61"
+      ],
+      "position": {
+        "x": 32,
+        "y": 204
+      },
+      "style": {
+        "width": "268px",
+        "height": "108px"
+      },
+      "badges": {
+        "minorChoices": 0,
+        "waitMinutes": 0,
+        "totalWaitSeconds": 0,
+        "waits": [
+          {
+            "outlineNodeId": "outline:8:13_35",
+            "varName": "Oleg.C3_2Kane_Oleg_1",
+            "condition": "Oleg.C3_2Kane_Oleg_1 = true",
+            "isExternal": false,
+            "initialSatisfied": false
+          }
+        ],
+        "flagsSet": [
+          {
+            "varName": "Kane.C3_2Oleg_Kane_3",
+            "kind": "gate",
+            "valueAssigned": true,
+            "outlineNodeId": "outline:8:13_61"
+          }
+        ],
+        "flagsChecked": [
+          {
+            "varName": "Oleg.C3_2Kane_Oleg_1",
+            "kind": "gate",
+            "checkKind": "wait",
+            "expression": "Oleg.C3_2Kane_Oleg_1 = true",
+            "outlineNodeId": "outline:8:13_35"
+          }
+        ],
+        "activations": []
+      }
+    },
+    {
+      "id": "beat:3.2:8:13_62",
+      "sectionId": "3.2",
+      "swimGroupId": null,
+      "routeGroupId": null,
+      "kind": "story",
+      "endingKind": "waitForever",
+      "label": "回应：这是Kane让我发给你的… / 这样你总能相信我了吧！",
+      "summary": "这是Kane让我发给你的照片 这样你总能相信我了吧！ $image{Ryoko和Kane的合影} 软件分析照片没有经过任何处理或修改 另外，Kane向你妻子Milia问好，询问她现在怎么样？ Kane询问MIlia最近怎么样？ …… Milia一切都好，只是最近不在矿上工作了 这么转告他就好 这么多年了，这家伙竟然没什么变化 说吧，你找我做什么事？ Kane现在被泰瑞整到了月球一个基地做研究，他需要你帮他确定具体位置 Kane被软禁在月球一个地方了，你得去帮帮他 还没有确定基地的具体位置是么？ 不行 无论是时间还是距离，这个忙我都帮不上 你们去烦别人吧 好吧，看来你也没有Kane说的很厉害 那我们只能想别的办法了 感谢你成功的浪费了我的时间… 不过… 也许你可以让Kane调查一下货舱 任何地方想要长期维持运转，一定需要外部源源不断的提供物资 找到货仓，就有可能找到货单信息 这样起码可以确定",
+      "significance": "normal",
+      "channelId": "Oleg",
+      "originConversationId": "13",
+      "actualJumpInfo": {
+        "flowchartId": "8",
+        "nodeId": "13_63"
+      },
+      "memberNodeIds": [
+        "outline:8:13_62",
+        "outline:8:13_63",
+        "outline:8:13_81",
+        "outline:8:13_83"
+      ],
+      "position": {
+        "x": 32,
+        "y": 548
+      },
+      "style": {
+        "width": "268px",
+        "height": "108px"
+      },
+      "badges": {
+        "minorChoices": 0,
+        "waitMinutes": 0,
+        "totalWaitSeconds": 0,
+        "waits": [
+          {
+            "outlineNodeId": "outline:8:13_62",
+            "varName": "Oleg.C3_2Kane_Oleg_3",
+            "condition": "Oleg.C3_2Kane_Oleg_3 = true",
+            "isExternal": false,
+            "initialSatisfied": false
+          }
+        ],
+        "flagsSet": [
+          {
+            "varName": "Kane.C3_2Oleg_Kane_4",
+            "kind": "gate",
+            "valueAssigned": true,
+            "outlineNodeId": "outline:8:13_81"
+          }
+        ],
+        "flagsChecked": [
+          {
+            "varName": "Oleg.C3_2Kane_Oleg_3",
+            "kind": "gate",
+            "checkKind": "wait",
+            "expression": "Oleg.C3_2Kane_Oleg_3 = true",
+            "outlineNodeId": "outline:8:13_62"
+          }
+        ],
+        "activations": []
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "gate:beat:3.2:29:29_1->beat:3.2:8:13_35:Oleg.C3_2Kane_Oleg_1",
+      "source": "beat:3.2:29:29_1",
+      "target": "beat:3.2:8:13_35",
+      "kind": "gate",
+      "label": "⛓ Oleg.C3_2Kane_Oleg_1 = true",
+      "flagNames": [
+        "Oleg.C3_2Kane_Oleg_1"
+      ]
+    },
+    {
+      "id": "gate:beat:3.2:29:29_16->beat:3.2:8:13_62:Oleg.C3_2Kane_Oleg_3",
+      "source": "beat:3.2:29:29_16",
+      "target": "beat:3.2:8:13_62",
+      "kind": "gate",
+      "label": "⛓ Oleg.C3_2Kane_Oleg_3 = true",
+      "flagNames": [
+        "Oleg.C3_2Kane_Oleg_3"
+      ]
+    },
+    {
+      "id": "gate:beat:3.2:8:13_35->beat:3.2:29:29_16:Kane.C3_2Oleg_Kane_3",
+      "source": "beat:3.2:8:13_35",
+      "target": "beat:3.2:29:29_16",
+      "kind": "gate",
+      "label": "⛓ Kane.C3_2Oleg_Kane_3 = true",
+      "flagNames": [
+        "Kane.C3_2Oleg_Kane_3"
+      ]
+    },
+    {
+      "id": "gate:beat:3.2:8:13_62->beat:3.2:29:29_14:Kane.C3_2Oleg_Kane_4",
+      "source": "beat:3.2:8:13_62",
+      "target": "beat:3.2:29:29_14",
+      "kind": "gate",
+      "label": "⛓ Kane.C3_2Oleg_Kane_4 = true",
+      "flagNames": [
+        "Kane.C3_2Oleg_Kane_4"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "sectionId": "3.12",
+  "chapterId": "chapter-3",
+  "kind": "standard",
+  "title": {
+    "zh-cn": "3.12 Aliya被抓",
+    "en-us": "3.12 Aliya被抓"
+  },
+  "channelIds": [
+    "Outside"
+  ],
+  "bounds": {
+    "width": 332,
+    "height": 172
+  },
+  "swimGroups": [],
+  "routeBoxes": [],
+  "incomingLinks": [
+    {
+      "otherSectionId": "3.10",
+      "kind": "unlock",
+      "count": 1,
+      "variables": [
+        "Aliya.C3_12Windy_Aliya"
+      ],
+      "localBeatIds": [
+        "beat:3.12:19:19_1"
+      ]
+    },
+    {
+      "otherSectionId": "3.8",
+      "kind": "sequence",
+      "count": 1,
+      "variables": [],
+      "localBeatIds": [
+        "beat:3.12:19:19_1"
+      ]
+    }
+  ],
+  "outgoingLinks": [],
+  "beats": [
+    {
+      "id": "beat:3.12:19:19_1",
+      "sectionId": "3.12",
+      "swimGroupId": null,
+      "routeGroupId": null,
+      "kind": "story",
+      "endingKind": "waitForever",
+      "label": "Aliya被抓",
+      "summary": "3.12Aliya被抓 → Aliya？你已经离开仓库了吗？ Aliya？还有什么新发现吗？ 我还在仓库里… 刚刚进来了两个警卫 我被他们堵在这里了… 先找个地方藏起来！ 跟他们说你是来取物资的可以么？ 悄悄从他们身边溜走 我现在藏在仓库最里面的角落里 当然不行啦 怎么可能啦，一定会被发现的！ 他们看上去在清点货物 没有得到授权 我又不是特工… 看样子一定会到我这里了… 人偶是不能来到这里的 希望Kane和Ryoko那里没事… 我刚刚已经把之前的聊天记录都删除了 你刚刚发的这几句也别忘了… 会不会还有别的办法？ 好，好的 没时间了，他们离我越来越近了… 我知道的啦！ 他们应该很快就会发现我了… Aliya? 哈喽？ Aliya？ 你还好吗… [试玩Demo结束] → 永久等待：3.12Aliya被抓",
+      "significance": "normal",
+      "channelId": "Outside",
+      "originConversationId": "19",
+      "actualJumpInfo": {
+        "flowchartId": "19",
+        "nodeId": "19_1"
+      },
+      "memberNodeIds": [
+        "outline:19:19_1",
+        "outline:19:19_12",
+        "outline:19:19_13",
+        "outline:19:19_35",
+        "outline:19:19_36",
+        "outline:19:19_4"
+      ],
+      "position": {
+        "x": 32,
+        "y": 32
+      },
+      "style": {
+        "width": "268px",
+        "height": "108px"
+      },
+      "badges": {
+        "minorChoices": 0,
+        "waitMinutes": 2,
+        "totalWaitSeconds": 120,
+        "waits": [
+          {
+            "outlineNodeId": "outline:19:19_36",
+            "varName": "Aliya.C3_12Windy_Aliya",
+            "condition": "Aliya.C3_12Windy_Aliya = true",
+            "isExternal": false,
+            "initialSatisfied": false
+          }
+        ],
+        "flagsSet": [],
+        "flagsChecked": [
+          {
+            "varName": "Aliya.C3_12Windy_Aliya",
+            "kind": "gate",
+            "checkKind": "wait",
+            "expression": "Aliya.C3_12Windy_Aliya = true",
+            "outlineNodeId": "outline:19:19_36"
+          }
+        ],
+        "activations": []
+      }
+    }
+  ],
+  "edges": []
+}

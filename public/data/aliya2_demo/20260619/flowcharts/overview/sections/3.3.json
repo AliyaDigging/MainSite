@@ -1,0 +1,92 @@
+{
+  "version": 1,
+  "sectionId": "3.3",
+  "chapterId": "chapter-3",
+  "kind": "standard",
+  "title": {
+    "zh-cn": "3.3 与Aliya做计划潜入仓库",
+    "en-us": "3.3 与Aliya做计划潜入仓库"
+  },
+  "channelIds": [
+    "Aliya"
+  ],
+  "bounds": {
+    "width": 332,
+    "height": 172
+  },
+  "swimGroups": [],
+  "routeBoxes": [],
+  "incomingLinks": [
+    {
+      "otherSectionId": "hub",
+      "kind": "sequence",
+      "count": 1,
+      "variables": [],
+      "localBeatIds": [
+        "beat:3.3:23:23_1"
+      ]
+    }
+  ],
+  "outgoingLinks": [
+    {
+      "otherSectionId": "3.4",
+      "kind": "unlock",
+      "count": 1,
+      "variables": [
+        "Aliya.C3_3Aliya_Outside"
+      ],
+      "localBeatIds": [
+        "beat:3.3:23:23_1"
+      ]
+    }
+  ],
+  "beats": [
+    {
+      "id": "beat:3.3:23:23_1",
+      "sectionId": "3.3",
+      "swimGroupId": null,
+      "routeGroupId": null,
+      "kind": "story",
+      "endingKind": "waitForever",
+      "label": "与Aliya做计划潜入仓库",
+      "summary": "{name}，关于进入仓库的事，我想到了三种方法 但是我心里还是有些忐忑… 如果失败了… 犹豫才会失败！要试着相信自己才对 你可以先把方法说出来，我们一起看看哪个更合适 那让我们一起做决定，一起面对 …… 有你在身边真好 你说得对 那我先说一下这三种方法分别是什么？ 谢谢你，{name} 第一个是Ryoko给我的信息 她之前进入仓库的时候曾经观察过那里 她说仓库顶的通风管并不是独立设计，而是和其他房间联通的 最重要的是，其中有一个地面通风口在人偶可以活动的走廊 只要从那里进入就能直接进入仓库！ 那现在只要想办法找到打开通风口就可以了 听上去很简单啊，就选这个办法吧！ 走廊里不断有人经过，不太可能隐秘打开通风口吧？ 没那么简单 你说得对，关于这点我也想到了解决办法 走廊在工作时间时常有人经过 我可以尝试做一种刺鼻的挥发物质偷偷放入通风口 所以需要想一个办法，可以公开打开通风口 只要有安保闻到",
+      "significance": "normal",
+      "channelId": "Aliya",
+      "originConversationId": "23",
+      "actualJumpInfo": {
+        "flowchartId": "23",
+        "nodeId": "23_1"
+      },
+      "memberNodeIds": [
+        "outline:23:23_1",
+        "outline:23:23_35",
+        "outline:23:23_36"
+      ],
+      "position": {
+        "x": 32,
+        "y": 32
+      },
+      "style": {
+        "width": "268px",
+        "height": "108px"
+      },
+      "badges": {
+        "minorChoices": 0,
+        "waitMinutes": 0,
+        "totalWaitSeconds": 0,
+        "waits": [],
+        "flagsSet": [
+          {
+            "varName": "Aliya.C3_3Aliya_Outside",
+            "kind": "gate",
+            "valueAssigned": true,
+            "outlineNodeId": "outline:23:23_35"
+          }
+        ],
+        "flagsChecked": [],
+        "activations": []
+      }
+    }
+  ],
+  "edges": []
+}

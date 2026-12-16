@@ -1,0 +1,443 @@
+{
+  "version": 1,
+  "sectionId": "1.1",
+  "chapterId": "chapter-1",
+  "kind": "standard",
+  "title": {
+    "zh-cn": "1.1 Aliya在太空里被抓",
+    "en-us": "1.1 Aliya在太空里被抓"
+  },
+  "channelIds": [
+    "04510121",
+    "Aliya",
+    "Outside",
+    "Police"
+  ],
+  "bounds": {
+    "width": 332,
+    "height": 860
+  },
+  "swimGroups": [],
+  "routeBoxes": [],
+  "incomingLinks": [],
+  "outgoingLinks": [
+    {
+      "otherSectionId": "1.2",
+      "kind": "activation",
+      "count": 1,
+      "variables": [],
+      "localBeatIds": [
+        "beat:1.1:32:36_48"
+      ]
+    },
+    {
+      "otherSectionId": "2.1",
+      "kind": "activation",
+      "count": 1,
+      "variables": [],
+      "localBeatIds": [
+        "beat:1.1:32:36_48"
+      ]
+    },
+    {
+      "otherSectionId": "2.1",
+      "kind": "sequence",
+      "count": 1,
+      "variables": [],
+      "localBeatIds": [
+        "beat:1.1:32:36_48"
+      ]
+    }
+  ],
+  "beats": [
+    {
+      "id": "beat:1.1:20:20_1",
+      "sectionId": "1.1",
+      "swimGroupId": null,
+      "routeGroupId": null,
+      "kind": "story",
+      "label": "警察",
+      "summary": "联络成功 / 喂？ / 收到！",
+      "significance": "normal",
+      "channelId": "Police",
+      "originConversationId": "20",
+      "actualJumpInfo": {
+        "flowchartId": "20",
+        "nodeId": "20_1"
+      },
+      "memberNodeIds": [
+        "outline:20:20_1",
+        "outline:20:20_19"
+      ],
+      "position": {
+        "x": 32,
+        "y": 32
+      },
+      "style": {
+        "width": "268px",
+        "height": "108px"
+      },
+      "badges": {
+        "minorChoices": 0,
+        "waitMinutes": 0,
+        "totalWaitSeconds": 0,
+        "waits": [],
+        "flagsSet": [
+          {
+            "varName": "Aliya.C1_1Police_Aliya",
+            "kind": "gate",
+            "valueAssigned": true,
+            "outlineNodeId": "outline:20:20_19"
+          }
+        ],
+        "flagsChecked": [],
+        "activations": []
+      }
+    },
+    {
+      "id": "beat:1.1:20:20_27",
+      "sectionId": "1.1",
+      "swimGroupId": null,
+      "routeGroupId": null,
+      "kind": "story",
+      "label": "等待后：喂你好，我是执行这次任务的警员",
+      "summary": "喂你好，我是执行这次任务的警员 编号1865 为了确保任务进展顺利，请时刻保持沟通 好的 求求你一定要动作快一些啊！ 我们会尽最大努力来保证目标的安全",
+      "significance": "normal",
+      "channelId": "Police",
+      "originConversationId": "20",
+      "actualJumpInfo": {
+        "flowchartId": "20",
+        "nodeId": "20_21"
+      },
+      "memberNodeIds": [
+        "outline:20:20_21",
+        "outline:20:20_25",
+        "outline:20:20_27"
+      ],
+      "position": {
+        "x": 32,
+        "y": 376
+      },
+      "style": {
+        "width": "268px",
+        "height": "108px"
+      },
+      "badges": {
+        "minorChoices": 0,
+        "waitMinutes": 0,
+        "totalWaitSeconds": 0,
+        "waits": [
+          {
+            "outlineNodeId": "outline:20:20_27",
+            "varName": "Police.C1_1Aliya_Police",
+            "condition": "Police.C1_1Aliya_Police = true",
+            "isExternal": false,
+            "initialSatisfied": false
+          }
+        ],
+        "flagsSet": [
+          {
+            "varName": "Aliya.C1_1Police_Aliya_2",
+            "kind": "gate",
+            "valueAssigned": true,
+            "outlineNodeId": "outline:20:20_25"
+          }
+        ],
+        "flagsChecked": [
+          {
+            "varName": "Police.C1_1Aliya_Police",
+            "kind": "gate",
+            "checkKind": "wait",
+            "expression": "Police.C1_1Aliya_Police = true",
+            "outlineNodeId": "outline:20:20_27"
+          }
+        ],
+        "activations": []
+      }
+    },
+    {
+      "id": "beat:1.1:20:20_28",
+      "sectionId": "1.1",
+      "swimGroupId": null,
+      "routeGroupId": null,
+      "kind": "story",
+      "endingKind": "waitForever",
+      "label": "回应：你们到哪了！我… / 不是，你们**… / 能不能快一点！",
+      "summary": "永久等待：1.1警察 → 你们到哪了！我朋友现在很危险 不是，你们***到哪了！ 能不能快一点！ 抱歉 因为不可抗力任务取消了 你******** 什么意思？我听不懂啊！ 你们不来我们要怎么办！？ 喂喂喂？ 你个**** 求你了！",
+      "significance": "normal",
+      "channelId": "Police",
+      "originConversationId": "20",
+      "actualJumpInfo": {
+        "flowchartId": "20",
+        "nodeId": "20_29"
+      },
+      "memberNodeIds": [
+        "outline:20:20_26",
+        "outline:20:20_28",
+        "outline:20:20_29"
+      ],
+      "position": {
+        "x": 32,
+        "y": 720
+      },
+      "style": {
+        "width": "268px",
+        "height": "108px"
+      },
+      "badges": {
+        "minorChoices": 0,
+        "waitMinutes": 0,
+        "totalWaitSeconds": 0,
+        "waits": [
+          {
+            "outlineNodeId": "outline:20:20_28",
+            "varName": "Police.C1_1Aliya_Police_3",
+            "condition": "Police.C1_1Aliya_Police_3 = true",
+            "isExternal": false,
+            "initialSatisfied": false
+          }
+        ],
+        "flagsSet": [],
+        "flagsChecked": [
+          {
+            "varName": "Police.C1_1Aliya_Police_3",
+            "kind": "gate",
+            "checkKind": "wait",
+            "expression": "Police.C1_1Aliya_Police_3 = true",
+            "outlineNodeId": "outline:20:20_28"
+          }
+        ],
+        "activations": []
+      }
+    },
+    {
+      "id": "beat:1.1:32:32_1",
+      "sectionId": "1.1",
+      "swimGroupId": null,
+      "routeGroupId": null,
+      "kind": "story",
+      "label": "Aliya在太空里被抓",
+      "summary": "1.1Aliya在太空里被抓 → 哈喽，能听到吗？ / 喂喂喂喂喂喂喂 / 怎么没反应了 → $image{Aliya看向飞船窗外的地球} / 怎么样？ / 这样你也可以看到了",
+      "significance": "normal",
+      "channelId": "Outside",
+      "originConversationId": "32",
+      "actualJumpInfo": {
+        "flowchartId": "32",
+        "nodeId": "32_1"
+      },
+      "memberNodeIds": [
+        "outline:32:32_1",
+        "outline:32:33_1",
+        "outline:32:34_1",
+        "outline:32:35_1",
+        "outline:32:36_1",
+        "outline:32:36_23",
+        "outline:32:36_24",
+        "outline:32:36_57"
+      ],
+      "position": {
+        "x": 32,
+        "y": 204
+      },
+      "style": {
+        "width": "268px",
+        "height": "108px"
+      },
+      "badges": {
+        "minorChoices": 0,
+        "waitMinutes": 0,
+        "totalWaitSeconds": 0,
+        "waits": [
+          {
+            "outlineNodeId": "outline:32:36_23",
+            "varName": "Aliya.C1_1Police_Aliya",
+            "condition": "Aliya.C1_1Police_Aliya = true",
+            "isExternal": false,
+            "initialSatisfied": false
+          }
+        ],
+        "flagsSet": [
+          {
+            "varName": "Police.C1_1Aliya_Police",
+            "kind": "gate",
+            "valueAssigned": true,
+            "outlineNodeId": "outline:32:36_57"
+          }
+        ],
+        "flagsChecked": [
+          {
+            "varName": "Aliya.C1_1Police_Aliya",
+            "kind": "gate",
+            "checkKind": "wait",
+            "expression": "Aliya.C1_1Police_Aliya = true",
+            "outlineNodeId": "outline:32:36_23"
+          }
+        ],
+        "activations": []
+      }
+    },
+    {
+      "id": "beat:1.1:32:36_48",
+      "sectionId": "1.1",
+      "swimGroupId": null,
+      "routeGroupId": null,
+      "kind": "story",
+      "label": "发现不明飞船靠近",
+      "summary": "1.1Aliya在太空里被抓 → 躲哪里躲哪里 → 发现不明飞船靠近",
+      "significance": "normal",
+      "channelId": "04510121",
+      "originConversationId": "36",
+      "actualJumpInfo": {
+        "flowchartId": "32",
+        "nodeId": "36_2"
+      },
+      "memberNodeIds": [
+        "outline:32:32_3",
+        "outline:32:32_4",
+        "outline:32:32_5",
+        "outline:32:32_6",
+        "outline:32:36_116",
+        "outline:32:36_2",
+        "outline:32:36_45",
+        "outline:32:36_48",
+        "outline:32:36_62",
+        "outline:32:36_63",
+        "outline:32:36_64",
+        "outline:32:36_65",
+        "outline:32:36_66",
+        "outline:32:36_67",
+        "outline:32:37_1",
+        "outline:32:37_12",
+        "outline:32:37_31",
+        "outline:32:37_4",
+        "outline:32:37_5",
+        "outline:32:38_1",
+        "outline:32:38_12",
+        "outline:32:38_13",
+        "outline:32:38_21",
+        "outline:32:38_22",
+        "outline:32:38_23",
+        "outline:32:38_25",
+        "outline:32:38_26",
+        "outline:32:38_3",
+        "outline:32:38_4",
+        "outline:32:38_42",
+        "outline:32:38_5",
+        "outline:32:38_51",
+        "outline:32:38_54",
+        "outline:32:38_6",
+        "outline:32:38_62",
+        "outline:32:38_7",
+        "outline:32:38_8",
+        "outline:32:39_1",
+        "outline:32:39_20",
+        "outline:32:39_21",
+        "outline:32:39_22",
+        "outline:32:39_23",
+        "outline:32:39_24",
+        "outline:32:39_25",
+        "outline:32:39_4",
+        "outline:32:39_5",
+        "outline:32:40_1",
+        "outline:32:40_11"
+      ],
+      "position": {
+        "x": 32,
+        "y": 548
+      },
+      "style": {
+        "width": "268px",
+        "height": "108px"
+      },
+      "badges": {
+        "minorChoices": 4,
+        "waitMinutes": 82,
+        "totalWaitSeconds": 4920,
+        "waits": [
+          {
+            "outlineNodeId": "outline:32:36_48",
+            "varName": "Aliya.C1_1Police_Aliya_2",
+            "condition": "Aliya.C1_1Police_Aliya_2 = true",
+            "isExternal": false,
+            "initialSatisfied": false
+          }
+        ],
+        "flagsSet": [
+          {
+            "varName": "Police.C1_1Aliya_Police_3",
+            "kind": "gate",
+            "valueAssigned": true,
+            "outlineNodeId": "outline:32:40_11"
+          }
+        ],
+        "flagsChecked": [
+          {
+            "varName": "Aliya.C1_1Police_Aliya_2",
+            "kind": "gate",
+            "checkKind": "wait",
+            "expression": "Aliya.C1_1Police_Aliya_2 = true",
+            "outlineNodeId": "outline:32:36_48"
+          }
+        ],
+        "activations": [
+          {
+            "channelId": "04510121",
+            "target": {
+              "flowchartId": "9",
+              "nodeId": "9_1"
+            }
+          },
+          {
+            "channelId": "Aliya",
+            "target": {
+              "flowchartId": "2",
+              "nodeId": "11_1"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "gate:beat:1.1:20:20_1->beat:1.1:32:32_1:Aliya.C1_1Police_Aliya",
+      "source": "beat:1.1:20:20_1",
+      "target": "beat:1.1:32:32_1",
+      "kind": "gate",
+      "label": "⛓ Aliya.C1_1Police_Aliya = true",
+      "flagNames": [
+        "Aliya.C1_1Police_Aliya"
+      ]
+    },
+    {
+      "id": "gate:beat:1.1:20:20_27->beat:1.1:32:36_48:Aliya.C1_1Police_Aliya_2",
+      "source": "beat:1.1:20:20_27",
+      "target": "beat:1.1:32:36_48",
+      "kind": "gate",
+      "label": "⛓ Aliya.C1_1Police_Aliya_2 = true",
+      "flagNames": [
+        "Aliya.C1_1Police_Aliya_2"
+      ]
+    },
+    {
+      "id": "gate:beat:1.1:32:32_1->beat:1.1:20:20_27:Police.C1_1Aliya_Police",
+      "source": "beat:1.1:32:32_1",
+      "target": "beat:1.1:20:20_27",
+      "kind": "gate",
+      "label": "⛓ Police.C1_1Aliya_Police = true",
+      "flagNames": [
+        "Police.C1_1Aliya_Police"
+      ]
+    },
+    {
+      "id": "gate:beat:1.1:32:36_48->beat:1.1:20:20_28:Police.C1_1Aliya_Police_3",
+      "source": "beat:1.1:32:36_48",
+      "target": "beat:1.1:20:20_28",
+      "kind": "gate",
+      "label": "⛓ Police.C1_1Aliya_Police_3 = true",
+      "flagNames": [
+        "Police.C1_1Aliya_Police_3"
+      ]
+    }
+  ]
+}

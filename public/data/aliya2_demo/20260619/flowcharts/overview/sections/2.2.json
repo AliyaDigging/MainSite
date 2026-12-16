@@ -1,0 +1,454 @@
+{
+  "version": 1,
+  "sectionId": "2.2",
+  "chapterId": "chapter-1",
+  "kind": "standard",
+  "title": {
+    "zh-cn": "2.2 测试玩家",
+    "en-us": "2.2 测试玩家"
+  },
+  "channelIds": [
+    "Kane",
+    "Outside",
+    "Team"
+  ],
+  "bounds": {
+    "width": 332,
+    "height": 860
+  },
+  "swimGroups": [],
+  "routeBoxes": [],
+  "incomingLinks": [
+    {
+      "otherSectionId": "2.1",
+      "kind": "activation",
+      "count": 1,
+      "variables": [],
+      "localBeatIds": [
+        "beat:2.2:3:3_1"
+      ]
+    },
+    {
+      "otherSectionId": "2.1",
+      "kind": "unlock",
+      "count": 1,
+      "variables": [
+        "Team.C2_2Outside_team"
+      ],
+      "localBeatIds": [
+        "beat:2.2:3:3_1"
+      ]
+    }
+  ],
+  "outgoingLinks": [
+    {
+      "otherSectionId": "3.2",
+      "kind": "unlock",
+      "count": 1,
+      "variables": [
+        "Kane.C2_2Team_Kane_1"
+      ],
+      "localBeatIds": [
+        "beat:2.2:3:41_120"
+      ]
+    },
+    {
+      "otherSectionId": "hub",
+      "kind": "sequence",
+      "count": 1,
+      "variables": [],
+      "localBeatIds": [
+        "beat:2.2:3:41_120"
+      ]
+    },
+    {
+      "otherSectionId": "hub",
+      "kind": "unlock",
+      "count": 1,
+      "variables": [
+        "Aliya.C3_1Team_Aliya"
+      ],
+      "localBeatIds": [
+        "beat:2.2:3:41_120"
+      ]
+    }
+  ],
+  "beats": [
+    {
+      "id": "beat:2.2:22:22_1",
+      "sectionId": "2.2",
+      "swimGroupId": null,
+      "routeGroupId": null,
+      "kind": "story",
+      "label": "食堂开会（公司广播）",
+      "summary": "2.2食堂开会（外部）（公司广播） → 各位人偶 你们应该已经发现了我们搬到了一个新的地方 这是因为公司的战略性调整 远航部被暂时取消了 不用担心，不用焦急 公司是慷慨大度的 你们会注意到每个人的房间相较于之前都变得更加宽敞了 制服也经过了重新的设计，更加舒适美观 之后你们每个人会被重新安排工作发挥你们的专长 以后我们不再需要去遥远危险的宇宙边界冒险 而是在这个地方贡献你们的专业技能做各种科学研究 都是屁话！ Ryoko你小声点！ 哎，别掐我 以及，还有一个天大的惊喜忍不住想要告诉各位 我们知道，人偶作为克隆人曾经要靠抑制剂维持只有三年的寿命 而现在，我们的首席科学团队已经研究出来了新型的抑制剂 只要一直服用，人偶的理论寿命可以和人类一致！ 怎么可能！他们—— 嘘—— 哎哎哎，有啥事待会儿说 别被他们听到了",
+      "significance": "normal",
+      "channelId": "Outside",
+      "originConversationId": "22",
+      "actualJumpInfo": {
+        "flowchartId": "22",
+        "nodeId": "22_1"
+      },
+      "memberNodeIds": [
+        "outline:22:22_1",
+        "outline:22:22_10",
+        "outline:22:22_11",
+        "outline:22:22_3"
+      ],
+      "position": {
+        "x": 32,
+        "y": 548
+      },
+      "style": {
+        "width": "268px",
+        "height": "108px"
+      },
+      "badges": {
+        "minorChoices": 0,
+        "waitMinutes": 0,
+        "totalWaitSeconds": 0,
+        "waits": [
+          {
+            "outlineNodeId": "outline:22:22_10",
+            "varName": "Outside.C2_2Team_Outside",
+            "condition": "Outside.C2_2Team_Outside = true",
+            "isExternal": false,
+            "initialSatisfied": false
+          }
+        ],
+        "flagsSet": [
+          {
+            "varName": "Team.C2_2Outside_team_1",
+            "kind": "gate",
+            "valueAssigned": true,
+            "outlineNodeId": "outline:22:22_11"
+          }
+        ],
+        "flagsChecked": [
+          {
+            "varName": "Outside.C2_2Team_Outside",
+            "kind": "gate",
+            "checkKind": "wait",
+            "expression": "Outside.C2_2Team_Outside = true",
+            "outlineNodeId": "outline:22:22_10"
+          }
+        ],
+        "activations": []
+      }
+    },
+    {
+      "id": "beat:2.2:3:3_1",
+      "sectionId": "2.2",
+      "swimGroupId": null,
+      "routeGroupId": null,
+      "kind": "story",
+      "label": "Team",
+      "summary": "创建成功 → 2.2食堂开会 → 好了，有啥事都在群里打字说 这个群聊我已经技术加密过了 在这里聊会很安全 要是继续像刚刚那样公共食堂大声嚷嚷 一会儿就得被拉去教育 @{name}，能看到吗？ 看得到 啊，大家好，我是{name} 居然真有这么个人 所以Aliya你找到你父亲了吗？ 没有…… 飞船刚曲率航行到科朗2就几乎坏掉了 Kane还受了很重的伤…… 你后面就直接回来了？ 都没有去找一下？ 是的，把你放到休眠舱就回来了 不是，我辛辛苦苦把咱送走 胸上还被扎了这么大个伤口 Ryoko你看 把衣服穿好Kane…… 就直接回来？ 这不都是为了救你！ Aliya，我们之前的计划不是先去科朗2找找你的父亲吗？ 飞船坏掉了！我刚刚说过了 你就不能再想想办法吗？ 要是我在的话我能找出一百种方法 是啊，如果你没有因为没站稳被撞得气胸的话 顺带一提，是我和{name}救了你这粗心鬼的命 大家，不要把我们",
+      "significance": "normal",
+      "channelId": "Team",
+      "originConversationId": "3",
+      "actualJumpInfo": {
+        "flowchartId": "3",
+        "nodeId": "3_1"
+      },
+      "memberNodeIds": [
+        "outline:3:3_1",
+        "outline:3:41_1",
+        "outline:3:41_183",
+        "outline:3:41_186",
+        "outline:3:41_187",
+        "outline:3:41_3"
+      ],
+      "position": {
+        "x": 32,
+        "y": 32
+      },
+      "style": {
+        "width": "268px",
+        "height": "108px"
+      },
+      "badges": {
+        "minorChoices": 0,
+        "waitMinutes": 0,
+        "totalWaitSeconds": 0,
+        "waits": [
+          {
+            "outlineNodeId": "outline:3:41_183",
+            "varName": "Team.C2_2Outside_team",
+            "condition": "Team.C2_2Outside_team = true",
+            "isExternal": false,
+            "initialSatisfied": false
+          }
+        ],
+        "flagsSet": [
+          {
+            "varName": "Kane.C2_2Team_Kane",
+            "kind": "gate",
+            "valueAssigned": true,
+            "outlineNodeId": "outline:3:41_187"
+          }
+        ],
+        "flagsChecked": [
+          {
+            "varName": "Team.C2_2Outside_team",
+            "kind": "gate",
+            "checkKind": "wait",
+            "expression": "Team.C2_2Outside_team = true",
+            "outlineNodeId": "outline:3:41_183"
+          }
+        ],
+        "activations": [
+          {
+            "channelId": "Kane",
+            "target": {
+              "flowchartId": "5",
+              "nodeId": "27_1"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "beat:2.2:3:41_120",
+      "sectionId": "2.2",
+      "swimGroupId": null,
+      "routeGroupId": null,
+      "kind": "story",
+      "label": "等待后：所以远航部已经取消了？",
+      "summary": "所以远航部已经取消了？ 这下不用执行那些高风险的任务了？ 这是好事还是坏事？ 有点诡异 那人偶接下来…… 公司肯定没安好心 就什么都不用做了？ 把事情往最坏的方向想 不过说是让我们帮忙做研究 说不定是拿我们做研究哈哈哈 …… …… …… ！ ？ 额 不是 你们认真的吗？ 也并非没有道理吧 星际航行技术好久没进步了 再继续往更远处探索早就不合算了 那些开发后获得的预期收益已经几乎无法兑现了 那么这就能说明为什么取消了远航部…… 这和人偶有什么关系？ 没错 远航部这么多人偶就是来负责探索更远深空的耗材 现在耗材没作用了，但耗材每天还得消耗他们的资源 所以我们注定要被清理…… 怎么会这样 所以为什么还换基地了，不合理啊 但为什么现在你们还活着 远航部的负责人肯定没法就接受自己负责的这么重要的业务直接被清理 他如果想继续在泰瑞公司担任重要位置的话 至少会尝试怎么继续把已有的资产更合理地转化利用才是",
+      "significance": "normal",
+      "channelId": "Team",
+      "originConversationId": "41",
+      "actualJumpInfo": {
+        "flowchartId": "3",
+        "nodeId": "41_121"
+      },
+      "memberNodeIds": [
+        "outline:3:41_120",
+        "outline:3:41_121",
+        "outline:3:41_243",
+        "outline:3:41_244"
+      ],
+      "position": {
+        "x": 32,
+        "y": 720
+      },
+      "style": {
+        "width": "268px",
+        "height": "108px"
+      },
+      "badges": {
+        "minorChoices": 0,
+        "waitMinutes": 0,
+        "totalWaitSeconds": 0,
+        "waits": [
+          {
+            "outlineNodeId": "outline:3:41_120",
+            "varName": "Team.C2_2Outside_team_1",
+            "condition": "Team.C2_2Outside_team_1 = true",
+            "isExternal": false,
+            "initialSatisfied": false
+          }
+        ],
+        "flagsSet": [
+          {
+            "varName": "Aliya.C3_1Team_Aliya",
+            "kind": "gate",
+            "valueAssigned": true,
+            "outlineNodeId": "outline:3:41_243"
+          },
+          {
+            "varName": "Kane.C2_2Team_Kane_1",
+            "kind": "gate",
+            "valueAssigned": true,
+            "outlineNodeId": "outline:3:41_244"
+          }
+        ],
+        "flagsChecked": [
+          {
+            "varName": "Team.C2_2Outside_team_1",
+            "kind": "gate",
+            "checkKind": "wait",
+            "expression": "Team.C2_2Outside_team_1 = true",
+            "outlineNodeId": "outline:3:41_120"
+          }
+        ],
+        "activations": []
+      }
+    },
+    {
+      "id": "beat:2.2:3:41_185",
+      "sectionId": "2.2",
+      "swimGroupId": null,
+      "routeGroupId": null,
+      "kind": "story",
+      "label": "等待后：虽然不清楚{name}是谁",
+      "summary": "好了，确定了 虽然不清楚{name}是谁 但肯定不是泰瑞的 为什么 问得好！ 那就由我这个专业的工程师来解释一下吧 众所周知信号的传输永远是有延迟的 哪怕现在有星际无延迟通讯技术 但其实一直是有延迟的，只是毫秒级别而已 说重点 你别踢我啊 咳咳 总之 之前不是说{name}的信号识别数据很奇怪吗 然后刚刚让{name}给我发消息 我测了一下延迟 结果居然是0 这是现代科技根本没法实现…… 不，是根本没法理解的技术！ 不愧是Kane！ 真是简洁优雅的方案啊 这下你们相信了吧 真不愧是我 当然 这种技术简直是神迹啊 毕竟是我想出来的嘛 他现在说他是{System.NowYear}我是完全相信的 是吧，Ryoko，我们见证了奇迹啊 别拿胳膊肘捅我 所以现在{name}的身份…… 要我说 如果他真掌握了这种技术只是为了偷听的话 那也太蠢了 …… 所以Kane你风险评估没问题？ 没问题 而且Aliy",
+      "significance": "normal",
+      "channelId": "Team",
+      "originConversationId": "41",
+      "actualJumpInfo": {
+        "flowchartId": "3",
+        "nodeId": "41_67"
+      },
+      "memberNodeIds": [
+        "outline:3:41_185",
+        "outline:3:41_191",
+        "outline:3:41_67"
+      ],
+      "position": {
+        "x": 32,
+        "y": 376
+      },
+      "style": {
+        "width": "268px",
+        "height": "108px"
+      },
+      "badges": {
+        "minorChoices": 0,
+        "waitMinutes": 0,
+        "totalWaitSeconds": 0,
+        "waits": [
+          {
+            "outlineNodeId": "outline:3:41_185",
+            "varName": "Team.C2_2Kane_team",
+            "condition": "Team.C2_2Kane_team = true",
+            "isExternal": false,
+            "initialSatisfied": false
+          }
+        ],
+        "flagsSet": [
+          {
+            "varName": "Outside.C2_2Team_Outside",
+            "kind": "gate",
+            "valueAssigned": true,
+            "outlineNodeId": "outline:3:41_191"
+          }
+        ],
+        "flagsChecked": [
+          {
+            "varName": "Team.C2_2Kane_team",
+            "kind": "gate",
+            "checkKind": "wait",
+            "expression": "Team.C2_2Kane_team = true",
+            "outlineNodeId": "outline:3:41_185"
+          }
+        ],
+        "activations": []
+      }
+    },
+    {
+      "id": "beat:2.2:5:5_1",
+      "sectionId": "2.2",
+      "swimGroupId": null,
+      "routeGroupId": null,
+      "kind": "story",
+      "label": "测试玩家",
+      "summary": "2.2测试玩家 → 测试 1 测试 喂喂喂 ？ → 联络成功",
+      "significance": "normal",
+      "channelId": "Kane",
+      "originConversationId": "27",
+      "actualJumpInfo": {
+        "flowchartId": "5",
+        "nodeId": "27_1"
+      },
+      "memberNodeIds": [
+        "outline:5:27_1",
+        "outline:5:27_4",
+        "outline:5:27_7",
+        "outline:5:27_9",
+        "outline:5:5_1"
+      ],
+      "position": {
+        "x": 32,
+        "y": 204
+      },
+      "style": {
+        "width": "268px",
+        "height": "108px"
+      },
+      "badges": {
+        "minorChoices": 0,
+        "waitMinutes": 0,
+        "totalWaitSeconds": 0,
+        "waits": [
+          {
+            "outlineNodeId": "outline:5:27_7",
+            "varName": "Kane.C2_2Team_Kane",
+            "condition": "Kane.C2_2Team_Kane = true",
+            "isExternal": false,
+            "initialSatisfied": false
+          }
+        ],
+        "flagsSet": [
+          {
+            "varName": "Team.C2_2Kane_team",
+            "kind": "gate",
+            "valueAssigned": true,
+            "outlineNodeId": "outline:5:27_9"
+          }
+        ],
+        "flagsChecked": [
+          {
+            "varName": "Kane.C2_2Team_Kane",
+            "kind": "gate",
+            "checkKind": "wait",
+            "expression": "Kane.C2_2Team_Kane = true",
+            "outlineNodeId": "outline:5:27_7"
+          }
+        ],
+        "activations": []
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "gate:beat:2.2:22:22_1->beat:2.2:3:41_120:Team.C2_2Outside_team_1",
+      "source": "beat:2.2:22:22_1",
+      "target": "beat:2.2:3:41_120",
+      "kind": "gate",
+      "label": "⛓ Team.C2_2Outside_team_1 = true",
+      "flagNames": [
+        "Team.C2_2Outside_team_1"
+      ]
+    },
+    {
+      "id": "gate:beat:2.2:3:3_1->beat:2.2:5:5_1:Kane.C2_2Team_Kane",
+      "source": "beat:2.2:3:3_1",
+      "target": "beat:2.2:5:5_1",
+      "kind": "gate",
+      "label": "⛓ Kane.C2_2Team_Kane = true",
+      "flagNames": [
+        "Kane.C2_2Team_Kane"
+      ]
+    },
+    {
+      "id": "gate:beat:2.2:3:3_1->beat:2.2:5:5_1:activation",
+      "source": "beat:2.2:3:3_1",
+      "target": "beat:2.2:5:5_1",
+      "kind": "gate",
+      "label": "启动会话",
+      "flagNames": []
+    },
+    {
+      "id": "gate:beat:2.2:3:41_185->beat:2.2:22:22_1:Outside.C2_2Team_Outside",
+      "source": "beat:2.2:3:41_185",
+      "target": "beat:2.2:22:22_1",
+      "kind": "gate",
+      "label": "⛓ Outside.C2_2Team_Outside = true",
+      "flagNames": [
+        "Outside.C2_2Team_Outside"
+      ]
+    },
+    {
+      "id": "gate:beat:2.2:5:5_1->beat:2.2:3:41_185:Team.C2_2Kane_team",
+      "source": "beat:2.2:5:5_1",
+      "target": "beat:2.2:3:41_185",
+      "kind": "gate",
+      "label": "⛓ Team.C2_2Kane_team = true",
+      "flagNames": [
+        "Team.C2_2Kane_team"
+      ]
+    }
+  ]
+}

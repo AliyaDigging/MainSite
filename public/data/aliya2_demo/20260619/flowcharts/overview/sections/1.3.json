@@ -1,0 +1,158 @@
+{
+  "version": 1,
+  "sectionId": "1.3",
+  "chapterId": "chapter-1",
+  "kind": "standard",
+  "title": {
+    "zh-cn": "1.3 玩家骂Cally上司",
+    "en-us": "1.3 玩家骂Cally上司"
+  },
+  "channelIds": [
+    "Cally",
+    "Cally的上司"
+  ],
+  "bounds": {
+    "width": 332,
+    "height": 344
+  },
+  "swimGroups": [],
+  "routeBoxes": [],
+  "incomingLinks": [
+    {
+      "otherSectionId": "1.2",
+      "kind": "sequence",
+      "count": 1,
+      "variables": [],
+      "localBeatIds": [
+        "beat:1.3:6:10_1"
+      ]
+    }
+  ],
+  "outgoingLinks": [
+    {
+      "otherSectionId": "hub",
+      "kind": "sequence",
+      "count": 1,
+      "variables": [],
+      "localBeatIds": [
+        "beat:1.3:6:10_1"
+      ]
+    }
+  ],
+  "beats": [
+    {
+      "id": "beat:1.3:26:26_1",
+      "sectionId": "1.3",
+      "swimGroupId": null,
+      "routeGroupId": null,
+      "kind": "story",
+      "endingKind": "waitForever",
+      "label": "玩家骂Cally上司",
+      "summary": "你是？ / 你有毛病吧！！！ / 莫名其妙！！！ → 永久等待：1.3玩家骂Cally上司",
+      "significance": "normal",
+      "channelId": "Cally的上司",
+      "originConversationId": "26",
+      "actualJumpInfo": {
+        "flowchartId": "26",
+        "nodeId": "26_1"
+      },
+      "memberNodeIds": [
+        "outline:26:26_1",
+        "outline:26:26_31",
+        "outline:26:26_32"
+      ],
+      "position": {
+        "x": 32,
+        "y": 32
+      },
+      "style": {
+        "width": "268px",
+        "height": "108px"
+      },
+      "badges": {
+        "minorChoices": 0,
+        "waitMinutes": 0,
+        "totalWaitSeconds": 0,
+        "waits": [],
+        "flagsSet": [
+          {
+            "varName": "Cally.C1_3BOSS1_Cally",
+            "kind": "gate",
+            "valueAssigned": true,
+            "outlineNodeId": "outline:26:26_31"
+          }
+        ],
+        "flagsChecked": [],
+        "activations": []
+      }
+    },
+    {
+      "id": "beat:1.3:6:10_1",
+      "sectionId": "1.3",
+      "swimGroupId": null,
+      "routeGroupId": null,
+      "kind": "story",
+      "label": "Cally遇到了上司的斥责，玩家帮忙",
+      "summary": "1.3Cally遇到了上司的斥责，玩家帮忙 → 都怪你 我被组长狠狠骂了 ？？？ 这也能赖我 活该 你最好老实交代你为什么会出现在我们的检测范围内 你！ 我不知道啊 你问我我问谁 有没可能是因为我其实确实溜进你们的基地里了 你*** 我不问你问谁 就是因为这种事情很恐怖我才被骂的啊 现在就因为你这个莫名其妙的信号能随意进来 我们整个安全部门都愁云满面的 然后领导一层层怪罪下来 最后压力就全到我这个小职员身上了 啊，真是的 本来上班就烦 他还说我是混吃混喝的混蛋 还说我是**** 怎么就全怪你身上了？ 凭什么都要你来抗？ 看起来你应该是最软的那个柿子 那还能怪谁 那还能谁来抗 …… ………… 额，其他和你同级的员工？ 你的组长？ 额，好像确实只有你了 看来是说中了 啊，不好意思，我不是故意的 他们避犹不及呢 ？ …… 我在公司…… 根本没有人愿意站我这边说哪怕一句话 不管哪个时代，上司都不可",
+      "significance": "normal",
+      "channelId": "Cally",
+      "originConversationId": "10",
+      "actualJumpInfo": {
+        "flowchartId": "6",
+        "nodeId": "10_1"
+      },
+      "memberNodeIds": [
+        "outline:6:10_1",
+        "outline:6:10_145",
+        "outline:6:10_147",
+        "outline:6:10_3",
+        "outline:6:10_88"
+      ],
+      "position": {
+        "x": 32,
+        "y": 204
+      },
+      "style": {
+        "width": "268px",
+        "height": "108px"
+      },
+      "badges": {
+        "minorChoices": 0,
+        "waitMinutes": 5,
+        "totalWaitSeconds": 300,
+        "waits": [
+          {
+            "outlineNodeId": "outline:6:10_145",
+            "varName": "Cally.C1_3BOSS1_Cally",
+            "condition": "Cally.C1_3BOSS1_Cally = true",
+            "isExternal": false,
+            "initialSatisfied": false
+          }
+        ],
+        "flagsSet": [],
+        "flagsChecked": [
+          {
+            "varName": "Cally.C1_3BOSS1_Cally",
+            "kind": "gate",
+            "checkKind": "wait",
+            "expression": "Cally.C1_3BOSS1_Cally = true",
+            "outlineNodeId": "outline:6:10_145"
+          }
+        ],
+        "activations": []
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "gate:beat:1.3:26:26_1->beat:1.3:6:10_1:Cally.C1_3BOSS1_Cally",
+      "source": "beat:1.3:26:26_1",
+      "target": "beat:1.3:6:10_1",
+      "kind": "gate",
+      "label": "⛓ Cally.C1_3BOSS1_Cally = true",
+      "flagNames": [
+        "Cally.C1_3BOSS1_Cally"
+      ]
+    }
+  ]
+}

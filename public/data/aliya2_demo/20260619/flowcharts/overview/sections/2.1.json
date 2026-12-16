@@ -1,0 +1,196 @@
+{
+  "version": 1,
+  "sectionId": "2.1",
+  "chapterId": "chapter-1",
+  "kind": "standard",
+  "title": {
+    "zh-cn": "2.1 Aliya苏醒",
+    "en-us": "2.1 Aliya苏醒"
+  },
+  "channelIds": [
+    "Aliya",
+    "Outside",
+    "Team"
+  ],
+  "bounds": {
+    "width": 332,
+    "height": 344
+  },
+  "swimGroups": [],
+  "routeBoxes": [],
+  "incomingLinks": [
+    {
+      "otherSectionId": "1.1",
+      "kind": "activation",
+      "count": 1,
+      "variables": [],
+      "localBeatIds": [
+        "beat:2.1:2:2_1"
+      ]
+    },
+    {
+      "otherSectionId": "1.1",
+      "kind": "sequence",
+      "count": 1,
+      "variables": [],
+      "localBeatIds": [
+        "beat:2.1:21:21_1"
+      ]
+    }
+  ],
+  "outgoingLinks": [
+    {
+      "otherSectionId": "2.2",
+      "kind": "activation",
+      "count": 1,
+      "variables": [],
+      "localBeatIds": [
+        "beat:2.1:21:21_1"
+      ]
+    },
+    {
+      "otherSectionId": "2.2",
+      "kind": "unlock",
+      "count": 1,
+      "variables": [
+        "Team.C2_2Outside_team"
+      ],
+      "localBeatIds": [
+        "beat:2.1:21:21_1"
+      ]
+    }
+  ],
+  "beats": [
+    {
+      "id": "beat:2.1:21:21_1",
+      "sectionId": "2.1",
+      "swimGroupId": null,
+      "routeGroupId": null,
+      "kind": "story",
+      "label": "Aliya苏醒",
+      "summary": "2.1Aliya苏醒（外部） → 还是先用外部聊天吧 这样可以直接语音转文字和你聊天 你也能听到除了我以外其他的声音 啊…… 路好远…… 这个新的庭院到底扩大了多少 以前很小吗？ 难怪连房间也变宽敞了 算比较小吧 可能搬到野外了吧 可能是因为建在城市里吧 不然不可能有这么大的面积 1000年后的现在地球上城市的土地可太贵了 之前的庭院建在城市里 所以大小也就刚刚够用 但是有个中庭阳光花园还挺不错的 这可能也是管它叫庭院的重要原因 不知道这个新庭院有没有 啊，应该到食堂了 Kane！你怎么样—— Ryoko！ Ryoooooooooko!!! 好了，快松开 我要喘不上气了…… 怎么不给我一个拥抱 你就算了 你还是去抱Ryoko吧 不过Ryoko她好像快不行了 悬空的脚一直在扑腾 啊，对不起对不起 我太激动了 Aliya 元素周期表第8位是什么元素？ 是硼 这对吗？ 等会，元素周期表第8号不是",
+      "significance": "normal",
+      "channelId": "Outside",
+      "originConversationId": "21",
+      "actualJumpInfo": {
+        "flowchartId": "21",
+        "nodeId": "21_1"
+      },
+      "memberNodeIds": [
+        "outline:21:21_1",
+        "outline:21:21_3",
+        "outline:21:21_57",
+        "outline:21:21_59",
+        "outline:21:21_60"
+      ],
+      "position": {
+        "x": 32,
+        "y": 204
+      },
+      "style": {
+        "width": "268px",
+        "height": "108px"
+      },
+      "badges": {
+        "minorChoices": 0,
+        "waitMinutes": 0,
+        "totalWaitSeconds": 0,
+        "waits": [
+          {
+            "outlineNodeId": "outline:21:21_57",
+            "varName": "Outside.C2_1Aliya_Outside",
+            "condition": "Outside.C2_1Aliya_Outside = true",
+            "isExternal": false,
+            "initialSatisfied": false
+          }
+        ],
+        "flagsSet": [
+          {
+            "varName": "Team.C2_2Outside_team",
+            "kind": "gate",
+            "valueAssigned": true,
+            "outlineNodeId": "outline:21:21_59"
+          }
+        ],
+        "flagsChecked": [
+          {
+            "varName": "Outside.C2_1Aliya_Outside",
+            "kind": "gate",
+            "checkKind": "wait",
+            "expression": "Outside.C2_1Aliya_Outside = true",
+            "outlineNodeId": "outline:21:21_57"
+          }
+        ],
+        "activations": [
+          {
+            "channelId": "Team",
+            "target": {
+              "flowchartId": "3",
+              "nodeId": "41_1"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "beat:2.1:2:2_1",
+      "sectionId": "2.1",
+      "swimGroupId": null,
+      "routeGroupId": null,
+      "kind": "story",
+      "label": "Aliya苏醒",
+      "summary": "喂？ / 在不在…… / 在不…… → 我这是…… 在哪？ 你醒了？ 这次清醒了？ 秒睡…… {name}！ 你还在！ 我一直都在 看来已经忘记之前说的话了…… 看到你清醒了真好 真令人安心 说的什么话？ 清醒？ 等会！ 这记录是…… 是我说的！？ 啊啊啊啊啊啊啊啊！ 怎么还有照片啊 别别别看 这不是我 我那个时候脑子不清醒！ 应该是他们用的麻醉剂醒来的临时后遗症 总之，现在不用在意这些 所以刚刚…… 接下来干什么 你快检查一下周围的环境，这里到底是哪？ 赶紧忘掉！ 我先看看周围啊 我得赶紧扯开话题了 一片白…… 从来没有来过的地方 但是总感觉布置很熟悉 连清洁剂的味道好像都是同一款 啊 泰瑞公司的标 看样子很显然我又被泰瑞公司抓回来了 还好不是什么星际海盗 结果兜兜转转又回泰瑞了 他们为什么要这么神秘地抓你呢？按理说不是也可以等港口警方逮捕你吗？ 不可能是啦 虽然大概猜到了，但还是稍微有",
+      "significance": "normal",
+      "channelId": "Aliya",
+      "originConversationId": "11",
+      "actualJumpInfo": {
+        "flowchartId": "2",
+        "nodeId": "11_1"
+      },
+      "memberNodeIds": [
+        "outline:2:11_1",
+        "outline:2:11_136",
+        "outline:2:11_137",
+        "outline:2:11_40",
+        "outline:2:11_41",
+        "outline:2:2_1"
+      ],
+      "position": {
+        "x": 32,
+        "y": 32
+      },
+      "style": {
+        "width": "268px",
+        "height": "108px"
+      },
+      "badges": {
+        "minorChoices": 0,
+        "waitMinutes": 25,
+        "totalWaitSeconds": 1500,
+        "waits": [],
+        "flagsSet": [
+          {
+            "varName": "Outside.C2_1Aliya_Outside",
+            "kind": "gate",
+            "valueAssigned": true,
+            "outlineNodeId": "outline:2:11_137"
+          }
+        ],
+        "flagsChecked": [],
+        "activations": []
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "gate:beat:2.1:2:2_1->beat:2.1:21:21_1:Outside.C2_1Aliya_Outside",
+      "source": "beat:2.1:2:2_1",
+      "target": "beat:2.1:21:21_1",
+      "kind": "gate",
+      "label": "⛓ Outside.C2_1Aliya_Outside = true",
+      "flagNames": [
+        "Outside.C2_1Aliya_Outside"
+      ]
+    }
+  ]
+}

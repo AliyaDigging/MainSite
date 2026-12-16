@@ -1,0 +1,183 @@
+{
+  "version": 1,
+  "sectionId": "1.2",
+  "chapterId": "chapter-1",
+  "kind": "standard",
+  "title": {
+    "zh-cn": "1.2 Cally找到玩家",
+    "en-us": "1.2 Cally找到玩家"
+  },
+  "channelIds": [
+    "04510121",
+    "Cally"
+  ],
+  "bounds": {
+    "width": 628,
+    "height": 344
+  },
+  "swimGroups": [],
+  "routeBoxes": [],
+  "incomingLinks": [
+    {
+      "otherSectionId": "1.1",
+      "kind": "activation",
+      "count": 1,
+      "variables": [],
+      "localBeatIds": [
+        "beat:1.2:9:9_1"
+      ]
+    }
+  ],
+  "outgoingLinks": [
+    {
+      "otherSectionId": "1.3",
+      "kind": "sequence",
+      "count": 1,
+      "variables": [],
+      "localBeatIds": [
+        "beat:1.2:6:6_1"
+      ]
+    }
+  ],
+  "beats": [
+    {
+      "id": "beat:1.2:6:6_1",
+      "sectionId": "1.2",
+      "swimGroupId": null,
+      "routeGroupId": null,
+      "kind": "story",
+      "label": "Cally找到玩家（个人账号）",
+      "summary": "怎么会…… / 明明社交账号可以加上…… / 这个信号到底是什么情况 → 联络成功",
+      "significance": "low",
+      "channelId": "Cally",
+      "originConversationId": "24",
+      "actualJumpInfo": {
+        "flowchartId": "6",
+        "nodeId": "24_1"
+      },
+      "memberNodeIds": [
+        "outline:6:24_1",
+        "outline:6:6_1"
+      ],
+      "position": {
+        "x": 32,
+        "y": 204
+      },
+      "style": {
+        "width": "268px",
+        "height": "108px"
+      },
+      "badges": {
+        "minorChoices": 0,
+        "waitMinutes": 0,
+        "totalWaitSeconds": 0,
+        "waits": [],
+        "flagsSet": [],
+        "flagsChecked": [],
+        "activations": []
+      }
+    },
+    {
+      "id": "beat:1.2:9:9_1",
+      "sectionId": "1.2",
+      "swimGroupId": null,
+      "routeGroupId": null,
+      "kind": "story",
+      "endingKind": "waitForever",
+      "label": "Cally找到玩家（公司信号）",
+      "summary": "喂，你好 / 识别码为…… / 额 → 1.2Cally找到玩家（公司信号） → 永久等待：1.2Cally找到玩家（公司信号）",
+      "significance": "normal",
+      "channelId": "04510121",
+      "originConversationId": "9",
+      "actualJumpInfo": {
+        "flowchartId": "9",
+        "nodeId": "9_1"
+      },
+      "memberNodeIds": [
+        "outline:9:9_1",
+        "outline:9:9_17",
+        "outline:9:9_18"
+      ],
+      "position": {
+        "x": 185,
+        "y": 32
+      },
+      "style": {
+        "width": "268px",
+        "height": "108px"
+      },
+      "badges": {
+        "minorChoices": 0,
+        "waitMinutes": 0,
+        "totalWaitSeconds": 0,
+        "waits": [],
+        "flagsSet": [],
+        "flagsChecked": [],
+        "activations": [
+          {
+            "channelId": "Cally",
+            "target": {
+              "flowchartId": "6",
+              "nodeId": "24_1"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "beat:1.2:9:9_2",
+      "sectionId": "1.2",
+      "swimGroupId": null,
+      "routeGroupId": null,
+      "kind": "ending",
+      "endingKind": "terminal",
+      "label": "结束：1.2Cally找到玩家（公司信号）",
+      "summary": "结束：1.2Cally找到玩家（公司信号）",
+      "significance": "high",
+      "channelId": "04510121",
+      "originConversationId": "9",
+      "actualJumpInfo": {
+        "flowchartId": "9",
+        "nodeId": "9_2"
+      },
+      "memberNodeIds": [
+        "outline:9:9_2"
+      ],
+      "position": {
+        "x": 348,
+        "y": 210
+      },
+      "style": {
+        "width": "248px",
+        "height": "96px"
+      },
+      "badges": {
+        "minorChoices": 0,
+        "waitMinutes": 0,
+        "totalWaitSeconds": 0,
+        "waits": [],
+        "flagsSet": [],
+        "flagsChecked": [],
+        "activations": []
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "declared:beat:1.2:9:9_1->beat:1.2:9:9_2",
+      "source": "beat:1.2:9:9_1",
+      "target": "beat:1.2:9:9_2",
+      "kind": "declared",
+      "label": "脚本声明后继，执行性未判定",
+      "flagNames": []
+    },
+    {
+      "id": "gate:beat:1.2:9:9_1->beat:1.2:6:6_1:activation",
+      "source": "beat:1.2:9:9_1",
+      "target": "beat:1.2:6:6_1",
+      "kind": "gate",
+      "label": "启动会话",
+      "flagNames": []
+    }
+  ]
+}

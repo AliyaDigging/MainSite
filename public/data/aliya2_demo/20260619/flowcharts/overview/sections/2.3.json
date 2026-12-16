@@ -1,0 +1,328 @@
+{
+  "version": 1,
+  "sectionId": "2.3",
+  "chapterId": "chapter-1",
+  "kind": "standard",
+  "title": {
+    "zh-cn": "2.3 尝试联系Oleg",
+    "en-us": "2.3 尝试联系Oleg"
+  },
+  "channelIds": [
+    "Oleg"
+  ],
+  "bounds": {
+    "width": 964,
+    "height": 520
+  },
+  "swimGroups": [],
+  "routeBoxes": [],
+  "incomingLinks": [],
+  "outgoingLinks": [
+    {
+      "otherSectionId": "3.2",
+      "kind": "unlock",
+      "count": 1,
+      "variables": [
+        "Kane.C3_2Oleg_Kane_1"
+      ],
+      "localBeatIds": [
+        "beat:2.3:8:13_34"
+      ]
+    }
+  ],
+  "beats": [
+    {
+      "id": "beat:2.3:8:13_12",
+      "sectionId": "2.3",
+      "swimGroupId": null,
+      "routeGroupId": null,
+      "kind": "story",
+      "label": "是你主动联系的我，现在反问我？",
+      "summary": "是你主动联系的我，现在反问我？",
+      "significance": "high",
+      "channelId": "Oleg",
+      "originConversationId": "13",
+      "actualJumpInfo": {
+        "flowchartId": "8",
+        "nodeId": "13_12"
+      },
+      "memberNodeIds": [
+        "outline:8:13_12",
+        "outline:8:13_13"
+      ],
+      "position": {
+        "x": 664,
+        "y": 380
+      },
+      "style": {
+        "width": "268px",
+        "height": "108px"
+      },
+      "badges": {
+        "minorChoices": 0,
+        "waitMinutes": 0,
+        "totalWaitSeconds": 0,
+        "waits": [],
+        "flagsSet": [
+          {
+            "varName": "Oleg.C3_2Oleg_1",
+            "kind": "outcome",
+            "valueAssigned": true,
+            "outlineNodeId": "outline:8:13_13"
+          }
+        ],
+        "flagsChecked": [],
+        "activations": []
+      }
+    },
+    {
+      "id": "beat:2.3:8:13_15",
+      "sectionId": "2.3",
+      "swimGroupId": null,
+      "routeGroupId": null,
+      "kind": "story",
+      "label": "赋值：Oleg.C3_2Oleg_2 = true",
+      "summary": "Oleg.C3_2Oleg_2 = true",
+      "significance": "high",
+      "channelId": "Oleg",
+      "originConversationId": "13",
+      "actualJumpInfo": {
+        "flowchartId": "8",
+        "nodeId": "13_15"
+      },
+      "memberNodeIds": [
+        "outline:8:13_15"
+      ],
+      "position": {
+        "x": 32,
+        "y": 380
+      },
+      "style": {
+        "width": "268px",
+        "height": "108px"
+      },
+      "badges": {
+        "minorChoices": 0,
+        "waitMinutes": 0,
+        "totalWaitSeconds": 0,
+        "waits": [],
+        "flagsSet": [
+          {
+            "varName": "Oleg.C3_2Oleg_2",
+            "kind": "outcome",
+            "valueAssigned": true,
+            "choiceText": "你是Oleg么？太好了，你终于回我消息了",
+            "outlineNodeId": "outline:8:13_15"
+          }
+        ],
+        "flagsChecked": [],
+        "activations": []
+      }
+    },
+    {
+      "id": "beat:2.3:8:13_16",
+      "sectionId": "2.3",
+      "swimGroupId": null,
+      "routeGroupId": null,
+      "kind": "fork",
+      "forkClass": "divergent",
+      "reconvergesAtBeatId": null,
+      "reconvergesAtLabel": null,
+      "label": "Oleg联系玩家1",
+      "summary": "未命名核心",
+      "significance": "high",
+      "channelId": "Oleg",
+      "originConversationId": "13",
+      "actualJumpInfo": {
+        "flowchartId": "8",
+        "nodeId": "13_16"
+      },
+      "memberNodeIds": [
+        "outline:8:13_10",
+        "outline:8:13_11",
+        "outline:8:13_16",
+        "outline:8:13_3",
+        "outline:8:13_9"
+      ],
+      "position": {
+        "x": 354,
+        "y": 204
+      },
+      "style": {
+        "width": "256px",
+        "height": "112px"
+      },
+      "badges": {
+        "minorChoices": 0,
+        "waitMinutes": 0,
+        "totalWaitSeconds": 0,
+        "waits": [],
+        "flagsSet": [],
+        "flagsChecked": [
+          {
+            "varName": "Oleg.C3_2Oleg_1",
+            "kind": "outcome",
+            "checkKind": "choice",
+            "expression": "C3_2Oleg_1 = true",
+            "outlineNodeId": "outline:8:13_3"
+          },
+          {
+            "varName": "Oleg.C3_2Oleg_2",
+            "kind": "outcome",
+            "checkKind": "choice",
+            "expression": "C3_2Oleg_2 = true",
+            "outlineNodeId": "outline:8:13_9"
+          }
+        ],
+        "activations": []
+      }
+    },
+    {
+      "id": "beat:2.3:8:13_34",
+      "sectionId": "2.3",
+      "swimGroupId": null,
+      "routeGroupId": null,
+      "kind": "story",
+      "label": "赋值：Kane.C3_2Oleg_Kane_1 = true",
+      "summary": "Kane.C3_2Oleg_Kane_1 = true",
+      "significance": "normal",
+      "channelId": "Oleg",
+      "originConversationId": "13",
+      "actualJumpInfo": {
+        "flowchartId": "8",
+        "nodeId": "13_34"
+      },
+      "memberNodeIds": [
+        "outline:8:13_34"
+      ],
+      "position": {
+        "x": 348,
+        "y": 380
+      },
+      "style": {
+        "width": "268px",
+        "height": "108px"
+      },
+      "badges": {
+        "minorChoices": 0,
+        "waitMinutes": 0,
+        "totalWaitSeconds": 0,
+        "waits": [],
+        "flagsSet": [
+          {
+            "varName": "Kane.C3_2Oleg_Kane_1",
+            "kind": "gate",
+            "valueAssigned": true,
+            "choiceText": "我是Kane的朋友，他需要你的帮助",
+            "outlineNodeId": "outline:8:13_34"
+          }
+        ],
+        "flagsChecked": [],
+        "activations": []
+      }
+    },
+    {
+      "id": "beat:2.3:8:8_1",
+      "sectionId": "2.3",
+      "swimGroupId": null,
+      "routeGroupId": null,
+      "kind": "story",
+      "label": "尝试联系Oleg",
+      "summary": "2.3尝试联系Oleg → $image{Oleg镜子中的自己} / 你是谁？ → 联络成功",
+      "significance": "low",
+      "channelId": "Oleg",
+      "originConversationId": "12",
+      "actualJumpInfo": {
+        "flowchartId": "8",
+        "nodeId": "12_1"
+      },
+      "memberNodeIds": [
+        "outline:8:12_1",
+        "outline:8:13_1",
+        "outline:8:8_1"
+      ],
+      "position": {
+        "x": 348,
+        "y": 32
+      },
+      "style": {
+        "width": "268px",
+        "height": "108px"
+      },
+      "badges": {
+        "minorChoices": 0,
+        "waitMinutes": 0,
+        "totalWaitSeconds": 0,
+        "waits": [],
+        "flagsSet": [],
+        "flagsChecked": [],
+        "activations": []
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "choice:beat:2.3:8:13_16->beat:2.3:8:13_12:8:13_3",
+      "source": "beat:2.3:8:13_16",
+      "target": "beat:2.3:8:13_12",
+      "kind": "choice",
+      "label": "那你又是谁？",
+      "choiceKind": "player",
+      "condition": "Variable[\"Oleg.C3_2Oleg_1\"] == true",
+      "flagNames": [
+        "Oleg.C3_2Oleg_1"
+      ]
+    },
+    {
+      "id": "choice:beat:2.3:8:13_16->beat:2.3:8:13_15:8:13_9",
+      "source": "beat:2.3:8:13_16",
+      "target": "beat:2.3:8:13_15",
+      "kind": "choice",
+      "label": "你是Oleg么？太好了，你终于回我消息了",
+      "choiceKind": "player",
+      "condition": "Variable[\"Oleg.C3_2Oleg_2\"] == true",
+      "flagNames": [
+        "Oleg.C3_2Oleg_2"
+      ]
+    },
+    {
+      "id": "choice:beat:2.3:8:13_16->beat:2.3:8:13_34:8:13_10",
+      "source": "beat:2.3:8:13_16",
+      "target": "beat:2.3:8:13_34",
+      "kind": "choice",
+      "label": "我是Kane的朋友，他需要你的帮助",
+      "choiceKind": "player",
+      "flagNames": []
+    },
+    {
+      "id": "choice:beat:2.3:8:13_16->beat:2.3:8:13_34:8:13_11",
+      "source": "beat:2.3:8:13_16",
+      "target": "beat:2.3:8:13_34",
+      "kind": "choice",
+      "label": "是Kane让我来找你的",
+      "choiceKind": "player",
+      "flagNames": []
+    },
+    {
+      "id": "story:beat:2.3:8:13_12->beat:2.3:8:13_16",
+      "source": "beat:2.3:8:13_12",
+      "target": "beat:2.3:8:13_16",
+      "kind": "story",
+      "flagNames": []
+    },
+    {
+      "id": "story:beat:2.3:8:13_15->beat:2.3:8:13_16",
+      "source": "beat:2.3:8:13_15",
+      "target": "beat:2.3:8:13_16",
+      "kind": "story",
+      "flagNames": []
+    },
+    {
+      "id": "story:beat:2.3:8:8_1->beat:2.3:8:13_16",
+      "source": "beat:2.3:8:8_1",
+      "target": "beat:2.3:8:13_16",
+      "kind": "story",
+      "flagNames": []
+    }
+  ]
+}

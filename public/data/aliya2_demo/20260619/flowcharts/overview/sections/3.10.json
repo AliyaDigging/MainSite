@@ -1,0 +1,83 @@
+{
+  "version": 1,
+  "sectionId": "3.10",
+  "chapterId": "chapter-3",
+  "kind": "standard",
+  "title": {
+    "zh-cn": "3.10 尝试联系Windy",
+    "en-us": "3.10 尝试联系Windy"
+  },
+  "channelIds": [
+    "Windy"
+  ],
+  "bounds": {
+    "width": 332,
+    "height": 172
+  },
+  "swimGroups": [],
+  "routeBoxes": [],
+  "incomingLinks": [],
+  "outgoingLinks": [
+    {
+      "otherSectionId": "3.12",
+      "kind": "unlock",
+      "count": 1,
+      "variables": [
+        "Aliya.C3_12Windy_Aliya"
+      ],
+      "localBeatIds": [
+        "beat:3.10:7:7_1"
+      ]
+    }
+  ],
+  "beats": [
+    {
+      "id": "beat:3.10:7:7_1",
+      "sectionId": "3.10",
+      "swimGroupId": null,
+      "routeGroupId": null,
+      "kind": "story",
+      "endingKind": "waitForever",
+      "label": "尝试联系Windy",
+      "summary": "你好啊~请问是谁？ / 你需要先说是什么事情？ / 哦？先说说你知道的情报吧 → 永久等待：3.10尝试联系Windy → 联络成功",
+      "significance": "normal",
+      "channelId": "Windy",
+      "originConversationId": "18",
+      "actualJumpInfo": {
+        "flowchartId": "7",
+        "nodeId": "18_1"
+      },
+      "memberNodeIds": [
+        "outline:7:18_1",
+        "outline:7:18_42",
+        "outline:7:18_47",
+        "outline:7:7_1"
+      ],
+      "position": {
+        "x": 32,
+        "y": 32
+      },
+      "style": {
+        "width": "268px",
+        "height": "108px"
+      },
+      "badges": {
+        "minorChoices": 0,
+        "waitMinutes": 0,
+        "totalWaitSeconds": 0,
+        "waits": [],
+        "flagsSet": [
+          {
+            "varName": "Aliya.C3_12Windy_Aliya",
+            "kind": "gate",
+            "valueAssigned": true,
+            "outlineNodeId": "outline:7:18_47"
+          }
+        ],
+        "flagsChecked": [],
+        "activations": []
+      }
+    }
+  ],
+  "edges": []
+}

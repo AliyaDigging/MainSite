@@ -1,0 +1,2441 @@
+{
+  "version": 1,
+  "sectionId": "3.4",
+  "chapterId": "chapter-3",
+  "kind": "standard",
+  "title": {
+    "zh-cn": "3.4 Aliya的计划开始实施",
+    "en-us": "3.4 Aliya的计划开始实施"
+  },
+  "channelIds": [
+    "Outside"
+  ],
+  "bounds": {
+    "width": 3033,
+    "height": 3552
+  },
+  "swimGroups": [],
+  "routeBoxes": [
+    {
+      "id": "route:3.4:1",
+      "forkBeatId": "beat:3.4:42:42_46",
+      "choiceOutlineNodeId": "outline:42:42_3",
+      "choiceLabel": "我觉得通风口这个不错，风险最小",
+      "label": "路线 A · 我觉得通风口这个不错，风险最小",
+      "memberBeatIds": [
+        "beat:3.4:42:42_16",
+        "beat:3.4:42:42_27",
+        "beat:3.4:42:42_41",
+        "beat:3.4:42:43_2",
+        "beat:3.4:42:44_1",
+        "beat:3.4:42:45_2",
+        "beat:3.4:42:46_21",
+        "beat:3.4:42:46_56",
+        "beat:3.4:42:48_1",
+        "beat:3.4:42:67_2",
+        "beat:3.4:42:68_1",
+        "beat:3.4:42:69_1"
+      ],
+      "flagsSet": [
+        "Aliya.C3_3_cibi",
+        "Aliya.C_3_3kaisuoqi"
+      ],
+      "waitMinutes": 10,
+      "bounds": {
+        "x": 1908,
+        "y": 380,
+        "width": 1079,
+        "height": 1844
+      }
+    },
+    {
+      "id": "route:3.4:2",
+      "forkBeatId": "beat:3.4:42:42_46",
+      "choiceOutlineNodeId": "outline:42:42_19",
+      "choiceLabel": "我喜欢正面进入，可以在仓库门口随机应变",
+      "label": "路线 B · 我喜欢正面进入，可以在仓库门口随机应变",
+      "memberBeatIds": [
+        "beat:3.4:42:59_1"
+      ],
+      "flagsSet": [],
+      "waitMinutes": 23,
+      "bounds": {
+        "x": 1485,
+        "y": 2048,
+        "width": 316,
+        "height": 176
+      }
+    },
+    {
+      "id": "route:3.4:3",
+      "forkBeatId": "beat:3.4:42:42_46",
+      "choiceOutlineNodeId": "outline:42:42_20",
+      "choiceLabel": "我觉得混入货物不错，比较简单省事",
+      "label": "路线 C · 我觉得混入货物不错，比较简单省事",
+      "memberBeatIds": [
+        "beat:3.4:42:42_42",
+        "beat:3.4:42:42_44",
+        "beat:3.4:42:60_13",
+        "beat:3.4:42:60_2",
+        "beat:3.4:42:60_24",
+        "beat:3.4:42:72_1",
+        "beat:3.4:42:75_2",
+        "beat:3.4:42:76_1",
+        "beat:3.4:42:77_2",
+        "beat:3.4:42:78_2",
+        "beat:3.4:42:80_1"
+      ],
+      "flagsSet": [
+        "Aliya.C3_3safe"
+      ],
+      "waitMinutes": 50,
+      "bounds": {
+        "x": 46,
+        "y": 1472,
+        "width": 1264,
+        "height": 1324
+      }
+    }
+  ],
+  "incomingLinks": [
+    {
+      "otherSectionId": "3.3",
+      "kind": "unlock",
+      "count": 1,
+      "variables": [
+        "Aliya.C3_3Aliya_Outside"
+      ],
+      "localBeatIds": [
+        "beat:3.4:42:42_1"
+      ]
+    }
+  ],
+  "outgoingLinks": [
+    {
+      "otherSectionId": "3.8",
+      "kind": "sequence",
+      "count": 1,
+      "variables": [],
+      "localBeatIds": [
+        "beat:3.4:42:42_51"
+      ]
+    }
+  ],
+  "beats": [
+    {
+      "id": "beat:3.4:42:42_1",
+      "sectionId": "3.4",
+      "swimGroupId": null,
+      "routeGroupId": null,
+      "kind": "story",
+      "label": "Aliya的计划开始实施",
+      "summary": "3.4Aliya的计划开始实施(外部） → OK 现在这三种方案 {name}你觉得哪个更好",
+      "significance": "normal",
+      "channelId": "Outside",
+      "originConversationId": "42",
+      "actualJumpInfo": {
+        "flowchartId": "42",
+        "nodeId": "42_1"
+      },
+      "memberNodeIds": [
+        "outline:42:42_1",
+        "outline:42:42_47",
+        "outline:42:42_48"
+      ],
+      "position": {
+        "x": 1186,
+        "y": 36
+      },
+      "style": {
+        "width": "268px",
+        "height": "108px"
+      },
+      "badges": {
+        "minorChoices": 0,
+        "waitMinutes": 0,
+        "totalWaitSeconds": 0,
+        "waits": [
+          {
+            "outlineNodeId": "outline:42:42_47",
+            "varName": "Aliya.C3_3Aliya_Outside",
+            "condition": "Aliya.C3_3Aliya_Outside = true",
+            "isExternal": false,
+            "initialSatisfied": false
+          }
+        ],
+        "flagsSet": [],
+        "flagsChecked": [
+          {
+            "varName": "Aliya.C3_3Aliya_Outside",
+            "kind": "gate",
+            "checkKind": "wait",
+            "expression": "Aliya.C3_3Aliya_Outside = true",
+            "outlineNodeId": "outline:42:42_47"
+          }
+        ],
+        "activations": []
+      }
+    },
+    {
+      "id": "beat:3.4:42:42_13",
+      "sectionId": "3.4",
+      "swimGroupId": null,
+      "routeGroupId": null,
+      "kind": "gate",
+      "label": "条件门：C3_3safe?",
+      "summary": "3.4Aliya的计划开始实施(外部） → 到达仓库通风口 → {name}… 我…我终于到了 这个通风口下面看上去存放着好多货物 看上去应该就是仓库了 接下来，只要用力…！ 好…通风口被我踢开了",
+      "significance": "high",
+      "channelId": "Outside",
+      "originConversationId": "42",
+      "actualJumpInfo": {
+        "flowchartId": "42",
+        "nodeId": "42_13"
+      },
+      "memberNodeIds": [
+        "outline:42:42_13",
+        "outline:42:42_14",
+        "outline:42:42_15",
+        "outline:42:53_1",
+        "outline:42:53_3",
+        "outline:42:53_4"
+      ],
+      "position": {
+        "x": 2217,
+        "y": 2881
+      },
+      "style": {
+        "width": "248px",
+        "height": "98px"
+      },
+      "badges": {
+        "minorChoices": 0,
+        "waitMinutes": 5,
+        "totalWaitSeconds": 300,
+        "waits": [],
+        "flagsSet": [],
+        "flagsChecked": [
+          {
+            "varName": "Aliya.C3_3safe",
+            "kind": "outcome",
+            "checkKind": "gate",
+            "expression": "C3_3safe = true",
+            "outlineNodeId": "outline:42:42_14"
+          },
+          {
+            "varName": "Aliya.C3_3safe",
+            "kind": "outcome",
+            "checkKind": "gate",
+            "expression": "C3_3safe = false",
+            "outlineNodeId": "outline:42:42_15"
+          }
+        ],
+        "activations": []
+      }
+    },
+    {
+      "id": "beat:3.4:42:42_16",
+      "sectionId": "3.4",
+      "swimGroupId": null,
+      "routeGroupId": "route:3.4:1",
+      "kind": "gate",
+      "label": "条件门：C3_3_cibi?",
+      "summary": "3.4Aliya的计划开始实施(外部） → 动作太慢了 快点把通风管打开 呼…呼…好的 已经打开了 嗯…看上去什么都没有啊 难道在管道里面么… 你，快点钻进去检查管道 我会在这里看着 如果遇到任何问题，立刻通知我 我明白了 刚刚幸好我打开通风口的时候，把角落里的装置收起来了 呼…这个管道还真的有点难爬啊… Aliya.C3_3_cibi=true Aliya.C3_3_cibi=false Aliya.C3_3_cibi=true：咳咳…感觉我在做的时候用量有点过头了 膝盖…呼…膝盖已经有点痛了（条件来源：Aliya.C3_3_cibi=true；Aliya.C3_3_cibi=false） Aliya.C3_3_cibi=true：咳咳咳… 希望不会需要爬太久…（条件来源：Aliya.C3_3_cibi=true；Aliya.C3_3_cibi=false） → 遇到两人1",
+      "significance": "high",
+      "channelId": "Outside",
+      "originConversationId": "42",
+      "actualJumpInfo": {
+        "flowchartId": "42",
+        "nodeId": "42_16"
+      },
+      "memberNodeIds": [
+        "outline:42:42_16",
+        "outline:42:42_17",
+        "outline:42:42_18",
+        "outline:42:46_11",
+        "outline:42:49_1",
+        "outline:42:49_3",
+        "outline:42:49_6"
+      ],
+      "position": {
+        "x": 2443,
+        "y": 1138
+      },
+      "style": {
+        "width": "248px",
+        "height": "98px"
+      },
+      "badges": {
+        "minorChoices": 0,
+        "waitMinutes": 5,
+        "totalWaitSeconds": 300,
+        "waits": [],
+        "flagsSet": [],
+        "flagsChecked": [
+          {
+            "varName": "Aliya.C3_3_cibi",
+            "kind": "outcome",
+            "checkKind": "gate",
+            "expression": "C3_3_cibi = true",
+            "outlineNodeId": "outline:42:42_17"
+          },
+          {
+            "varName": "Aliya.C3_3_cibi",
+            "kind": "outcome",
+            "checkKind": "gate",
+            "expression": "C3_3_cibi = false",
+            "outlineNodeId": "outline:42:42_18"
+          },
+          {
+            "varName": "Aliya.C3_3_cibi",
+            "kind": "outcome",
+            "checkKind": "afterWait",
+            "expression": "C3_3_cibi = true",
+            "outlineNodeId": "outline:42:46_11"
+          },
+          {
+            "varName": "Aliya.C3_3_cibi",
+            "kind": "outcome",
+            "checkKind": "afterWait",
+            "expression": "C3_3_cibi = true",
+            "outlineNodeId": "outline:42:49_3"
+          }
+        ],
+        "activations": []
+      }
+    },
+    {
+      "id": "beat:3.4:42:42_22",
+      "sectionId": "3.4",
+      "swimGroupId": null,
+      "routeGroupId": null,
+      "kind": "gate",
+      "label": "条件门：C3_3_Key?",
+      "summary": "3.4Aliya的计划开始实施(外部） → 前面应该就是仓库了 无论我说多少次都可以 你先进去，我才会进 Aliya.C_3_3_meet=true Aliya.C_3_3_meet=false Aliya.C_3_3_meet=true：你是…前的那个人偶？ Aliya.C_3_3_meet=false：拜托…工作完成不了 Aliya.C_3_3_meet=true：你好，请问你也是要进入仓库么 Aliya.C_3_3_meet=false：主管会扣我们两个人的工资的 Aliya.C_3_3_meet=true：算是吧… Aliya.C_3_3_meet=false：所以我做了妥协… Aliya.C_3_3_meet=false：你先进，我再进去",
+      "significance": "high",
+      "channelId": "Outside",
+      "originConversationId": "42",
+      "actualJumpInfo": {
+        "flowchartId": "42",
+        "nodeId": "42_22"
+      },
+      "memberNodeIds": [
+        "outline:42:42_22",
+        "outline:42:42_23",
+        "outline:42:42_24",
+        "outline:42:64_1"
+      ],
+      "position": {
+        "x": 1269,
+        "y": 3059
+      },
+      "style": {
+        "width": "248px",
+        "height": "98px"
+      },
+      "badges": {
+        "minorChoices": 0,
+        "waitMinutes": 0,
+        "totalWaitSeconds": 0,
+        "waits": [],
+        "flagsSet": [],
+        "flagsChecked": [
+          {
+            "varName": "Aliya.C3_3_Key",
+            "kind": "outcome",
+            "checkKind": "gate",
+            "expression": "C3_3_Key = true",
+            "outlineNodeId": "outline:42:42_23"
+          },
+          {
+            "varName": "Aliya.C3_3_Key",
+            "kind": "outcome",
+            "checkKind": "gate",
+            "expression": "C3_3_Key = false",
+            "outlineNodeId": "outline:42:42_24"
+          },
+          {
+            "varName": "Aliya.C_3_3_meet",
+            "kind": "external",
+            "checkKind": "afterWait",
+            "expression": "C_3_3_meet = true",
+            "outlineNodeId": "outline:42:64_1"
+          }
+        ],
+        "activations": []
+      }
+    },
+    {
+      "id": "beat:3.4:42:42_27",
+      "sectionId": "3.4",
+      "swimGroupId": null,
+      "routeGroupId": "route:3.4:1",
+      "kind": "gate",
+      "label": "条件门：C_3_3kaisuoqi?",
+      "summary": "3.4Aliya的计划开始实施(外部）",
+      "significance": "high",
+      "channelId": "Outside",
+      "originConversationId": "42",
+      "actualJumpInfo": {
+        "flowchartId": "42",
+        "nodeId": "42_27"
+      },
+      "memberNodeIds": [
+        "outline:42:42_27",
+        "outline:42:42_28",
+        "outline:42:42_29"
+      ],
+      "position": {
+        "x": 2375,
+        "y": 1885
+      },
+      "style": {
+        "width": "248px",
+        "height": "98px"
+      },
+      "badges": {
+        "minorChoices": 0,
+        "waitMinutes": 0,
+        "totalWaitSeconds": 0,
+        "waits": [],
+        "flagsSet": [],
+        "flagsChecked": [
+          {
+            "varName": "Aliya.C_3_3kaisuoqi",
+            "kind": "outcome",
+            "checkKind": "gate",
+            "expression": "C_3_3kaisuoqi = true",
+            "outlineNodeId": "outline:42:42_28"
+          },
+          {
+            "varName": "Aliya.C_3_3kaisuoqi",
+            "kind": "outcome",
+            "checkKind": "gate",
+            "expression": "C_3_3kaisuoqi = false",
+            "outlineNodeId": "outline:42:42_29"
+          }
+        ],
+        "activations": []
+      }
+    },
+    {
+      "id": "beat:3.4:42:42_41",
+      "sectionId": "3.4",
+      "swimGroupId": null,
+      "routeGroupId": "route:3.4:1",
+      "kind": "fork",
+      "forkClass": "consequential",
+      "reconvergesAtBeatId": "beat:3.4:42:42_13",
+      "reconvergesAtLabel": "条件门：C3_3safe?",
+      "label": "{name}…我们现在该怎么办…",
+      "summary": "{name}…我们现在该怎么办… → 啊…我真的受够了… 算了…我也不管了 反正慢慢也会习惯这味道的… 那你为什么不能慢慢适应待在管道里呢？ 啊…我已经没力气和你吵了…… 主管刚来信息让我们去取点东西 快点跟我走吧！ 真麻烦啊…看来回来又要洗澡了… {name}，他们终于走了 可以先观察一下通风管外面是什么地方 你现在还好吧？要不在这里休息一下？ 我觉得我们还是尽快继续向前走比较好 这个房间似乎是一个员工宿舍 还好啦，没有很累的 我也同意 我可以从这个通风口里爬出去 看这样子这里应该已经就是仓储区了 膝盖好痛啊… 我在想…我要不要换一个方式进入仓库… → 你说得对 这样就不用听他们继续说下去了 听着，明天我们要进行审核 你总不希望我们带着这一身的味道去见主管吧… 你们好… 哇啊啊啊！！！ 你，你是谁？ 我在检查通风管道 刚巧到这里… 看吧，我说什么来着 你看看她的衣服 在里面待上一会儿就会",
+      "significance": "high",
+      "channelId": "Outside",
+      "originConversationId": "42",
+      "actualJumpInfo": {
+        "flowchartId": "42",
+        "nodeId": "42_41"
+      },
+      "memberNodeIds": [
+        "outline:42:42_41",
+        "outline:42:42_7",
+        "outline:42:42_8",
+        "outline:42:45_1",
+        "outline:42:50_1"
+      ],
+      "position": {
+        "x": 2701,
+        "y": 1304
+      },
+      "style": {
+        "width": "256px",
+        "height": "112px"
+      },
+      "badges": {
+        "minorChoices": 0,
+        "waitMinutes": 0,
+        "totalWaitSeconds": 0,
+        "waits": [],
+        "flagsSet": [],
+        "flagsChecked": [],
+        "activations": []
+      }
+    },
+    {
+      "id": "beat:3.4:42:42_42",
+      "sectionId": "3.4",
+      "swimGroupId": null,
+      "routeGroupId": "route:3.4:3",
+      "kind": "story",
+      "label": "另外，在里面爬行感觉膝盖会很痛…",
+      "summary": "你说的有道理 另外，在里面爬行感觉膝盖会很痛… 感觉这里已经离仓库不远了",
+      "significance": "low",
+      "channelId": "Outside",
+      "originConversationId": "42",
+      "actualJumpInfo": {
+        "flowchartId": "42",
+        "nodeId": "42_42"
+      },
+      "memberNodeIds": [
+        "outline:42:42_42",
+        "outline:42:42_43"
+      ],
+      "position": {
+        "x": 386,
+        "y": 2666
+      },
+      "style": {
+        "width": "268px",
+        "height": "108px"
+      },
+      "badges": {
+        "minorChoices": 0,
+        "waitMinutes": 5,
+        "totalWaitSeconds": 300,
+        "waits": [],
+        "flagsSet": [],
+        "flagsChecked": [],
+        "activations": []
+      }
+    },
+    {
+      "id": "beat:3.4:42:42_44",
+      "sectionId": "3.4",
+      "swimGroupId": null,
+      "routeGroupId": "route:3.4:3",
+      "kind": "story",
+      "label": "另外，在里面爬行感觉膝盖会很痛…",
+      "summary": "你说的有道理 另外，在里面爬行感觉膝盖会很痛… 感觉这里已经离仓库不远了",
+      "significance": "low",
+      "channelId": "Outside",
+      "originConversationId": "42",
+      "actualJumpInfo": {
+        "flowchartId": "42",
+        "nodeId": "42_44"
+      },
+      "memberNodeIds": [
+        "outline:42:42_44",
+        "outline:42:42_45"
+      ],
+      "position": {
+        "x": 1018,
+        "y": 2666
+      },
+      "style": {
+        "width": "268px",
+        "height": "108px"
+      },
+      "badges": {
+        "minorChoices": 0,
+        "waitMinutes": 5,
+        "totalWaitSeconds": 300,
+        "waits": [],
+        "flagsSet": [],
+        "flagsChecked": [],
+        "activations": []
+      }
+    },
+    {
+      "id": "beat:3.4:42:42_46",
+      "sectionId": "3.4",
+      "swimGroupId": null,
+      "routeGroupId": null,
+      "kind": "fork",
+      "forkClass": "route",
+      "reconvergesAtBeatId": "beat:3.4:42:42_22",
+      "reconvergesAtLabel": "条件门：C3_3_Key?",
+      "label": "现在这三种方案",
+      "summary": "未命名核心 (02) → 好的，那接下来就是放置刺鼻物质的事情了 我恰巧知道公共区的几种植物叶片混合在一起，再用试剂浸泡后会释放刺激性气味 → 明白，那我现在就去卸货区 {name}，我到卸货区了 没想到仓储区的安保那么严格 这里反而没有任何检查",
+      "significance": "high",
+      "channelId": "Outside",
+      "originConversationId": "42",
+      "actualJumpInfo": {
+        "flowchartId": "42",
+        "nodeId": "42_46"
+      },
+      "memberNodeIds": [
+        "outline:42:42_19",
+        "outline:42:42_20",
+        "outline:42:42_3",
+        "outline:42:42_46",
+        "outline:42:43_1",
+        "outline:42:60_1"
+      ],
+      "position": {
+        "x": 1192,
+        "y": 212
+      },
+      "style": {
+        "width": "256px",
+        "height": "112px"
+      },
+      "badges": {
+        "minorChoices": 0,
+        "waitMinutes": 0,
+        "totalWaitSeconds": 0,
+        "waits": [],
+        "flagsSet": [],
+        "flagsChecked": [],
+        "activations": []
+      }
+    },
+    {
+      "id": "beat:3.4:42:42_51",
+      "sectionId": "3.4",
+      "swimGroupId": null,
+      "routeGroupId": null,
+      "kind": "story",
+      "label": "Aliya的计划开始实施",
+      "summary": "{name}， 我准备开始搜索仓库了 你小心一点哦 抓紧时间 东西多吗？好找吗？ 放心吧 我会的 东西好多 我会随机应变的 早点弄完早点离开这个地方 但应该花不了太长时间？ 好 开工！ 这个不能用…… 这个也不对…… 我去！ 完全找不到有用信息！ 收货地址全被隐藏了 看来比想象中要艰难啊 再找找，总会有办法的 泰瑞也太谨慎了 事情总不会像我们想象的那么简单啊…… 肯定会有办法的 他们肯定提前想到了 我要集中精力找一会儿了 可恶",
+      "significance": "low",
+      "channelId": "Outside",
+      "originConversationId": "42",
+      "actualJumpInfo": {
+        "flowchartId": "42",
+        "nodeId": "42_51"
+      },
+      "memberNodeIds": [
+        "outline:42:42_51"
+      ],
+      "position": {
+        "x": 1733,
+        "y": 3408
+      },
+      "style": {
+        "width": "268px",
+        "height": "108px"
+      },
+      "badges": {
+        "minorChoices": 0,
+        "waitMinutes": 0,
+        "totalWaitSeconds": 0,
+        "waits": [],
+        "flagsSet": [],
+        "flagsChecked": [],
+        "activations": []
+      }
+    },
+    {
+      "id": "beat:3.4:42:43_2",
+      "sectionId": "3.4",
+      "swimGroupId": null,
+      "routeGroupId": "route:3.4:1",
+      "kind": "fork",
+      "forkClass": "consequential",
+      "reconvergesAtBeatId": "beat:3.4:42:46_56",
+      "reconvergesAtLabel": "现在只要打开通风口就好了",
+      "label": "放置刺鼻物质",
+      "summary": "output → 我现在就去！",
+      "significance": "high",
+      "channelId": "Outside",
+      "originConversationId": "43",
+      "actualJumpInfo": {
+        "flowchartId": "42",
+        "nodeId": "43_2"
+      },
+      "memberNodeIds": [
+        "outline:42:42_5",
+        "outline:42:42_6",
+        "outline:42:43_2",
+        "outline:42:47_1"
+      ],
+      "position": {
+        "x": 2439,
+        "y": 426
+      },
+      "style": {
+        "width": "256px",
+        "height": "112px"
+      },
+      "badges": {
+        "minorChoices": 0,
+        "waitMinutes": 0,
+        "totalWaitSeconds": 0,
+        "waits": [],
+        "flagsSet": [],
+        "flagsChecked": [],
+        "activations": []
+      }
+    },
+    {
+      "id": "beat:3.4:42:44_1",
+      "sectionId": "3.4",
+      "swimGroupId": null,
+      "routeGroupId": "route:3.4:1",
+      "kind": "story",
+      "label": "最好加大量！保证安保一定可以闻见！",
+      "summary": "嗯… 你说的有道理，那我把量再加大一倍 保证闻到的人一定会泪流不止！ 我现在就去！",
+      "significance": "high",
+      "channelId": "Outside",
+      "originConversationId": "44",
+      "actualJumpInfo": {
+        "flowchartId": "42",
+        "nodeId": "44_1"
+      },
+      "memberNodeIds": [
+        "outline:42:44_1",
+        "outline:42:44_4"
+      ],
+      "position": {
+        "x": 2695,
+        "y": 606
+      },
+      "style": {
+        "width": "268px",
+        "height": "108px"
+      },
+      "badges": {
+        "minorChoices": 0,
+        "waitMinutes": 0,
+        "totalWaitSeconds": 0,
+        "waits": [],
+        "flagsSet": [
+          {
+            "varName": "Aliya.C3_3_cibi",
+            "kind": "outcome",
+            "valueAssigned": true,
+            "outlineNodeId": "outline:42:44_4"
+          }
+        ],
+        "flagsChecked": [],
+        "activations": []
+      }
+    },
+    {
+      "id": "beat:3.4:42:45_2",
+      "sectionId": "3.4",
+      "swimGroupId": null,
+      "routeGroupId": "route:3.4:1",
+      "kind": "fork",
+      "forkClass": "consequential",
+      "reconvergesAtBeatId": "beat:3.4:42:42_51",
+      "reconvergesAtLabel": "Aliya的计划开始实施",
+      "label": "等待两人离开",
+      "summary": "output → …… 你说得对 希望就快到了 呜… → 我同意… 啊…终于出来了…… 算是体会到…当老鼠的感觉真的一点都不好了…",
+      "significance": "high",
+      "channelId": "Outside",
+      "originConversationId": "45",
+      "actualJumpInfo": {
+        "flowchartId": "42",
+        "nodeId": "45_2"
+      },
+      "memberNodeIds": [
+        "outline:42:42_10",
+        "outline:42:42_9",
+        "outline:42:45_2",
+        "outline:42:51_1",
+        "outline:42:52_1"
+      ],
+      "position": {
+        "x": 2613,
+        "y": 1518
+      },
+      "style": {
+        "width": "256px",
+        "height": "112px"
+      },
+      "badges": {
+        "minorChoices": 0,
+        "waitMinutes": 0,
+        "totalWaitSeconds": 0,
+        "waits": [],
+        "flagsSet": [],
+        "flagsChecked": [],
+        "activations": []
+      }
+    },
+    {
+      "id": "beat:3.4:42:46_21",
+      "sectionId": "3.4",
+      "swimGroupId": null,
+      "routeGroupId": "route:3.4:1",
+      "kind": "story",
+      "label": "看看这里有没有什么能放进口袋的东西",
+      "summary": "你说的也对 看看这里有没有什么能放进口袋的东西 这个开锁器！ 我以前看维修员使用过 虽然没办法打开需要刷卡的权限门 但是一些小储藏间或是柜子只要捅一下就打开了 把这个带上吧",
+      "significance": "high",
+      "channelId": "Outside",
+      "originConversationId": "46",
+      "actualJumpInfo": {
+        "flowchartId": "42",
+        "nodeId": "46_21"
+      },
+      "memberNodeIds": [
+        "outline:42:46_21",
+        "outline:42:46_24"
+      ],
+      "position": {
+        "x": 1932,
+        "y": 962
+      },
+      "style": {
+        "width": "268px",
+        "height": "108px"
+      },
+      "badges": {
+        "minorChoices": 0,
+        "waitMinutes": 0,
+        "totalWaitSeconds": 0,
+        "waits": [],
+        "flagsSet": [
+          {
+            "varName": "Aliya.C_3_3kaisuoqi",
+            "kind": "outcome",
+            "valueAssigned": true,
+            "outlineNodeId": "outline:42:46_24"
+          }
+        ],
+        "flagsChecked": [],
+        "activations": []
+      }
+    },
+    {
+      "id": "beat:3.4:42:46_56",
+      "sectionId": "3.4",
+      "swimGroupId": null,
+      "routeGroupId": "route:3.4:1",
+      "kind": "fork",
+      "forkClass": "consequential",
+      "reconvergesAtBeatId": "beat:3.4:42:42_16",
+      "reconvergesAtLabel": "条件门：C3_3_cibi?",
+      "label": "现在只要打开通风口就好了",
+      "summary": "来到工程部，借设备 → 是啊 我们快走吧 → 希望不会 我会尽量小心的",
+      "significance": "high",
+      "channelId": "Outside",
+      "originConversationId": "46",
+      "actualJumpInfo": {
+        "flowchartId": "42",
+        "nodeId": "46_56"
+      },
+      "memberNodeIds": [
+        "outline:42:46_1",
+        "outline:42:46_16",
+        "outline:42:46_17",
+        "outline:42:46_18",
+        "outline:42:46_19",
+        "outline:42:46_20",
+        "outline:42:46_3",
+        "outline:42:46_5",
+        "outline:42:46_56"
+      ],
+      "position": {
+        "x": 2439,
+        "y": 782
+      },
+      "style": {
+        "width": "256px",
+        "height": "112px"
+      },
+      "badges": {
+        "minorChoices": 0,
+        "waitMinutes": 5,
+        "totalWaitSeconds": 300,
+        "waits": [],
+        "flagsSet": [],
+        "flagsChecked": [],
+        "activations": []
+      }
+    },
+    {
+      "id": "beat:3.4:42:48_1",
+      "sectionId": "3.4",
+      "swimGroupId": null,
+      "routeGroupId": "route:3.4:1",
+      "kind": "story",
+      "label": "被呛出管道",
+      "summary": "Aliya.C3_3_cibi=true：咳咳咳… Aliya.C3_3_cibi=true：…管道里好像有声音… Aliya.C3_3_cibi=true：哈哈…不信… Aliya.C3_3_cibi=true：Aliya！外面的人听到你的声音了！ Aliya.C3_3_cibi=true：Aliya，快爬出去吧！再这样下去你会被呛晕的！ Aliya.C3_3_cibi=true：Aliya，快用衣服捂住口鼻，慢慢呼吸来过滤空气！ Aliya.C3_3_cibi=true：咳咳咳…{name} Aliya.C3_3_cibi=true：实在太呛了…我要受不了了！ Aliya.C3_3_cibi=true：怎么听上去像一个女孩的声音 Aliya.C3_3_cibi=true：咳咳咳！ Aliya.C3_3_cibi=true：我…咳咳咳！我得爬出去… Aliya.C3_3_cibi=tru",
+      "significance": "low",
+      "channelId": "Outside",
+      "originConversationId": "48",
+      "actualJumpInfo": {
+        "flowchartId": "42",
+        "nodeId": "48_1"
+      },
+      "memberNodeIds": [
+        "outline:42:48_1"
+      ],
+      "position": {
+        "x": 1932,
+        "y": 1520
+      },
+      "style": {
+        "width": "268px",
+        "height": "108px"
+      },
+      "badges": {
+        "minorChoices": 0,
+        "waitMinutes": 0,
+        "totalWaitSeconds": 0,
+        "waits": [],
+        "flagsSet": [],
+        "flagsChecked": [
+          {
+            "varName": "Aliya.C3_3_cibi",
+            "kind": "outcome",
+            "checkKind": "afterWait",
+            "expression": "C3_3_cibi = true",
+            "outlineNodeId": "outline:42:48_1"
+          }
+        ],
+        "activations": []
+      }
+    },
+    {
+      "id": "beat:3.4:42:56_10",
+      "sectionId": "3.4",
+      "swimGroupId": null,
+      "routeGroupId": null,
+      "kind": "story",
+      "label": "等我一下…感觉胳膊刚刚被撞了一下…",
+      "summary": "等我一下…感觉胳膊刚刚被撞了一下… 喂，{name} 你可不可以在表现的多关心我一下 我都已经进仓库了，那东西现在又不可能消失！",
+      "significance": "low",
+      "channelId": "Outside",
+      "originConversationId": "56",
+      "actualJumpInfo": {
+        "flowchartId": "42",
+        "nodeId": "56_10"
+      },
+      "memberNodeIds": [
+        "outline:42:56_10"
+      ],
+      "position": {
+        "x": 2105,
+        "y": 3232
+      },
+      "style": {
+        "width": "268px",
+        "height": "108px"
+      },
+      "badges": {
+        "minorChoices": 0,
+        "waitMinutes": 0,
+        "totalWaitSeconds": 0,
+        "waits": [],
+        "flagsSet": [],
+        "flagsChecked": [],
+        "activations": []
+      }
+    },
+    {
+      "id": "beat:3.4:42:56_19",
+      "sectionId": "3.4",
+      "swimGroupId": null,
+      "routeGroupId": null,
+      "kind": "fork",
+      "forkClass": "divergent",
+      "reconvergesAtBeatId": null,
+      "reconvergesAtLabel": null,
+      "label": "要是摔在地上，一定会受伤了…",
+      "summary": "Aliya.C3_3safe=false：接下来只要跳下去… Aliya.C3_3safe=false：嘿咻… Aliya.C3_3safe=false：啊！哎呦！ Aliya.C3_3safe=false：这个高度比我想的还要高… Aliya.C3_3safe=false：幸好我跳到货架上的箱子上 → 谁说没事了！ 胳膊好疼…一定淤青了… → 要是摔在地上，一定会受伤了…",
+      "significance": "high",
+      "channelId": "Outside",
+      "originConversationId": "56",
+      "actualJumpInfo": {
+        "flowchartId": "42",
+        "nodeId": "56_19"
+      },
+      "memberNodeIds": [
+        "outline:42:56_1",
+        "outline:42:56_12",
+        "outline:42:56_19",
+        "outline:42:56_3",
+        "outline:42:56_7",
+        "outline:42:56_8",
+        "outline:42:56_9"
+      ],
+      "position": {
+        "x": 1953,
+        "y": 3052
+      },
+      "style": {
+        "width": "256px",
+        "height": "112px"
+      },
+      "badges": {
+        "minorChoices": 0,
+        "waitMinutes": 0,
+        "totalWaitSeconds": 0,
+        "waits": [],
+        "flagsSet": [],
+        "flagsChecked": [
+          {
+            "varName": "Aliya.C3_3safe",
+            "kind": "outcome",
+            "checkKind": "afterWait",
+            "expression": "C3_3safe = false",
+            "outlineNodeId": "outline:42:56_1"
+          }
+        ],
+        "activations": []
+      }
+    },
+    {
+      "id": "beat:3.4:42:56_24",
+      "sectionId": "3.4",
+      "swimGroupId": null,
+      "routeGroupId": null,
+      "kind": "ending",
+      "endingKind": "terminal",
+      "label": "结束：跳下去",
+      "summary": "哼…",
+      "significance": "high",
+      "channelId": "Outside",
+      "originConversationId": "56",
+      "actualJumpInfo": {
+        "flowchartId": "42",
+        "nodeId": "56_24"
+      },
+      "memberNodeIds": [
+        "outline:42:56_24"
+      ],
+      "position": {
+        "x": 2426,
+        "y": 3414
+      },
+      "style": {
+        "width": "248px",
+        "height": "96px"
+      },
+      "badges": {
+        "minorChoices": 0,
+        "waitMinutes": 0,
+        "totalWaitSeconds": 0,
+        "waits": [],
+        "flagsSet": [],
+        "flagsChecked": [],
+        "activations": []
+      }
+    },
+    {
+      "id": "beat:3.4:42:56_6",
+      "sectionId": "3.4",
+      "swimGroupId": null,
+      "routeGroupId": null,
+      "kind": "story",
+      "label": "吓唬两个人",
+      "summary": "我听说之前在附近矿场遇难的好多遗物都被堆置在了这里 好多人都说…每次来这里拿东西…感觉都怪怪的… 那些破烂怎么不拿去销毁掉呢…！ 这种事情你和我说也没有任何用啊… 那我们快点离开这儿吧… 主管需要的材料还没拿呢… 那你快点拿啊… 我拽着你呢怎么拿啊… 那你不会松手啊… 松手你就跑了啊… 那你倒是快点拿啊… 找到了，是这一排箱子后面 拿上箱子后我们快点… 咯咯咯… 什么声音… 你听到了么？ 我…我应该听到…么… 好像是箱子后面传过来的…！ 我们还是走… 咯咯咯咯… 啊啊啊啊！！！！ 啊啊啊！……啊？ 喂…喂…你们没事吧… {name}…他俩好像晕倒了 哈哈哈，看来计划很顺利啊！ 看来你有当鬼的天赋啊 他俩不会被你吓死了吧 哼哼~ 我刚检查过了，只是晕过去了而已 我刚才在箱子后面看到了这个老式矿工头盔 接下来不管他们了 在黑夜里突然打开头灯确实挺吓人的 → 我听说之前在附近矿场遇难的好多遗物都",
+      "significance": "low",
+      "channelId": "Outside",
+      "originConversationId": "54",
+      "actualJumpInfo": {
+        "flowchartId": "42",
+        "nodeId": "54_1"
+      },
+      "memberNodeIds": [
+        "outline:42:42_11",
+        "outline:42:42_12",
+        "outline:42:54_1",
+        "outline:42:55_1",
+        "outline:42:56_2",
+        "outline:42:56_6"
+      ],
+      "position": {
+        "x": 1789,
+        "y": 3232
+      },
+      "style": {
+        "width": "268px",
+        "height": "108px"
+      },
+      "badges": {
+        "minorChoices": 1,
+        "waitMinutes": 0,
+        "totalWaitSeconds": 0,
+        "waits": [],
+        "flagsSet": [],
+        "flagsChecked": [
+          {
+            "varName": "Aliya.C_3_3_meet",
+            "kind": "external",
+            "checkKind": "afterWait",
+            "expression": "C_3_3_meet = true",
+            "outlineNodeId": "outline:42:55_1"
+          }
+        ],
+        "activations": []
+      }
+    },
+    {
+      "id": "beat:3.4:42:57_1",
+      "sectionId": "3.4",
+      "swimGroupId": null,
+      "routeGroupId": null,
+      "kind": "story",
+      "label": "使用便携式缓冲垫",
+      "summary": "Aliya.C3_3safe=true：对了，缓冲垫！ Aliya.C3_3safe=true：我记得是打开这个开关 Aliya.C3_3safe=true：然后把它扔下去 Aliya.C3_3safe=true：啊…顺利打开了 Aliya.C3_3safe=true：接下来只要… Aliya.C3_3safe=true：嘿嘿，平稳落地！一百分！ Aliya.C3_3safe=true：{name}，我已经进入仓库啦 Aliya.C3_3safe=true：而且悄无声息！就像超级特工那样 Aliya.C3_3safe=true：看来计划完美实现了 Aliya.C3_3safe=true：接下来就是搜索这里了 Aliya.C3_3safe=true：嘿嘿~ Aliya.C3_3safe=true：交给我吧！ Aliya.C3_3safe=true：比我想的还要顺利~",
+      "significance": "low",
+      "channelId": "Outside",
+      "originConversationId": "57",
+      "actualJumpInfo": {
+        "flowchartId": "42",
+        "nodeId": "57_1"
+      },
+      "memberNodeIds": [
+        "outline:42:57_1"
+      ],
+      "position": {
+        "x": 2421,
+        "y": 3232
+      },
+      "style": {
+        "width": "268px",
+        "height": "108px"
+      },
+      "badges": {
+        "minorChoices": 0,
+        "waitMinutes": 0,
+        "totalWaitSeconds": 0,
+        "waits": [],
+        "flagsSet": [],
+        "flagsChecked": [
+          {
+            "varName": "Aliya.C3_3safe",
+            "kind": "outcome",
+            "checkKind": "afterWait",
+            "expression": "C3_3safe = true",
+            "outlineNodeId": "outline:42:57_1"
+          }
+        ],
+        "activations": []
+      }
+    },
+    {
+      "id": "beat:3.4:42:59_1",
+      "sectionId": "3.4",
+      "swimGroupId": null,
+      "routeGroupId": "route:3.4:2",
+      "kind": "story",
+      "label": "遇到研究员",
+      "summary": "那我现在就往仓储大门走 → {name}！我成功进来了 没想到这么顺利 看来你运气真的很好 希望后面也能一直顺利… 你在和谁说话？ 快点跟上来！今天还有很多重要的事情要做！ 好，好的！ → 我说了！现在让我进去！ 是现在！立刻！ 很抱歉，我还没有确认信息 {name} 你可以听见他们的对话么… 仓储区门口有一个研究员似乎被安保阻拦了 你现在每耽误的一秒钟，都在妨碍我完成算式的可能性！ 我会向公司投诉！ 把你扔进最偏远的矿区守岗！ 让你对着石头确认信息！！！ 我从来没有听过仓储区有新的实验室建成 不是实验室，是我的临时办公室！ 为什么每天都需要和你们这些庸人浪费时间 我申请了一个月的助手 为什么到现在都没有给我回复！ 对不起，我只负责看门 不负责回答无关问题 喂，我在这里 临时办公室？在仓库附近的那个杂物间？ 好的…我明白了 久等了…已经确认您的信息了 杂物间…不，办公室在地图这个位置 请进",
+      "significance": "low",
+      "channelId": "Outside",
+      "originConversationId": "59",
+      "actualJumpInfo": {
+        "flowchartId": "42",
+        "nodeId": "59_1"
+      },
+      "memberNodeIds": [
+        "outline:42:59_1",
+        "outline:42:59_16",
+        "outline:42:59_22",
+        "outline:42:59_5",
+        "outline:42:59_7"
+      ],
+      "position": {
+        "x": 1509,
+        "y": 2094
+      },
+      "style": {
+        "width": "268px",
+        "height": "108px"
+      },
+      "badges": {
+        "minorChoices": 0,
+        "waitMinutes": 23,
+        "totalWaitSeconds": 1380,
+        "waits": [],
+        "flagsSet": [],
+        "flagsChecked": [],
+        "activations": []
+      }
+    },
+    {
+      "id": "beat:3.4:42:60_13",
+      "sectionId": "3.4",
+      "swimGroupId": null,
+      "routeGroupId": "route:3.4:3",
+      "kind": "story",
+      "label": "等待后：这里东西好多啊，如果一个一个打开来看太花时间了",
+      "summary": "这里东西好多啊，如果一个一个打开来看太花时间了 欸？这个！我知道这个装备编码！ 这是便携式缓冲垫！ 那是什么？ 听着…像安全气囊 这个东西只有饭盒大小，但是再打开后可以在短时间内承载几百斤的下坠重量 确实像类似的东西 这东西也许用得上",
+      "significance": "high",
+      "channelId": "Outside",
+      "originConversationId": "60",
+      "actualJumpInfo": {
+        "flowchartId": "42",
+        "nodeId": "60_13"
+      },
+      "memberNodeIds": [
+        "outline:42:60_13",
+        "outline:42:60_18"
+      ],
+      "position": {
+        "x": 1018,
+        "y": 1700
+      },
+      "style": {
+        "width": "268px",
+        "height": "108px"
+      },
+      "badges": {
+        "minorChoices": 0,
+        "waitMinutes": 0,
+        "totalWaitSeconds": 0,
+        "waits": [],
+        "flagsSet": [
+          {
+            "varName": "Aliya.C3_3safe",
+            "kind": "outcome",
+            "valueAssigned": true,
+            "outlineNodeId": "outline:42:60_18"
+          }
+        ],
+        "flagsChecked": [],
+        "activations": []
+      }
+    },
+    {
+      "id": "beat:3.4:42:60_2",
+      "sectionId": "3.4",
+      "swimGroupId": null,
+      "routeGroupId": "route:3.4:3",
+      "kind": "fork",
+      "forkClass": "consequential",
+      "reconvergesAtBeatId": "beat:3.4:42:75_2",
+      "reconvergesAtLabel": "遇到没有上锁的房间",
+      "label": "这里的货物好多啊",
+      "summary": "output → 这里的货物好多啊 看上去得找一会儿了… {name}！我找到了！ 啊！ Aliya！发生什么事了 Aliya！你还好吧？ 我…我没事 卸货区有一个地方好像发生爆炸了 有人倒在地上，安保还有医生都过去帮忙了",
+      "significance": "high",
+      "channelId": "Outside",
+      "originConversationId": "60",
+      "actualJumpInfo": {
+        "flowchartId": "42",
+        "nodeId": "60_2"
+      },
+      "memberNodeIds": [
+        "outline:42:42_30",
+        "outline:42:42_31",
+        "outline:42:60_2",
+        "outline:42:60_9"
+      ],
+      "position": {
+        "x": 362,
+        "y": 1878
+      },
+      "style": {
+        "width": "256px",
+        "height": "112px"
+      },
+      "badges": {
+        "minorChoices": 0,
+        "waitMinutes": 0,
+        "totalWaitSeconds": 0,
+        "waits": [],
+        "flagsSet": [],
+        "flagsChecked": [],
+        "activations": []
+      }
+    },
+    {
+      "id": "beat:3.4:42:60_24",
+      "sectionId": "3.4",
+      "swimGroupId": null,
+      "routeGroupId": "route:3.4:3",
+      "kind": "fork",
+      "forkClass": "consequential",
+      "reconvergesAtBeatId": "beat:3.4:42:60_2",
+      "reconvergesAtLabel": "这里的货物好多啊",
+      "label": "任何员工竟然都能自由出入",
+      "summary": "不可能 搬运工的人数是固定的 并且会给予相应的辨识卡片 除非有人愿意把卡片交给我 还是先找到要在今天入库的货物在哪吧 → 任何员工竟然都能自由出入",
+      "significance": "high",
+      "channelId": "Outside",
+      "originConversationId": "60",
+      "actualJumpInfo": {
+        "flowchartId": "42",
+        "nodeId": "60_24"
+      },
+      "memberNodeIds": [
+        "outline:42:60_10",
+        "outline:42:60_11",
+        "outline:42:60_12",
+        "outline:42:60_24",
+        "outline:42:60_8"
+      ],
+      "position": {
+        "x": 362,
+        "y": 1518
+      },
+      "style": {
+        "width": "256px",
+        "height": "112px"
+      },
+      "badges": {
+        "minorChoices": 0,
+        "waitMinutes": 0,
+        "totalWaitSeconds": 0,
+        "waits": [],
+        "flagsSet": [],
+        "flagsChecked": [],
+        "activations": []
+      }
+    },
+    {
+      "id": "beat:3.4:42:61_2",
+      "sectionId": "3.4",
+      "swimGroupId": null,
+      "routeGroupId": null,
+      "kind": "fork",
+      "forkClass": "consequential",
+      "reconvergesAtBeatId": "beat:3.4:42:42_22",
+      "reconvergesAtLabel": "条件门：C3_3_Key?",
+      "label": "好累啊…{name}……",
+      "summary": "我们到了，现在就开始工作吧 你手里拿的这是什么？ 工作的时候不需要这东西 啊…我的Cosmos… 首先，你把这些资料按照顺序录入计算机 然后我询问任何数据，你都要最快速根据说明书得出答案 请问，这些算式是用来做什么的？ 这份工作的内容只有四个字 我说！你做！ 其他的都不重要！！！ …好…好的！ 立刻去做！ 我现在就要看到数据流汇总 该死的…如果不是因为那个老家伙 我怎么可能只能使用这些淘汰的机器… 已经完成第一份录入了 非常好！我看到了 接下来把其他的都录入进去 还有，一边录入的时候，一边检查结果 如果出现循环数列要记得进行标注 最重要的，你看到的任何东西都要告诉我！ 是，是的！ → 好累啊…{name}…… 十五分钟…我整整喊了十五分钟的数据结果 那个男人才终于让我停下来… 现在他在等计算结果…… 趁这个机会快点走吧 我想我们该走了 我有点好奇结果会是怎样的？ 你说得对… 拜托… 趁现在",
+      "significance": "high",
+      "channelId": "Outside",
+      "originConversationId": "61",
+      "actualJumpInfo": {
+        "flowchartId": "42",
+        "nodeId": "61_2"
+      },
+      "memberNodeIds": [
+        "outline:42:42_21",
+        "outline:42:42_4",
+        "outline:42:61_1",
+        "outline:42:61_16",
+        "outline:42:61_17",
+        "outline:42:61_2",
+        "outline:42:62_1",
+        "outline:42:63_1"
+      ],
+      "position": {
+        "x": 1693,
+        "y": 2306
+      },
+      "style": {
+        "width": "256px",
+        "height": "112px"
+      },
+      "badges": {
+        "minorChoices": 0,
+        "waitMinutes": 15,
+        "totalWaitSeconds": 900,
+        "waits": [],
+        "flagsSet": [],
+        "flagsChecked": [],
+        "activations": []
+      }
+    },
+    {
+      "id": "beat:3.4:42:62_17",
+      "sectionId": "3.4",
+      "swimGroupId": null,
+      "routeGroupId": null,
+      "kind": "story",
+      "label": "已经耽误太多时间了！",
+      "summary": "已经耽误太多时间了！ 我现在就去仓库！",
+      "significance": "low",
+      "channelId": "Outside",
+      "originConversationId": "62",
+      "actualJumpInfo": {
+        "flowchartId": "42",
+        "nodeId": "62_17"
+      },
+      "memberNodeIds": [
+        "outline:42:62_17"
+      ],
+      "position": {
+        "x": 1384,
+        "y": 2876
+      },
+      "style": {
+        "width": "268px",
+        "height": "108px"
+      },
+      "badges": {
+        "minorChoices": 0,
+        "waitMinutes": 0,
+        "totalWaitSeconds": 0,
+        "waits": [],
+        "flagsSet": [],
+        "flagsChecked": [],
+        "activations": []
+      }
+    },
+    {
+      "id": "beat:3.4:42:62_18",
+      "sectionId": "3.4",
+      "swimGroupId": null,
+      "routeGroupId": null,
+      "kind": "story",
+      "label": "我记得研究员都会带着…",
+      "summary": "我记得研究员都会带着… 找到了！钥匙卡！ 研究员的ID卡可以开启很多设施大门 这个一定会有用的！",
+      "significance": "high",
+      "channelId": "Outside",
+      "originConversationId": "62",
+      "actualJumpInfo": {
+        "flowchartId": "42",
+        "nodeId": "62_18"
+      },
+      "memberNodeIds": [
+        "outline:42:62_18",
+        "outline:42:62_21"
+      ],
+      "position": {
+        "x": 1468,
+        "y": 2666
+      },
+      "style": {
+        "width": "268px",
+        "height": "108px"
+      },
+      "badges": {
+        "minorChoices": 0,
+        "waitMinutes": 0,
+        "totalWaitSeconds": 0,
+        "waits": [],
+        "flagsSet": [
+          {
+            "varName": "Aliya.C3_3_Key",
+            "kind": "outcome",
+            "valueAssigned": true,
+            "outlineNodeId": "outline:42:62_21"
+          }
+        ],
+        "flagsChecked": [],
+        "activations": []
+      }
+    },
+    {
+      "id": "beat:3.4:42:62_27",
+      "sectionId": "3.4",
+      "swimGroupId": null,
+      "routeGroupId": null,
+      "kind": "fork",
+      "forkClass": "consequential",
+      "reconvergesAtBeatId": "beat:3.4:42:42_22",
+      "reconvergesAtLabel": "条件门：C3_3_Key?",
+      "label": "我现在就走！",
+      "summary": "希望他醒过来后不会忘记… → 是啊！我现在就去仓库！ → 我现在就走！",
+      "significance": "high",
+      "channelId": "Outside",
+      "originConversationId": "62",
+      "actualJumpInfo": {
+        "flowchartId": "42",
+        "nodeId": "62_27"
+      },
+      "memberNodeIds": [
+        "outline:42:62_15",
+        "outline:42:62_16",
+        "outline:42:62_19",
+        "outline:42:62_20",
+        "outline:42:62_27",
+        "outline:42:62_3"
+      ],
+      "position": {
+        "x": 1390,
+        "y": 2486
+      },
+      "style": {
+        "width": "256px",
+        "height": "112px"
+      },
+      "badges": {
+        "minorChoices": 0,
+        "waitMinutes": 0,
+        "totalWaitSeconds": 0,
+        "waits": [],
+        "flagsSet": [],
+        "flagsChecked": [],
+        "activations": []
+      }
+    },
+    {
+      "id": "beat:3.4:42:65_1",
+      "sectionId": "3.4",
+      "swimGroupId": null,
+      "routeGroupId": null,
+      "kind": "story",
+      "label": "与两人对话",
+      "summary": "Aliya.C3_3_Key=false：看来进入仓库需要钥匙卡才行 Aliya.C3_3_Key=false：再不进入把东西交给主管 Aliya.C3_3_Key=false：我觉得我们俩的工作也快到头了… Aliya.C3_3_Key=false：请问，你们也需要进入仓库么 Aliya.C3_3_Key=false：是的，我的主管让我把一个箱子里的旧资料交给他 Aliya.C3_3_Key=false：但是，我俩… Aliya.C3_3_Key=false：这个家伙自称有幽闭恐惧 Aliya.C3_3_Key=false：但我觉得他只是胆小而已 Aliya.C3_3_Key=false：我确实不喜欢仓库这种充满货物又很密闭的地方…… Aliya.C3_3_Key=false：还有…不要什么事情都立刻把自己挑出去好么 Aliya.C3_3_Key=false：那你为什么不进去把东西拿出来",
+      "significance": "low",
+      "channelId": "Outside",
+      "originConversationId": "65",
+      "actualJumpInfo": {
+        "flowchartId": "42",
+        "nodeId": "65_1"
+      },
+      "memberNodeIds": [
+        "outline:42:65_1",
+        "outline:42:65_17",
+        "outline:42:65_18"
+      ],
+      "position": {
+        "x": 1473,
+        "y": 3232
+      },
+      "style": {
+        "width": "268px",
+        "height": "108px"
+      },
+      "badges": {
+        "minorChoices": 0,
+        "waitMinutes": 2,
+        "totalWaitSeconds": 120,
+        "waits": [],
+        "flagsSet": [],
+        "flagsChecked": [
+          {
+            "varName": "Aliya.C3_3_Key",
+            "kind": "outcome",
+            "checkKind": "afterWait",
+            "expression": "C3_3_Key = false",
+            "outlineNodeId": "outline:42:65_1"
+          }
+        ],
+        "activations": []
+      }
+    },
+    {
+      "id": "beat:3.4:42:66_1",
+      "sectionId": "3.4",
+      "swimGroupId": null,
+      "routeGroupId": null,
+      "kind": "story",
+      "label": "进入大门",
+      "summary": "Aliya.C3_3_Key=true：还是先完成任务比较重要 Aliya.C3_3_Key=true：看上去仓库需要钥匙卡才行… Aliya.C3_3_Key=true：对了…！ Aliya.C3_3_Key=true：{name}，我进入仓库了 Aliya.C3_3_Key=true：没想到研究员身上的那张卡竟然真的管用了！ Aliya.C3_3_Key=true：时间不多了…",
+      "significance": "low",
+      "channelId": "Outside",
+      "originConversationId": "66",
+      "actualJumpInfo": {
+        "flowchartId": "42",
+        "nodeId": "66_1"
+      },
+      "memberNodeIds": [
+        "outline:42:66_1"
+      ],
+      "position": {
+        "x": 312,
+        "y": 3232
+      },
+      "style": {
+        "width": "268px",
+        "height": "108px"
+      },
+      "badges": {
+        "minorChoices": 0,
+        "waitMinutes": 0,
+        "totalWaitSeconds": 0,
+        "waits": [],
+        "flagsSet": [],
+        "flagsChecked": [
+          {
+            "varName": "Aliya.C3_3_Key",
+            "kind": "outcome",
+            "checkKind": "afterWait",
+            "expression": "C3_3_Key = true",
+            "outlineNodeId": "outline:42:66_1"
+          }
+        ],
+        "activations": []
+      }
+    },
+    {
+      "id": "beat:3.4:42:67_2",
+      "sectionId": "3.4",
+      "swimGroupId": null,
+      "routeGroupId": "route:3.4:1",
+      "kind": "fork",
+      "forkClass": "consequential",
+      "reconvergesAtBeatId": "beat:3.4:42:61_2",
+      "reconvergesAtLabel": "好累啊…{name}……",
+      "label": "来到走廊",
+      "summary": "{name}，我进入走廊了 走廊上现在没什么人… 希望不会突然出现一个安保要检查我的身份… 喂！那边那个人偶！ …！ 怎么办，有个研究员装扮的人在跟我说话 你听没听到！ 天啊，现在公司不会连残疾人偶都投入工作了吧… 我跟你说话你没有听见吗？！ {name}…怎么办！ 他向我走过来了！ → output → 喂！你要去哪？ 我今天非要抓住你不可 他跟上来了…！ 他不会是发现我是偷偷进来的吧… 好可怕… 站住！人偶！ 你在浪费我的时间 我…我好像甩掉他了… 房间…！有个房间！ 呼…呼…快点找其他出口 这里…这里是员工的物品储存室！ 该怎么办才好…",
+      "significance": "high",
+      "channelId": "Outside",
+      "originConversationId": "67",
+      "actualJumpInfo": {
+        "flowchartId": "42",
+        "nodeId": "67_2"
+      },
+      "memberNodeIds": [
+        "outline:42:42_25",
+        "outline:42:42_26",
+        "outline:42:67_1",
+        "outline:42:67_2",
+        "outline:42:70_1",
+        "outline:42:71_1"
+      ],
+      "position": {
+        "x": 2274,
+        "y": 1698
+      },
+      "style": {
+        "width": "256px",
+        "height": "112px"
+      },
+      "badges": {
+        "minorChoices": 0,
+        "waitMinutes": 0,
+        "totalWaitSeconds": 0,
+        "waits": [],
+        "flagsSet": [],
+        "flagsChecked": [],
+        "activations": []
+      }
+    },
+    {
+      "id": "beat:3.4:42:68_1",
+      "sectionId": "3.4",
+      "swimGroupId": null,
+      "routeGroupId": "route:3.4:1",
+      "kind": "story",
+      "label": "有开锁器",
+      "summary": "Aliya.C_3_3kaisuoqi=true：喂！你有没有看到一个女性人偶从这里经过？ Aliya.C_3_3kaisuoqi=true：他就在门外…！怎么办才好… Aliya.C_3_3kaisuoqi=true：对了！我有开锁器！ Aliya.C_3_3kaisuoqi=true：用它就能打开储藏柜 Aliya.C_3_3kaisuoqi=true：打开了！ Aliya.C_3_3kaisuoqi=true：她是不是跑到这里了？ Aliya.C_3_3kaisuoqi=true：…！ Aliya.C_3_3kaisuoqi=true：没人么？ Aliya.C_3_3kaisuoqi=true：该死…又浪费了五分钟 Aliya.C_3_3kaisuoqi=true：喂！你！说的就是你！ Aliya.C_3_3kaisuoqi=true：给我过来！ Aliya.C_3_3kaisuoq",
+      "significance": "low",
+      "channelId": "Outside",
+      "originConversationId": "68",
+      "actualJumpInfo": {
+        "flowchartId": "42",
+        "nodeId": "68_1"
+      },
+      "memberNodeIds": [
+        "outline:42:68_1"
+      ],
+      "position": {
+        "x": 2510,
+        "y": 2094
+      },
+      "style": {
+        "width": "268px",
+        "height": "108px"
+      },
+      "badges": {
+        "minorChoices": 0,
+        "waitMinutes": 0,
+        "totalWaitSeconds": 0,
+        "waits": [],
+        "flagsSet": [],
+        "flagsChecked": [
+          {
+            "varName": "Aliya.C_3_3kaisuoqi",
+            "kind": "outcome",
+            "checkKind": "afterWait",
+            "expression": "C_3_3kaisuoqi = true",
+            "outlineNodeId": "outline:42:68_1"
+          }
+        ],
+        "activations": []
+      }
+    },
+    {
+      "id": "beat:3.4:42:69_1",
+      "sectionId": "3.4",
+      "swimGroupId": null,
+      "routeGroupId": "route:3.4:1",
+      "kind": "story",
+      "label": "没有开锁器",
+      "summary": "Aliya.C_3_3kaisuoqi=false：喂！你有没有看到一个女性人偶从这里经过？ Aliya.C_3_3kaisuoqi=false：他就在门外…！怎么办才好… Aliya.C_3_3kaisuoqi=false：这些柜子都上锁了…！ Aliya.C_3_3kaisuoqi=false：怎么办才好？ Aliya.C_3_3kaisuoqi=false：找到你了！！！ Aliya.C_3_3kaisuoqi=false：啊啊啊！！！ Aliya.C_3_3kaisuoqi=false：请不，不要伤害我！ Aliya.C_3_3kaisuoqi=false：啊？ Aliya.C_3_3kaisuoqi=false：你在说什么？ Aliya.C_3_3kaisuoqi=false：喂，你能不能听到我说话？ Aliya.C_3_3kaisuoqi=false：可，可以的… Aliya.",
+      "significance": "low",
+      "channelId": "Outside",
+      "originConversationId": "69",
+      "actualJumpInfo": {
+        "flowchartId": "42",
+        "nodeId": "69_1"
+      },
+      "memberNodeIds": [
+        "outline:42:69_1"
+      ],
+      "position": {
+        "x": 2189,
+        "y": 2094
+      },
+      "style": {
+        "width": "268px",
+        "height": "108px"
+      },
+      "badges": {
+        "minorChoices": 0,
+        "waitMinutes": 0,
+        "totalWaitSeconds": 0,
+        "waits": [],
+        "flagsSet": [],
+        "flagsChecked": [
+          {
+            "varName": "Aliya.C_3_3kaisuoqi",
+            "kind": "outcome",
+            "checkKind": "afterWait",
+            "expression": "C_3_3kaisuoqi = false",
+            "outlineNodeId": "outline:42:69_1"
+          }
+        ],
+        "activations": []
+      }
+    },
+    {
+      "id": "beat:3.4:42:72_1",
+      "sectionId": "3.4",
+      "swimGroupId": null,
+      "routeGroupId": "route:3.4:3",
+      "kind": "story",
+      "label": "协助救人",
+      "summary": "你说得对！ 你没事吧？振作点！ 我的胳膊…好痛啊… 放心吧，我已经帮你止血了 这里危险，我搀着你到安全区域休息 来，搭着我的手 谢谢你… → {name}，火势控制住了 伤员也全都得到救治了 但现在安保比之前还要多… 所有角落都被他们控制住了 你说什么？卸货工人都受伤了 让我去？我才不要呢 喂！那边那个女孩 我刚看你在现场救人来着 你叫我么？ 没错，你还有你们几个 现在立刻把这批货物运到仓储区 有一批货物要立刻消毒入库 欸？ 别发呆了！立刻就去！ 好，好的！ 虽然和计划的不一样…但也成功了！ 没想到竟然这么简单… 日行一善，哪怕是1000年以后都管用~ 是啊，我现在就跟着货物进入仓储区了 → 完成卸货",
+      "significance": "low",
+      "channelId": "Outside",
+      "originConversationId": "72",
+      "actualJumpInfo": {
+        "flowchartId": "42",
+        "nodeId": "72_1"
+      },
+      "memberNodeIds": [
+        "outline:42:72_1",
+        "outline:42:72_11",
+        "outline:42:72_12",
+        "outline:42:74_1",
+        "outline:42:74_4",
+        "outline:42:74_5"
+      ],
+      "position": {
+        "x": 1018,
+        "y": 2094
+      },
+      "style": {
+        "width": "268px",
+        "height": "108px"
+      },
+      "badges": {
+        "minorChoices": 0,
+        "waitMinutes": 15,
+        "totalWaitSeconds": 900,
+        "waits": [],
+        "flagsSet": [],
+        "flagsChecked": [],
+        "activations": []
+      }
+    },
+    {
+      "id": "beat:3.4:42:75_2",
+      "sectionId": "3.4",
+      "swimGroupId": null,
+      "routeGroupId": "route:3.4:3",
+      "kind": "fork",
+      "forkClass": "consequential",
+      "reconvergesAtBeatId": "beat:3.4:42:42_22",
+      "reconvergesAtLabel": "条件门：C3_3_Key?",
+      "label": "遇到没有上锁的房间",
+      "summary": "{name}，我现在正在仓储区的走廊里 这里现在没什么人的 欸？前面有个房间没有关好 → output → 这个房间似乎是一个员工宿舍则 看上去没有什么特殊的东西了… 嗯？这里是… 墙壁上的通风口被打开了 看方向…难道是和仓库联通的那条么？ 这个通风口我刚好可以钻进去 {name}，你觉得我该走哪里？",
+      "significance": "high",
+      "channelId": "Outside",
+      "originConversationId": "75",
+      "actualJumpInfo": {
+        "flowchartId": "42",
+        "nodeId": "75_2"
+      },
+      "memberNodeIds": [
+        "outline:42:42_32",
+        "outline:42:42_33",
+        "outline:42:75_1",
+        "outline:42:75_2",
+        "outline:42:77_1"
+      ],
+      "position": {
+        "x": 527,
+        "y": 2306
+      },
+      "style": {
+        "width": "256px",
+        "height": "112px"
+      },
+      "badges": {
+        "minorChoices": 0,
+        "waitMinutes": 0,
+        "totalWaitSeconds": 0,
+        "waits": [],
+        "flagsSet": [],
+        "flagsChecked": [],
+        "activations": []
+      }
+    },
+    {
+      "id": "beat:3.4:42:76_1",
+      "sectionId": "3.4",
+      "swimGroupId": null,
+      "routeGroupId": "route:3.4:3",
+      "kind": "story",
+      "label": "Aliya的计划开始实施",
+      "summary": "3.4Aliya的计划开始实施(外部） → 好 这里有点狭窄… 感觉只能慢慢往前走了 希望不会太远 我感觉我的膝盖已经开始疼了…",
+      "significance": "low",
+      "channelId": "Outside",
+      "originConversationId": "42",
+      "actualJumpInfo": {
+        "flowchartId": "42",
+        "nodeId": "42_34"
+      },
+      "memberNodeIds": [
+        "outline:42:42_34",
+        "outline:42:76_1"
+      ],
+      "position": {
+        "x": 702,
+        "y": 2666
+      },
+      "style": {
+        "width": "268px",
+        "height": "108px"
+      },
+      "badges": {
+        "minorChoices": 0,
+        "waitMinutes": 0,
+        "totalWaitSeconds": 0,
+        "waits": [],
+        "flagsSet": [],
+        "flagsChecked": [],
+        "activations": []
+      }
+    },
+    {
+      "id": "beat:3.4:42:77_2",
+      "sectionId": "3.4",
+      "swimGroupId": null,
+      "routeGroupId": "route:3.4:3",
+      "kind": "fork",
+      "forkClass": "consequential",
+      "reconvergesAtBeatId": "beat:3.4:42:42_51",
+      "reconvergesAtLabel": "Aliya的计划开始实施",
+      "label": "进入房间",
+      "summary": "output",
+      "significance": "high",
+      "channelId": "Outside",
+      "originConversationId": "77",
+      "actualJumpInfo": {
+        "flowchartId": "42",
+        "nodeId": "77_2"
+      },
+      "memberNodeIds": [
+        "outline:42:42_35",
+        "outline:42:42_36",
+        "outline:42:77_2"
+      ],
+      "position": {
+        "x": 527,
+        "y": 2486
+      },
+      "style": {
+        "width": "256px",
+        "height": "112px"
+      },
+      "badges": {
+        "minorChoices": 0,
+        "waitMinutes": 0,
+        "totalWaitSeconds": 0,
+        "waits": [],
+        "flagsSet": [],
+        "flagsChecked": [],
+        "activations": []
+      }
+    },
+    {
+      "id": "beat:3.4:42:78_2",
+      "sectionId": "3.4",
+      "swimGroupId": null,
+      "routeGroupId": "route:3.4:3",
+      "kind": "fork",
+      "forkClass": "consequential",
+      "reconvergesAtBeatId": "beat:3.4:42:42_51",
+      "reconvergesAtLabel": "Aliya的计划开始实施",
+      "label": "行了，后续入库交给我们就好了",
+      "summary": "哦…好… → {name}，我钻进一个维生仓里了 那个爆炸…希望没有人受重伤… 你说什么？卸货工人都受伤了 让我去？我才不要呢 喂！那边那个人偶！ 没错，你还有你们几个 现在立刻把这批货物运到仓储区 有一批货物要立刻消毒入库 {name}，货物动起来了！ 看来计划奏效了！ 和计划的一样顺利！ 千万不要睡着哦，不知道之后又会遇到什么状况… 希望刚刚的爆炸没有很严重… 没错！不过这么躺着还真有点容易睡着呢 你这么一说，我…啊…还真的有点困了~ 是啊… 无论怎样，现在只要耐心等待货物进入仓库了 开玩笑啦~ → 进入仓库",
+      "significance": "high",
+      "channelId": "Outside",
+      "originConversationId": "78",
+      "actualJumpInfo": {
+        "flowchartId": "42",
+        "nodeId": "78_2"
+      },
+      "memberNodeIds": [
+        "outline:42:42_39",
+        "outline:42:42_40",
+        "outline:42:73_1",
+        "outline:42:73_4",
+        "outline:42:73_5",
+        "outline:42:78_1",
+        "outline:42:78_2",
+        "outline:42:78_4",
+        "outline:42:78_5",
+        "outline:42:79_1"
+      ],
+      "position": {
+        "x": 86,
+        "y": 2092
+      },
+      "style": {
+        "width": "256px",
+        "height": "112px"
+      },
+      "badges": {
+        "minorChoices": 0,
+        "waitMinutes": 13,
+        "totalWaitSeconds": 780,
+        "waits": [],
+        "flagsSet": [],
+        "flagsChecked": [],
+        "activations": []
+      }
+    },
+    {
+      "id": "beat:3.4:42:80_1",
+      "sectionId": "3.4",
+      "swimGroupId": null,
+      "routeGroupId": "route:3.4:3",
+      "kind": "story",
+      "label": "藏在维生仓",
+      "summary": "好吧，等我把卡住维生仓门的插销关上 只要我安静不动，这空间的氧气应该够支撑二十分钟的了 希望消毒不要太久…… → 喂！你们快把消毒后的货入库吧 等会就会有下一批进来了！ 呼…看来是结束了…… 现在只要慢慢把插销打开 呼…新鲜的空气终于进来了 你还好吧？又不舒服么？ 刚刚在里面的时候，你在想什么？ 没想到竟然这么轻松就潜入成功了 没事啦 我在想…如果我们顺利逃出去这里，之后会在哪里生活呢 是啊，我没想到竟然这么顺利！ 只是喉咙微微有些发痒 想了好久…但却怎么都想象不出…… 接下来只要等他们把我们搬进仓库里就好了！ 其他的没什么感觉 可能等一起逃出这里，就知道了吧… → 舱门被压住",
+      "significance": "low",
+      "channelId": "Outside",
+      "originConversationId": "80",
+      "actualJumpInfo": {
+        "flowchartId": "42",
+        "nodeId": "80_1"
+      },
+      "memberNodeIds": [
+        "outline:42:80_1",
+        "outline:42:80_5",
+        "outline:42:80_6",
+        "outline:42:81_1",
+        "outline:42:81_5",
+        "outline:42:81_6",
+        "outline:42:82_1"
+      ],
+      "position": {
+        "x": 70,
+        "y": 2666
+      },
+      "style": {
+        "width": "268px",
+        "height": "108px"
+      },
+      "badges": {
+        "minorChoices": 0,
+        "waitMinutes": 12,
+        "totalWaitSeconds": 720,
+        "waits": [],
+        "flagsSet": [],
+        "flagsChecked": [],
+        "activations": []
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "choice:beat:3.4:42:42_41->beat:3.4:42:42_13:42:42_8",
+      "source": "beat:3.4:42:42_41",
+      "target": "beat:3.4:42:42_13",
+      "kind": "choice",
+      "label": "从通风管出去吧，可以骗外面的人你在检查管道问题",
+      "choiceKind": "player",
+      "flagNames": []
+    },
+    {
+      "id": "choice:beat:3.4:42:42_41->beat:3.4:42:45_2:42:42_7",
+      "source": "beat:3.4:42:42_41",
+      "target": "beat:3.4:42:45_2",
+      "kind": "choice",
+      "label": "先等他们离开房间再说吧",
+      "choiceKind": "player",
+      "flagNames": []
+    },
+    {
+      "id": "choice:beat:3.4:42:42_46->beat:3.4:42:43_2:42:42_3",
+      "source": "beat:3.4:42:42_46",
+      "target": "beat:3.4:42:43_2",
+      "kind": "choice",
+      "label": "我觉得通风口这个不错，风险最小",
+      "choiceKind": "player",
+      "flagNames": []
+    },
+    {
+      "id": "choice:beat:3.4:42:42_46->beat:3.4:42:59_1:42:42_19",
+      "source": "beat:3.4:42:42_46",
+      "target": "beat:3.4:42:59_1",
+      "kind": "choice",
+      "label": "我喜欢正面进入，可以在仓库门口随机应变",
+      "choiceKind": "player",
+      "flagNames": []
+    },
+    {
+      "id": "choice:beat:3.4:42:42_46->beat:3.4:42:60_24:42:42_20",
+      "source": "beat:3.4:42:42_46",
+      "target": "beat:3.4:42:60_24",
+      "kind": "choice",
+      "label": "我觉得混入货物不错，比较简单省事",
+      "choiceKind": "player",
+      "flagNames": []
+    },
+    {
+      "id": "choice:beat:3.4:42:43_2->beat:3.4:42:44_1:42:42_5",
+      "source": "beat:3.4:42:43_2",
+      "target": "beat:3.4:42:44_1",
+      "kind": "choice",
+      "label": "最好加大量！保证安保一定可以闻到！",
+      "choiceKind": "player",
+      "flagNames": []
+    },
+    {
+      "id": "choice:beat:3.4:42:43_2->beat:3.4:42:46_56:42:42_6",
+      "source": "beat:3.4:42:43_2",
+      "target": "beat:3.4:42:46_56",
+      "kind": "choice",
+      "label": "那就这么办吧！",
+      "choiceKind": "player",
+      "flagNames": []
+    },
+    {
+      "id": "choice:beat:3.4:42:45_2->beat:3.4:42:42_13:42:42_9",
+      "source": "beat:3.4:42:45_2",
+      "target": "beat:3.4:42:42_13",
+      "kind": "choice",
+      "label": "还是继续在通风管道里走吧，这样比较安全",
+      "choiceKind": "player",
+      "flagNames": []
+    },
+    {
+      "id": "choice:beat:3.4:42:45_2->beat:3.4:42:67_2:42:42_10",
+      "source": "beat:3.4:42:45_2",
+      "target": "beat:3.4:42:67_2",
+      "kind": "choice",
+      "label": "我觉得可以走出房间看看外面的情况",
+      "choiceKind": "player",
+      "flagNames": []
+    },
+    {
+      "id": "choice:beat:3.4:42:46_56->beat:3.4:42:42_16:42:46_16",
+      "source": "beat:3.4:42:46_56",
+      "target": "beat:3.4:42:42_16",
+      "kind": "choice",
+      "label": "计划比想的还要顺利！",
+      "choiceKind": "player",
+      "flagNames": []
+    },
+    {
+      "id": "choice:beat:3.4:42:46_56->beat:3.4:42:42_16:42:46_17",
+      "source": "beat:3.4:42:46_56",
+      "target": "beat:3.4:42:42_16",
+      "kind": "choice",
+      "label": "希望不会出什么差错",
+      "choiceKind": "player",
+      "flagNames": []
+    },
+    {
+      "id": "choice:beat:3.4:42:46_56->beat:3.4:42:46_21:42:46_18",
+      "source": "beat:3.4:42:46_56",
+      "target": "beat:3.4:42:46_21",
+      "kind": "choice",
+      "label": "要不要在这里再搜索下？",
+      "choiceKind": "player",
+      "flagNames": []
+    },
+    {
+      "id": "choice:beat:3.4:42:56_19->beat:3.4:42:56_10:42:56_9",
+      "source": "beat:3.4:42:56_19",
+      "target": "beat:3.4:42:56_10",
+      "kind": "choice",
+      "label": "快点检查下仓库里有没有我们想要的东西吧",
+      "choiceKind": "player",
+      "flagNames": []
+    },
+    {
+      "id": "choice:beat:3.4:42:56_19->beat:3.4:42:56_6:42:56_3",
+      "source": "beat:3.4:42:56_19",
+      "target": "beat:3.4:42:56_6",
+      "kind": "choice",
+      "label": "没受伤吧？",
+      "choiceKind": "player",
+      "flagNames": []
+    },
+    {
+      "id": "choice:beat:3.4:42:56_19->beat:3.4:42:56_6:42:56_8",
+      "source": "beat:3.4:42:56_19",
+      "target": "beat:3.4:42:56_6",
+      "kind": "choice",
+      "label": "没事就好",
+      "choiceKind": "player",
+      "flagNames": []
+    },
+    {
+      "id": "choice:beat:3.4:42:60_2->beat:3.4:42:72_1:42:42_30",
+      "source": "beat:3.4:42:60_2",
+      "target": "beat:3.4:42:72_1",
+      "kind": "choice",
+      "label": "快去救人吧！",
+      "choiceKind": "player",
+      "flagNames": []
+    },
+    {
+      "id": "choice:beat:3.4:42:60_2->beat:3.4:42:78_2:42:42_31",
+      "source": "beat:3.4:42:60_2",
+      "target": "beat:3.4:42:78_2",
+      "kind": "choice",
+      "label": "快趁乱藏进货物里！",
+      "choiceKind": "player",
+      "flagNames": []
+    },
+    {
+      "id": "choice:beat:3.4:42:60_24->beat:3.4:42:60_13:42:60_12",
+      "source": "beat:3.4:42:60_24",
+      "target": "beat:3.4:42:60_13",
+      "kind": "choice",
+      "label": "要不要先四周检查一下能够用得上的工具？",
+      "choiceKind": "player",
+      "flagNames": []
+    },
+    {
+      "id": "choice:beat:3.4:42:60_24->beat:3.4:42:60_2:42:60_10",
+      "source": "beat:3.4:42:60_24",
+      "target": "beat:3.4:42:60_2",
+      "kind": "choice",
+      "label": "能不能伪装成搬运工进入仓库？",
+      "choiceKind": "player",
+      "flagNames": []
+    },
+    {
+      "id": "choice:beat:3.4:42:60_24->beat:3.4:42:60_2:42:60_8",
+      "source": "beat:3.4:42:60_24",
+      "target": "beat:3.4:42:60_2",
+      "kind": "choice",
+      "label": "首先找到要放入仓库的货物吧",
+      "choiceKind": "player",
+      "flagNames": []
+    },
+    {
+      "id": "choice:beat:3.4:42:61_2->beat:3.4:42:42_22:42:42_21",
+      "source": "beat:3.4:42:61_2",
+      "target": "beat:3.4:42:42_22",
+      "kind": "choice",
+      "label": "快给他泡咖啡吧，否则又要喊叫了…",
+      "choiceKind": "player",
+      "flagNames": []
+    },
+    {
+      "id": "choice:beat:3.4:42:61_2->beat:3.4:42:62_27:42:42_4",
+      "source": "beat:3.4:42:61_2",
+      "target": "beat:3.4:42:62_27",
+      "kind": "choice",
+      "label": "在咖啡中下镇定剂吧，这样才好脱身啊",
+      "choiceKind": "player",
+      "flagNames": []
+    },
+    {
+      "id": "choice:beat:3.4:42:62_27->beat:3.4:42:42_22:42:62_3",
+      "source": "beat:3.4:42:62_27",
+      "target": "beat:3.4:42:42_22",
+      "kind": "choice",
+      "label": "在这里耽误太久时间了",
+      "choiceKind": "player",
+      "flagNames": []
+    },
+    {
+      "id": "choice:beat:3.4:42:62_27->beat:3.4:42:62_17:42:62_15",
+      "source": "beat:3.4:42:62_27",
+      "target": "beat:3.4:42:62_17",
+      "kind": "choice",
+      "label": "可惜没听完他到底发现了什么…",
+      "choiceKind": "player",
+      "flagNames": []
+    },
+    {
+      "id": "choice:beat:3.4:42:62_27->beat:3.4:42:62_18:42:62_16",
+      "source": "beat:3.4:42:62_27",
+      "target": "beat:3.4:42:62_18",
+      "kind": "choice",
+      "label": "要不要在这里搜索一下再走？",
+      "choiceKind": "player",
+      "flagNames": []
+    },
+    {
+      "id": "choice:beat:3.4:42:67_2->beat:3.4:42:42_27:42:42_25",
+      "source": "beat:3.4:42:67_2",
+      "target": "beat:3.4:42:42_27",
+      "kind": "choice",
+      "label": "不要理他，找办法把他甩掉！",
+      "choiceKind": "player",
+      "flagNames": []
+    },
+    {
+      "id": "choice:beat:3.4:42:67_2->beat:3.4:42:61_2:42:42_26",
+      "source": "beat:3.4:42:67_2",
+      "target": "beat:3.4:42:61_2",
+      "kind": "choice",
+      "label": "与对方搭话吧？也许能获得什么情报",
+      "choiceKind": "player",
+      "flagNames": []
+    },
+    {
+      "id": "choice:beat:3.4:42:75_2->beat:3.4:42:42_44:42:42_33",
+      "source": "beat:3.4:42:75_2",
+      "target": "beat:3.4:42:42_44",
+      "kind": "choice",
+      "label": "继续寻找仓库",
+      "choiceKind": "player",
+      "flagNames": []
+    },
+    {
+      "id": "choice:beat:3.4:42:75_2->beat:3.4:42:77_2:42:42_32",
+      "source": "beat:3.4:42:75_2",
+      "target": "beat:3.4:42:77_2",
+      "kind": "choice",
+      "label": "进房间里看看",
+      "choiceKind": "player",
+      "flagNames": []
+    },
+    {
+      "id": "choice:beat:3.4:42:77_2->beat:3.4:42:42_42:42:42_36",
+      "source": "beat:3.4:42:77_2",
+      "target": "beat:3.4:42:42_42",
+      "kind": "choice",
+      "label": "我觉得还是走别的路比较好",
+      "choiceKind": "player",
+      "flagNames": []
+    },
+    {
+      "id": "choice:beat:3.4:42:77_2->beat:3.4:42:76_1:42:42_35",
+      "source": "beat:3.4:42:77_2",
+      "target": "beat:3.4:42:76_1",
+      "kind": "choice",
+      "label": "进入通风管吧，可以直接到达仓库！",
+      "choiceKind": "player",
+      "flagNames": []
+    },
+    {
+      "id": "choice:beat:3.4:42:78_2->beat:3.4:42:75_2:42:42_39",
+      "source": "beat:3.4:42:78_2",
+      "target": "beat:3.4:42:75_2",
+      "kind": "choice",
+      "label": "安全起见，还是离开维生仓吧",
+      "choiceKind": "player",
+      "flagNames": []
+    },
+    {
+      "id": "choice:beat:3.4:42:78_2->beat:3.4:42:80_1:42:42_40",
+      "source": "beat:3.4:42:78_2",
+      "target": "beat:3.4:42:80_1",
+      "kind": "choice",
+      "label": "还是继续藏在维生仓，直到进入仓库吧",
+      "choiceKind": "player",
+      "flagNames": []
+    },
+    {
+      "id": "cond:beat:3.4:42:42_13->beat:3.4:42:56_19:42:42_15",
+      "source": "beat:3.4:42:42_13",
+      "target": "beat:3.4:42:56_19",
+      "kind": "condition",
+      "label": "C3_3safe = false",
+      "condition": "(Variable[\"Aliya.C3_3safe\"] == true) == false",
+      "flagNames": [
+        "Aliya.C3_3safe"
+      ]
+    },
+    {
+      "id": "cond:beat:3.4:42:42_13->beat:3.4:42:57_1:42:42_14",
+      "source": "beat:3.4:42:42_13",
+      "target": "beat:3.4:42:57_1",
+      "kind": "condition",
+      "label": "C3_3safe = true",
+      "condition": "Variable[\"Aliya.C3_3safe\"] == true",
+      "flagNames": [
+        "Aliya.C3_3safe"
+      ]
+    },
+    {
+      "id": "cond:beat:3.4:42:42_16->beat:3.4:42:42_41:42:42_18",
+      "source": "beat:3.4:42:42_16",
+      "target": "beat:3.4:42:42_41",
+      "kind": "condition",
+      "label": "C3_3_cibi = false",
+      "condition": "(Variable[\"Aliya.C3_3_cibi\"] == true) == false",
+      "flagNames": [
+        "Aliya.C3_3_cibi"
+      ]
+    },
+    {
+      "id": "cond:beat:3.4:42:42_16->beat:3.4:42:48_1:42:42_17",
+      "source": "beat:3.4:42:42_16",
+      "target": "beat:3.4:42:48_1",
+      "kind": "condition",
+      "label": "C3_3_cibi = true",
+      "condition": "Variable[\"Aliya.C3_3_cibi\"] == true",
+      "flagNames": [
+        "Aliya.C3_3_cibi"
+      ]
+    },
+    {
+      "id": "cond:beat:3.4:42:42_22->beat:3.4:42:65_1:42:42_24",
+      "source": "beat:3.4:42:42_22",
+      "target": "beat:3.4:42:65_1",
+      "kind": "condition",
+      "label": "C3_3_Key = false",
+      "condition": "(Variable[\"Aliya.C3_3_Key\"] == true) == false",
+      "flagNames": [
+        "Aliya.C3_3_Key"
+      ]
+    },
+    {
+      "id": "cond:beat:3.4:42:42_22->beat:3.4:42:66_1:42:42_23",
+      "source": "beat:3.4:42:42_22",
+      "target": "beat:3.4:42:66_1",
+      "kind": "condition",
+      "label": "C3_3_Key = true",
+      "condition": "Variable[\"Aliya.C3_3_Key\"] == true",
+      "flagNames": [
+        "Aliya.C3_3_Key"
+      ]
+    },
+    {
+      "id": "cond:beat:3.4:42:42_27->beat:3.4:42:68_1:42:42_28",
+      "source": "beat:3.4:42:42_27",
+      "target": "beat:3.4:42:68_1",
+      "kind": "condition",
+      "label": "C_3_3kaisuoqi = true",
+      "condition": "Variable[\"Aliya.C_3_3kaisuoqi\"] == true",
+      "flagNames": [
+        "Aliya.C_3_3kaisuoqi"
+      ]
+    },
+    {
+      "id": "cond:beat:3.4:42:42_27->beat:3.4:42:69_1:42:42_29",
+      "source": "beat:3.4:42:42_27",
+      "target": "beat:3.4:42:69_1",
+      "kind": "condition",
+      "label": "C_3_3kaisuoqi = false",
+      "condition": "(Variable[\"Aliya.C_3_3kaisuoqi\"] == true) == false",
+      "flagNames": [
+        "Aliya.C_3_3kaisuoqi"
+      ]
+    },
+    {
+      "id": "story:beat:3.4:42:42_1->beat:3.4:42:42_46",
+      "source": "beat:3.4:42:42_1",
+      "target": "beat:3.4:42:42_46",
+      "kind": "story",
+      "flagNames": []
+    },
+    {
+      "id": "story:beat:3.4:42:42_42->beat:3.4:42:42_22",
+      "source": "beat:3.4:42:42_42",
+      "target": "beat:3.4:42:42_22",
+      "kind": "story",
+      "flagNames": []
+    },
+    {
+      "id": "story:beat:3.4:42:42_44->beat:3.4:42:42_22",
+      "source": "beat:3.4:42:42_44",
+      "target": "beat:3.4:42:42_22",
+      "kind": "story",
+      "flagNames": []
+    },
+    {
+      "id": "story:beat:3.4:42:44_1->beat:3.4:42:46_56",
+      "source": "beat:3.4:42:44_1",
+      "target": "beat:3.4:42:46_56",
+      "kind": "story",
+      "flagNames": []
+    },
+    {
+      "id": "story:beat:3.4:42:46_21->beat:3.4:42:42_16",
+      "source": "beat:3.4:42:46_21",
+      "target": "beat:3.4:42:42_16",
+      "kind": "story",
+      "flagNames": []
+    },
+    {
+      "id": "story:beat:3.4:42:48_1->beat:3.4:42:67_2",
+      "source": "beat:3.4:42:48_1",
+      "target": "beat:3.4:42:67_2",
+      "kind": "story",
+      "flagNames": []
+    },
+    {
+      "id": "story:beat:3.4:42:56_10->beat:3.4:42:56_24",
+      "source": "beat:3.4:42:56_10",
+      "target": "beat:3.4:42:56_24",
+      "kind": "story",
+      "flagNames": []
+    },
+    {
+      "id": "story:beat:3.4:42:56_6->beat:3.4:42:42_51",
+      "source": "beat:3.4:42:56_6",
+      "target": "beat:3.4:42:42_51",
+      "kind": "story",
+      "flagNames": []
+    },
+    {
+      "id": "story:beat:3.4:42:57_1->beat:3.4:42:42_51",
+      "source": "beat:3.4:42:57_1",
+      "target": "beat:3.4:42:42_51",
+      "kind": "story",
+      "flagNames": []
+    },
+    {
+      "id": "story:beat:3.4:42:59_1->beat:3.4:42:61_2",
+      "source": "beat:3.4:42:59_1",
+      "target": "beat:3.4:42:61_2",
+      "kind": "story",
+      "flagNames": []
+    },
+    {
+      "id": "story:beat:3.4:42:60_13->beat:3.4:42:60_2",
+      "source": "beat:3.4:42:60_13",
+      "target": "beat:3.4:42:60_2",
+      "kind": "story",
+      "flagNames": []
+    },
+    {
+      "id": "story:beat:3.4:42:62_17->beat:3.4:42:42_22",
+      "source": "beat:3.4:42:62_17",
+      "target": "beat:3.4:42:42_22",
+      "kind": "story",
+      "flagNames": []
+    },
+    {
+      "id": "story:beat:3.4:42:62_18->beat:3.4:42:62_17",
+      "source": "beat:3.4:42:62_18",
+      "target": "beat:3.4:42:62_17",
+      "kind": "story",
+      "flagNames": []
+    },
+    {
+      "id": "story:beat:3.4:42:65_1->beat:3.4:42:42_51",
+      "source": "beat:3.4:42:65_1",
+      "target": "beat:3.4:42:42_51",
+      "kind": "story",
+      "flagNames": []
+    },
+    {
+      "id": "story:beat:3.4:42:66_1->beat:3.4:42:42_51",
+      "source": "beat:3.4:42:66_1",
+      "target": "beat:3.4:42:42_51",
+      "kind": "story",
+      "flagNames": []
+    },
+    {
+      "id": "story:beat:3.4:42:68_1->beat:3.4:42:42_22",
+      "source": "beat:3.4:42:68_1",
+      "target": "beat:3.4:42:42_22",
+      "kind": "story",
+      "flagNames": []
+    },
+    {
+      "id": "story:beat:3.4:42:69_1->beat:3.4:42:61_2",
+      "source": "beat:3.4:42:69_1",
+      "target": "beat:3.4:42:61_2",
+      "kind": "story",
+      "flagNames": []
+    },
+    {
+      "id": "story:beat:3.4:42:72_1->beat:3.4:42:75_2",
+      "source": "beat:3.4:42:72_1",
+      "target": "beat:3.4:42:75_2",
+      "kind": "story",
+      "flagNames": []
+    },
+    {
+      "id": "story:beat:3.4:42:76_1->beat:3.4:42:42_13",
+      "source": "beat:3.4:42:76_1",
+      "target": "beat:3.4:42:42_13",
+      "kind": "story",
+      "flagNames": []
+    },
+    {
+      "id": "story:beat:3.4:42:80_1->beat:3.4:42:42_51",
+      "source": "beat:3.4:42:80_1",
+      "target": "beat:3.4:42:42_51",
+      "kind": "story",
+      "flagNames": []
+    }
+  ]
+}

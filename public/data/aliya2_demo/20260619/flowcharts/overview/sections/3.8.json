@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "sectionId": "3.8",
+  "chapterId": "chapter-3",
+  "kind": "standard",
+  "title": {
+    "zh-cn": "3.8 发现抑制剂的货物信息",
+    "en-us": "3.8 发现抑制剂的货物信息"
+  },
+  "channelIds": [
+    "Outside"
+  ],
+  "bounds": {
+    "width": 332,
+    "height": 172
+  },
+  "swimGroups": [],
+  "routeBoxes": [],
+  "incomingLinks": [
+    {
+      "otherSectionId": "3.4",
+      "kind": "sequence",
+      "count": 1,
+      "variables": [],
+      "localBeatIds": [
+        "beat:3.8:42:28_1"
+      ]
+    }
+  ],
+  "outgoingLinks": [
+    {
+      "otherSectionId": "3.12",
+      "kind": "sequence",
+      "count": 1,
+      "variables": [],
+      "localBeatIds": [
+        "beat:3.8:42:28_1"
+      ]
+    }
+  ],
+  "beats": [
+    {
+      "id": "beat:3.8:42:28_1",
+      "sectionId": "3.8",
+      "swimGroupId": null,
+      "routeGroupId": null,
+      "kind": "story",
+      "label": "发现抑制剂的货物信息",
+      "summary": "{name}！ 我找到了！ 这下能确定你们的所在地了！ 是收货地址吗？ 啊，那倒还不行 啊，不是啦 我找到的是抑制剂！ 之前Ryoko不是说新款抑制剂不可能让人偶能获得正常寿命吗？ 我可以偷一点回去让Ryoko看看~ 啊，不过这个不是你被安排的任务吧 那收货地址没找到怎么办？ 正所谓！贼不走空！ 正所谓贼不走空 啊好像这不是什么好词 拿不到货运单我也得顺点有价值的东西回去 反正我总得发挥点作用吧 哦对了，顺便看看发货地 来自新柏林市的尼昂医药 要是能知道尼昂医药里面的发货数据就好了 {name}，你能找到些什么吗？ 啊？我吗？ 那我看看能不能查到他们什么东西 我记得你有搜索栏吧 搜一下新柏林市还有尼昂医药 能查到吗？ 看看有什么结果没 我搜搜看 这东西真的能这样用吗？ 试试总归是没啥坏处的 → 我在查尼昂医药的时候找到了一个记者的联系方式 联系上了吗？ Windy.WindyConnect",
+      "significance": "normal",
+      "channelId": "Outside",
+      "originConversationId": "28",
+      "actualJumpInfo": {
+        "flowchartId": "42",
+        "nodeId": "28_1"
+      },
+      "memberNodeIds": [
+        "outline:42:28_1",
+        "outline:42:28_20",
+        "outline:42:28_29",
+        "external:42:28_29"
+      ],
+      "position": {
+        "x": 32,
+        "y": 32
+      },
+      "style": {
+        "width": "268px",
+        "height": "108px"
+      },
+      "badges": {
+        "minorChoices": 0,
+        "waitMinutes": 0,
+        "totalWaitSeconds": 0,
+        "waits": [
+          {
+            "outlineNodeId": "outline:42:28_29",
+            "varName": "DocVariables.Windy",
+            "condition": "DocVariables.Windy = true",
+            "isExternal": true,
+            "initialSatisfied": false
+          }
+        ],
+        "flagsSet": [],
+        "flagsChecked": [
+          {
+            "varName": "Windy.WindyConnect",
+            "kind": "external",
+            "checkKind": "afterWait",
+            "expression": "WindyConnect = true",
+            "outlineNodeId": "outline:42:28_20"
+          },
+          {
+            "varName": "DocVariables.Windy",
+            "kind": "external",
+            "checkKind": "wait",
+            "expression": "DocVariables.Windy = true",
+            "outlineNodeId": "outline:42:28_29"
+          }
+        ],
+        "activations": []
+      }
+    }
+  ],
+  "edges": []
+}
