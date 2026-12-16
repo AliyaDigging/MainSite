@@ -46,7 +46,7 @@ async function getL10nData(gameId: string, versionId: string) {
   Object.entries(temp).forEach(([name, value]) => {
     const temp = { ...(value as L10nCsvAllLangEntry_TysyDemo) }
     for (const lang of ['zh-cn', 'en-us', 'ja-jp'] as const) {
-      temp[lang] = temp[lang].replace(/\\n/gi, '<br />')
+      temp[lang] = temp[lang].replace(/\\n|\r?\n/gi, '<br />')
     }
 
     data.value.push({ ...temp, key: name })

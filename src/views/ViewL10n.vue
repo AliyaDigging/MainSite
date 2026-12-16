@@ -125,7 +125,7 @@ watch(
           :versionId="versionId"
         />
         <TysyDemo
-          v-else-if="gameId.toLowerCase() === 'tysy_demo'"
+          v-else-if="['tysy_demo', 'tysy_release'].includes(gameId.toLowerCase())"
           :gameId="gameId"
           :versionId="versionId"
         />

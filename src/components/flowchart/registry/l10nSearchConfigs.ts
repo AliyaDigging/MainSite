@@ -132,3 +132,32 @@ registerL10NSearchConfig({
     return []
   },
 })
+
+/**
+ * 注册 TysyRelease 搜索配置
+ * 每个节点直接携带 l10nKey / playerTextL10nKey / displayNameL10nKey / photoL10nKey / urgePhases[].l10nKey
+ */
+registerL10NSearchConfig({
+  gameId: 'tysy_release',
+  l10nKeyFields: [],
+  nodeTitleI18nPattern: 'comp.flowchart.tysy_release.node.[NODE_TYPE].title',
+  buildL10NKey: (data) => {
+    const keys: string[] = []
+    for (const field of ['l10nKey', 'playerTextL10nKey', 'displayNameL10nKey', 'photoL10nKey']) {
+      if (typeof data[field] === 'string' && data[field]) {
+        keys.push(data[field] as string)
+      }
+    }
+    if (typeof data.speaker === 'string' && data.speaker) {
+      keys.push(`speaker:${data.speaker}`)
+    }
+    if (Array.isArray(data.urgePhases)) {
+      for (const p of data.urgePhases) {
+        if (p && typeof p === 'object' && typeof (p as Record<string, unknown>).l10nKey === 'string') {
+          keys.push((p as Record<string, unknown>).l10nKey as string)
+        }
+      }
+    }
+    return keys
+  },
+})

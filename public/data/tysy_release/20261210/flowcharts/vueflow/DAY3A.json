@@ -1,0 +1,5879 @@
+{
+  "metadata": {
+    "counts": {
+      "node": 216,
+      "edge": 224,
+      "otherFlowcharts": 0
+    },
+    "flowchartRefs": [],
+    "currName": "DAY3A",
+    "entryNodeId": "CA4S000__1",
+    "storyNodeCount": 45
+  },
+  "data": {
+    "nodes": [
+      {
+        "id": "CA4S000__1",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "NpcMessage",
+        "data": {
+          "nodeId": "CA4S000",
+          "stepOrder": 1,
+          "interval": 2.76,
+          "bgm": "11",
+          "speaker": "C804",
+          "avatarId": "C804",
+          "l10nKey": "story:DAY3A:CA4S000:1"
+        }
+      },
+      {
+        "id": "CA4S000__2",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "NpcMessage",
+        "data": {
+          "nodeId": "CA4S000",
+          "stepOrder": 2,
+          "interval": 2.76,
+          "speaker": "C804",
+          "avatarId": "C804",
+          "l10nKey": "story:DAY3A:CA4S000:2"
+        }
+      },
+      {
+        "id": "CA4S000__3",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "Countdown",
+        "data": {
+          "nodeId": "CA4S000",
+          "stepOrder": 3,
+          "seconds": 30,
+          "timeout": {
+            "type": "default_choice",
+            "choice_id": "A"
+          }
+        }
+      },
+      {
+        "id": "CA4S000__4",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "PlayerChoice",
+        "data": {
+          "nodeId": "CA4S000",
+          "stepOrder": 4,
+          "choiceId": "A",
+          "nextNode": "CA4S000_1",
+          "l10nKey": "story:DAY3A:CA4S000:4"
+        }
+      },
+      {
+        "id": "CA4S000__5",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "PlayerChoice",
+        "data": {
+          "nodeId": "CA4S000",
+          "stepOrder": 5,
+          "choiceId": "B",
+          "nextNode": "CA4S000_2",
+          "l10nKey": "story:DAY3A:CA4S000:5"
+        }
+      },
+      {
+        "id": "CA4S000_1__1",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "NpcMessage",
+        "data": {
+          "nodeId": "CA4S000_1",
+          "stepOrder": 1,
+          "interval": 1.68,
+          "speaker": "C804",
+          "avatarId": "C804",
+          "l10nKey": "story:DAY3A:CA4S000_1:1"
+        }
+      },
+      {
+        "id": "CA4S000_1__2",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "NpcMessage",
+        "data": {
+          "nodeId": "CA4S000_1",
+          "stepOrder": 2,
+          "interval": 3.36,
+          "speaker": "C804",
+          "avatarId": "C804",
+          "l10nKey": "story:DAY3A:CA4S000_1:2"
+        }
+      },
+      {
+        "id": "CA4S000_2__1",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "NpcMessage",
+        "data": {
+          "nodeId": "CA4S000_2",
+          "stepOrder": 1,
+          "interval": 2.28,
+          "speaker": "C804",
+          "avatarId": "C804",
+          "l10nKey": "story:DAY3A:CA4S000_2:1"
+        }
+      },
+      {
+        "id": "CA4S000_2__2",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "NpcMessage",
+        "data": {
+          "nodeId": "CA4S000_2",
+          "stepOrder": 2,
+          "interval": 3.12,
+          "speaker": "C804",
+          "avatarId": "C804",
+          "l10nKey": "story:DAY3A:CA4S000_2:2"
+        }
+      },
+      {
+        "id": "CA4S000_3__1",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "NpcMessage",
+        "data": {
+          "nodeId": "CA4S000_3",
+          "stepOrder": 1,
+          "interval": 1.8,
+          "speaker": "C804",
+          "avatarId": "C804",
+          "l10nKey": "story:DAY3A:CA4S000_3:1"
+        }
+      },
+      {
+        "id": "CA4S000_3__2",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "NpcMessage",
+        "data": {
+          "nodeId": "CA4S000_3",
+          "stepOrder": 2,
+          "interval": 1.68,
+          "speaker": "B003",
+          "avatarId": "B003",
+          "l10nKey": "story:DAY3A:CA4S000_3:2"
+        }
+      },
+      {
+        "id": "CA4S000_3__3",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "NpcMessage",
+        "data": {
+          "nodeId": "CA4S000_3",
+          "stepOrder": 3,
+          "interval": 2.04,
+          "speaker": "C804",
+          "avatarId": "C804",
+          "l10nKey": "story:DAY3A:CA4S000_3:3"
+        }
+      },
+      {
+        "id": "CA4S000_3__4",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "NpcMessage",
+        "data": {
+          "nodeId": "CA4S000_3",
+          "stepOrder": 4,
+          "interval": 1.32,
+          "speaker": "B003",
+          "avatarId": "B003",
+          "l10nKey": "story:DAY3A:CA4S000_3:4"
+        }
+      },
+      {
+        "id": "CA4S000_3__5",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "NpcMessage",
+        "data": {
+          "nodeId": "CA4S000_3",
+          "stepOrder": 5,
+          "interval": 4.2,
+          "speaker": "C804",
+          "avatarId": "C804",
+          "l10nKey": "story:DAY3A:CA4S000_3:5"
+        }
+      },
+      {
+        "id": "CA4S000_3__6",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "NpcMessage",
+        "data": {
+          "nodeId": "CA4S000_3",
+          "stepOrder": 6,
+          "interval": 2.52,
+          "speaker": "B003",
+          "avatarId": "B003",
+          "l10nKey": "story:DAY3A:CA4S000_3:6"
+        }
+      },
+      {
+        "id": "CA4S000_3__7",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "NpcMessage",
+        "data": {
+          "nodeId": "CA4S000_3",
+          "stepOrder": 7,
+          "interval": 1.56,
+          "speaker": "C804",
+          "avatarId": "C804",
+          "l10nKey": "story:DAY3A:CA4S000_3:7"
+        }
+      },
+      {
+        "id": "CA4S000_3__8",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "Countdown",
+        "data": {
+          "nodeId": "CA4S000_3",
+          "stepOrder": 8,
+          "seconds": 30,
+          "timeout": {
+            "type": "default_choice",
+            "choice_id": "A"
+          }
+        }
+      },
+      {
+        "id": "CA4S000_3__9",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "PlayerChoice",
+        "data": {
+          "nodeId": "CA4S000_3",
+          "stepOrder": 9,
+          "choiceId": "A",
+          "nextNode": "CA4S000_4",
+          "l10nKey": "story:DAY3A:CA4S000_3:9"
+        }
+      },
+      {
+        "id": "CA4S000_3__10",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "PlayerChoice",
+        "data": {
+          "nodeId": "CA4S000_3",
+          "stepOrder": 10,
+          "choiceId": "B",
+          "nextNode": "CA4S000_5",
+          "l10nKey": "story:DAY3A:CA4S000_3:10"
+        }
+      },
+      {
+        "id": "CA4S000_4__1",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "NpcMessage",
+        "data": {
+          "nodeId": "CA4S000_4",
+          "stepOrder": 1,
+          "interval": 3,
+          "speaker": "B003",
+          "avatarId": "B003",
+          "l10nKey": "story:DAY3A:CA4S000_4:1"
+        }
+      },
+      {
+        "id": "CA4S000_4__2",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "NpcMessage",
+        "data": {
+          "nodeId": "CA4S000_4",
+          "stepOrder": 2,
+          "interval": 2.04,
+          "speaker": "C804",
+          "avatarId": "C804",
+          "l10nKey": "story:DAY3A:CA4S000_4:2"
+        }
+      },
+      {
+        "id": "CA4S000_5__1",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "NpcMessage",
+        "data": {
+          "nodeId": "CA4S000_5",
+          "stepOrder": 1,
+          "interval": 2.4,
+          "speaker": "C804",
+          "avatarId": "C804",
+          "l10nKey": "story:DAY3A:CA4S000_5:1"
+        }
+      },
+      {
+        "id": "CA4S000_5__2",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "NpcMessage",
+        "data": {
+          "nodeId": "CA4S000_5",
+          "stepOrder": 2,
+          "interval": 2.52,
+          "speaker": "B003",
+          "avatarId": "B003",
+          "l10nKey": "story:DAY3A:CA4S000_5:2"
+        }
+      },
+      {
+        "id": "CA4S000_5__3",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "NpcMessage",
+        "data": {
+          "nodeId": "CA4S000_5",
+          "stepOrder": 3,
+          "interval": 2.04,
+          "speaker": "C804",
+          "avatarId": "C804",
+          "l10nKey": "story:DAY3A:CA4S000_5:3"
+        }
+      },
+      {
+        "id": "CA4S000_6__1",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "NpcMessage",
+        "data": {
+          "nodeId": "CA4S000_6",
+          "stepOrder": 1,
+          "interval": 2.04,
+          "speaker": "B003",
+          "avatarId": "B003",
+          "l10nKey": "story:DAY3A:CA4S000_6:1"
+        }
+      },
+      {
+        "id": "CA4S000_6__2",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "NpcMessage",
+        "data": {
+          "nodeId": "CA4S000_6",
+          "stepOrder": 2,
+          "interval": 3.72,
+          "speaker": "B003",
+          "avatarId": "B003",
+          "l10nKey": "story:DAY3A:CA4S000_6:2"
+        }
+      },
+      {
+        "id": "CA4S000_6__3",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "NpcMessage",
+        "data": {
+          "nodeId": "CA4S000_6",
+          "stepOrder": 3,
+          "interval": 1.32,
+          "speaker": "C804",
+          "avatarId": "C804",
+          "l10nKey": "story:DAY3A:CA4S000_6:3"
+        }
+      },
+      {
+        "id": "CA4S000_6__4",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "SystemPrompt",
+        "data": {
+          "nodeId": "CA4S000_6",
+          "stepOrder": 4,
+          "interval": 1,
+          "sfx": "INGAME_Communicate_End.wav",
+          "l10nKey": "story:DAY3A:CA4S000_6:4"
+        }
+      },
+      {
+        "id": "CA4S000_6__5",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "Countdown",
+        "data": {
+          "nodeId": "CA4S000_6",
+          "stepOrder": 5,
+          "seconds": 30,
+          "timeout": {
+            "type": "default_choice",
+            "choice_id": "A"
+          }
+        }
+      },
+      {
+        "id": "CA4S000_6__6",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "PlayerChoice",
+        "data": {
+          "nodeId": "CA4S000_6",
+          "stepOrder": 6,
+          "choiceId": "A",
+          "nextNode": "CA4S000_7",
+          "l10nKey": "story:DAY3A:CA4S000_6:6"
+        }
+      },
+      {
+        "id": "CA4S000_7__1",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "NpcMessage",
+        "data": {
+          "nodeId": "CA4S000_7",
+          "stepOrder": 1,
+          "interval": 2.04,
+          "speaker": "C804",
+          "avatarId": "C804",
+          "l10nKey": "story:DAY3A:CA4S000_7:1"
+        }
+      },
+      {
+        "id": "CA4S000_7__2",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "NpcMessage",
+        "data": {
+          "nodeId": "CA4S000_7",
+          "stepOrder": 2,
+          "interval": 3.6,
+          "speaker": "C804",
+          "avatarId": "C804",
+          "l10nKey": "story:DAY3A:CA4S000_7:2"
+        }
+      },
+      {
+        "id": "CA4S000_7__3",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "NpcMessage",
+        "data": {
+          "nodeId": "CA4S000_7",
+          "stepOrder": 3,
+          "interval": 2.4,
+          "speaker": "C804",
+          "avatarId": "C804",
+          "l10nKey": "story:DAY3A:CA4S000_7:3"
+        }
+      },
+      {
+        "id": "CA4S000_7__4",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "NpcMessage",
+        "data": {
+          "nodeId": "CA4S000_7",
+          "stepOrder": 4,
+          "interval": 2.4,
+          "speaker": "亚当斯",
+          "avatarId": "亚当斯",
+          "l10nKey": "story:DAY3A:CA4S000_7:4"
+        }
+      },
+      {
+        "id": "CA4S000_7__5",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "NpcMessage",
+        "data": {
+          "nodeId": "CA4S000_7",
+          "stepOrder": 5,
+          "interval": 2.16,
+          "speaker": "阿来",
+          "avatarId": "阿来",
+          "l10nKey": "story:DAY3A:CA4S000_7:5"
+        }
+      },
+      {
+        "id": "CA4S000_7__6",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "NpcMessage",
+        "data": {
+          "nodeId": "CA4S000_7",
+          "stepOrder": 6,
+          "interval": 2.04,
+          "speaker": "亚当斯",
+          "avatarId": "亚当斯",
+          "l10nKey": "story:DAY3A:CA4S000_7:6"
+        }
+      },
+      {
+        "id": "CA4S000_7__7",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "NpcMessage",
+        "data": {
+          "nodeId": "CA4S000_7",
+          "stepOrder": 7,
+          "interval": 2.28,
+          "speaker": "亚当斯",
+          "avatarId": "亚当斯",
+          "l10nKey": "story:DAY3A:CA4S000_7:7"
+        }
+      },
+      {
+        "id": "CA4S000_7__8",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "NpcMessage",
+        "data": {
+          "nodeId": "CA4S000_7",
+          "stepOrder": 8,
+          "interval": 1.56,
+          "speaker": "阿来",
+          "avatarId": "阿来",
+          "l10nKey": "story:DAY3A:CA4S000_7:8"
+        }
+      },
+      {
+        "id": "CA4S000_7__9",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "NpcMessage",
+        "data": {
+          "nodeId": "CA4S000_7",
+          "stepOrder": 9,
+          "interval": 1.68,
+          "speaker": "阿来",
+          "avatarId": "阿来",
+          "l10nKey": "story:DAY3A:CA4S000_7:9"
+        }
+      },
+      {
+        "id": "CA4S000_7__10",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "NpcMessage",
+        "data": {
+          "nodeId": "CA4S000_7",
+          "stepOrder": 10,
+          "interval": 2.04,
+          "speaker": "亚当斯",
+          "avatarId": "亚当斯",
+          "l10nKey": "story:DAY3A:CA4S000_7:10"
+        }
+      },
+      {
+        "id": "CA4S000_7__11",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "NpcMessage",
+        "data": {
+          "nodeId": "CA4S000_7",
+          "stepOrder": 11,
+          "interval": 2.52,
+          "speaker": "C804",
+          "avatarId": "C804",
+          "l10nKey": "story:DAY3A:CA4S000_7:11"
+        }
+      },
+      {
+        "id": "CA4S000_7__12",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "SystemPrompt",
+        "data": {
+          "nodeId": "CA4S000_7",
+          "stepOrder": 12,
+          "interval": 1,
+          "sfx": "INGAME_Communicate_End.wav",
+          "l10nKey": "story:DAY3A:CA4S000_7:12"
+        }
+      },
+      {
+        "id": "CA4S000_7__13",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "Countdown",
+        "data": {
+          "nodeId": "CA4S000_7",
+          "stepOrder": 13,
+          "seconds": 30,
+          "timeout": {
+            "type": "default_choice",
+            "choice_id": "A"
+          }
+        }
+      },
+      {
+        "id": "CA4S000_7__14",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "PlayerChoice",
+        "data": {
+          "nodeId": "CA4S000_7",
+          "stepOrder": 14,
+          "choiceId": "A",
+          "nextNode": "CA4S001",
+          "l10nKey": "story:DAY3A:CA4S000_7:14"
+        }
+      },
+      {
+        "id": "CA4S000_7__15",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "PlayerChoice",
+        "data": {
+          "nodeId": "CA4S000_7",
+          "stepOrder": 15,
+          "choiceId": "B",
+          "nextNode": "CA4S001",
+          "l10nKey": "story:DAY3A:CA4S000_7:15"
+        }
+      },
+      {
+        "id": "CA4S001__1",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "SystemPrompt",
+        "data": {
+          "nodeId": "CA4S001",
+          "stepOrder": 1,
+          "interval": 1,
+          "sfx": "INGAME_Communicate_Start.wav",
+          "l10nKey": "story:DAY3A:CA4S001:1"
+        }
+      },
+      {
+        "id": "CA4S001__2",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "NpcMessage",
+        "data": {
+          "nodeId": "CA4S001",
+          "stepOrder": 2,
+          "interval": 1.68,
+          "bgm": "13",
+          "speaker": "B003",
+          "avatarId": "B003",
+          "l10nKey": "story:DAY3A:CA4S001:2"
+        }
+      },
+      {
+        "id": "CA4S001__3",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "NpcMessage",
+        "data": {
+          "nodeId": "CA4S001",
+          "stepOrder": 3,
+          "interval": 1.44,
+          "speaker": "C804",
+          "avatarId": "C804",
+          "l10nKey": "story:DAY3A:CA4S001:3"
+        }
+      },
+      {
+        "id": "CA4S001__4",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "NpcMessage",
+        "data": {
+          "nodeId": "CA4S001",
+          "stepOrder": 4,
+          "interval": 2.28,
+          "speaker": "C804",
+          "avatarId": "C804",
+          "l10nKey": "story:DAY3A:CA4S001:4"
+        }
+      },
+      {
+        "id": "CA4S001__5",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "NpcMessage",
+        "data": {
+          "nodeId": "CA4S001",
+          "stepOrder": 5,
+          "interval": 2.52,
+          "speaker": "B003",
+          "avatarId": "B003",
+          "l10nKey": "story:DAY3A:CA4S001:5"
+        }
+      },
+      {
+        "id": "CA4S001__6",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "NpcMessage",
+        "data": {
+          "nodeId": "CA4S001",
+          "stepOrder": 6,
+          "interval": 2.04,
+          "speaker": "C804",
+          "avatarId": "C804",
+          "l10nKey": "story:DAY3A:CA4S001:6"
+        }
+      },
+      {
+        "id": "CA4S001__7",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "NpcMessage",
+        "data": {
+          "nodeId": "CA4S001",
+          "stepOrder": 7,
+          "interval": 2.64,
+          "speaker": "B003",
+          "avatarId": "B003",
+          "l10nKey": "story:DAY3A:CA4S001:7"
+        }
+      },
+      {
+        "id": "CA4S001__8",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "Countdown",
+        "data": {
+          "nodeId": "CA4S001",
+          "stepOrder": 8,
+          "seconds": 30,
+          "timeout": {
+            "type": "default_choice",
+            "choice_id": "A"
+          }
+        }
+      },
+      {
+        "id": "CA4S001__9",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "PlayerChoice",
+        "data": {
+          "nodeId": "CA4S001",
+          "stepOrder": 9,
+          "choiceId": "A",
+          "nextNode": "CA4S001_1",
+          "l10nKey": "story:DAY3A:CA4S001:9"
+        }
+      },
+      {
+        "id": "CA4S001_1__1",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "NpcMessage",
+        "data": {
+          "nodeId": "CA4S001_1",
+          "stepOrder": 1,
+          "interval": 2.4,
+          "speaker": "C804",
+          "avatarId": "C804",
+          "l10nKey": "story:DAY3A:CA4S001_1:1"
+        }
+      },
+      {
+        "id": "CA4S001_1__2",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "NpcMessage",
+        "data": {
+          "nodeId": "CA4S001_1",
+          "stepOrder": 2,
+          "interval": 2.76,
+          "speaker": "B003",
+          "avatarId": "B003",
+          "l10nKey": "story:DAY3A:CA4S001_1:2"
+        }
+      },
+      {
+        "id": "CA4S001_1__3",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "NpcMessage",
+        "data": {
+          "nodeId": "CA4S001_1",
+          "stepOrder": 3,
+          "interval": 2.4,
+          "speaker": "B003",
+          "avatarId": "B003",
+          "l10nKey": "story:DAY3A:CA4S001_1:3"
+        }
+      },
+      {
+        "id": "CA4S001_1__4",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "Countdown",
+        "data": {
+          "nodeId": "CA4S001_1",
+          "stepOrder": 4,
+          "seconds": 30,
+          "timeout": {
+            "type": "default_choice",
+            "choice_id": "A"
+          }
+        }
+      },
+      {
+        "id": "CA4S001_1__5",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "PlayerChoice",
+        "data": {
+          "nodeId": "CA4S001_1",
+          "stepOrder": 5,
+          "choiceId": "A",
+          "nextNode": "CA4S001_2",
+          "l10nKey": "story:DAY3A:CA4S001_1:5"
+        }
+      },
+      {
+        "id": "CA4S001_2__1",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "NpcMessage",
+        "data": {
+          "nodeId": "CA4S001_2",
+          "stepOrder": 1,
+          "interval": 1.92,
+          "speaker": "C804",
+          "avatarId": "C804",
+          "l10nKey": "story:DAY3A:CA4S001_2:1"
+        }
+      },
+      {
+        "id": "CA4S001_2__2",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "NpcMessage",
+        "data": {
+          "nodeId": "CA4S001_2",
+          "stepOrder": 2,
+          "interval": 2.52,
+          "speaker": "B003",
+          "avatarId": "B003",
+          "l10nKey": "story:DAY3A:CA4S001_2:2"
+        }
+      },
+      {
+        "id": "CA4S001_2__3",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "NpcMessage",
+        "data": {
+          "nodeId": "CA4S001_2",
+          "stepOrder": 3,
+          "interval": 2.4,
+          "speaker": "阿来",
+          "avatarId": "阿来",
+          "l10nKey": "story:DAY3A:CA4S001_2:3"
+        }
+      },
+      {
+        "id": "CA4S001_2__4",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "NpcMessage",
+        "data": {
+          "nodeId": "CA4S001_2",
+          "stepOrder": 4,
+          "interval": 2.04,
+          "speaker": "B003",
+          "avatarId": "B003",
+          "l10nKey": "story:DAY3A:CA4S001_2:4"
+        }
+      },
+      {
+        "id": "CA4S001_2__5",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "NpcMessage",
+        "data": {
+          "nodeId": "CA4S001_2",
+          "stepOrder": 5,
+          "interval": 1.44,
+          "speaker": "B003",
+          "avatarId": "B003",
+          "l10nKey": "story:DAY3A:CA4S001_2:5"
+        }
+      },
+      {
+        "id": "CA4S001_2__6",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "NpcMessage",
+        "data": {
+          "nodeId": "CA4S001_2",
+          "stepOrder": 6,
+          "interval": 1.92,
+          "speaker": "阿来",
+          "avatarId": "阿来",
+          "l10nKey": "story:DAY3A:CA4S001_2:6"
+        }
+      },
+      {
+        "id": "CA4S001_2__7",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "Countdown",
+        "data": {
+          "nodeId": "CA4S001_2",
+          "stepOrder": 7,
+          "seconds": 30,
+          "timeout": {
+            "type": "default_choice",
+            "choice_id": "A"
+          }
+        }
+      },
+      {
+        "id": "CA4S001_2__8",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "PlayerChoice",
+        "data": {
+          "nodeId": "CA4S001_2",
+          "stepOrder": 8,
+          "choiceId": "A",
+          "nextNode": "CA4S001_3",
+          "l10nKey": "story:DAY3A:CA4S001_2:8"
+        }
+      },
+      {
+        "id": "CA4S001_2__9",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "PlayerChoice",
+        "data": {
+          "nodeId": "CA4S001_2",
+          "stepOrder": 9,
+          "choiceId": "B",
+          "nextNode": "CA4S001_3",
+          "l10nKey": "story:DAY3A:CA4S001_2:9"
+        }
+      },
+      {
+        "id": "CA4S001_3__1",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "NpcMessage",
+        "data": {
+          "nodeId": "CA4S001_3",
+          "stepOrder": 1,
+          "interval": 3.72,
+          "speaker": "B003",
+          "avatarId": "B003",
+          "l10nKey": "story:DAY3A:CA4S001_3:1"
+        }
+      },
+      {
+        "id": "CA4S001_3__2",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "NpcMessage",
+        "data": {
+          "nodeId": "CA4S001_3",
+          "stepOrder": 2,
+          "interval": 1.92,
+          "speaker": "B003",
+          "avatarId": "B003",
+          "l10nKey": "story:DAY3A:CA4S001_3:2"
+        }
+      },
+      {
+        "id": "CA4S001_3__3",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "NpcMessage",
+        "data": {
+          "nodeId": "CA4S001_3",
+          "stepOrder": 3,
+          "interval": 1.68,
+          "speaker": "C804",
+          "avatarId": "C804",
+          "l10nKey": "story:DAY3A:CA4S001_3:3"
+        }
+      },
+      {
+        "id": "CA4S001_3__4",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "NpcMessage",
+        "data": {
+          "nodeId": "CA4S001_3",
+          "stepOrder": 4,
+          "interval": 4.08,
+          "speaker": "C804",
+          "avatarId": "C804",
+          "l10nKey": "story:DAY3A:CA4S001_3:4"
+        }
+      },
+      {
+        "id": "CA4S001_3__5",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "NpcMessage",
+        "data": {
+          "nodeId": "CA4S001_3",
+          "stepOrder": 5,
+          "interval": 1.44,
+          "speaker": "B003",
+          "avatarId": "B003",
+          "l10nKey": "story:DAY3A:CA4S001_3:5"
+        }
+      },
+      {
+        "id": "CA4S001_3__6",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "NpcMessage",
+        "data": {
+          "nodeId": "CA4S001_3",
+          "stepOrder": 6,
+          "interval": 1.56,
+          "speaker": "C804",
+          "avatarId": "C804",
+          "l10nKey": "story:DAY3A:CA4S001_3:6"
+        }
+      },
+      {
+        "id": "CA4S001_3__7",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "NpcMessage",
+        "data": {
+          "nodeId": "CA4S001_3",
+          "stepOrder": 7,
+          "interval": 1.92,
+          "speaker": "B003",
+          "avatarId": "B003",
+          "l10nKey": "story:DAY3A:CA4S001_3:7"
+        }
+      },
+      {
+        "id": "CA4S001_3__8",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "NpcMessage",
+        "data": {
+          "nodeId": "CA4S001_3",
+          "stepOrder": 8,
+          "interval": 1.8,
+          "speaker": "B003",
+          "avatarId": "B003",
+          "l10nKey": "story:DAY3A:CA4S001_3:8"
+        }
+      },
+      {
+        "id": "CA4S001_3__9",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "NpcMessage",
+        "data": {
+          "nodeId": "CA4S001_3",
+          "stepOrder": 9,
+          "interval": 1.32,
+          "speaker": "阿来",
+          "avatarId": "阿来",
+          "l10nKey": "story:DAY3A:CA4S001_3:9"
+        }
+      },
+      {
+        "id": "CA4S001_3__10",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "AchievementUnlock",
+        "data": {
+          "nodeId": "CA4S001_3",
+          "stepOrder": 10,
+          "achievementId": "A24"
+        }
+      },
+      {
+        "id": "CA4S001_3__11",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "SystemPrompt",
+        "data": {
+          "nodeId": "CA4S001_3",
+          "stepOrder": 11,
+          "interval": 1,
+          "sfx": "INGAME_Communicate_End.wav",
+          "l10nKey": "story:DAY3A:CA4S001_3:11"
+        }
+      },
+      {
+        "id": "CA4S001_3__12",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "Countdown",
+        "data": {
+          "nodeId": "CA4S001_3",
+          "stepOrder": 12,
+          "bgm": "17",
+          "seconds": 30,
+          "timeout": {
+            "type": "default_choice",
+            "choice_id": "A"
+          }
+        }
+      },
+      {
+        "id": "CA4S001_3__13",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "PlayerChoice",
+        "data": {
+          "nodeId": "CA4S001_3",
+          "stepOrder": 13,
+          "choiceId": "A",
+          "nextNode": "CA4S001_4",
+          "l10nKey": "story:DAY3A:CA4S001_3:13"
+        }
+      },
+      {
+        "id": "CA4S001_4__1",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "NpcMessage",
+        "data": {
+          "nodeId": "CA4S001_4",
+          "stepOrder": 1,
+          "interval": 2.4,
+          "speaker": "C804",
+          "avatarId": "C804",
+          "l10nKey": "story:DAY3A:CA4S001_4:1"
+        }
+      },
+      {
+        "id": "CA4S001_4__2",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "NpcMessage",
+        "data": {
+          "nodeId": "CA4S001_4",
+          "stepOrder": 2,
+          "interval": 2.52,
+          "speaker": "C804",
+          "avatarId": "C804",
+          "l10nKey": "story:DAY3A:CA4S001_4:2"
+        }
+      },
+      {
+        "id": "CA4S001_4__3",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "MemeMessage",
+        "data": {
+          "nodeId": "CA4S001_4",
+          "stepOrder": 3,
+          "interval": 1.8,
+          "memeId": "嘿嘿",
+          "speaker": "C804",
+          "avatarId": "C804"
+        }
+      },
+      {
+        "id": "CA4S001_4__4",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "Countdown",
+        "data": {
+          "nodeId": "CA4S001_4",
+          "stepOrder": 4,
+          "seconds": 30,
+          "timeout": {
+            "type": "default_choice",
+            "choice_id": "A"
+          }
+        }
+      },
+      {
+        "id": "CA4S001_4__5",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "PlayerChoice",
+        "data": {
+          "nodeId": "CA4S001_4",
+          "stepOrder": 5,
+          "choiceId": "A",
+          "nextNode": "CA4S001_5",
+          "l10nKey": "story:DAY3A:CA4S001_4:5"
+        }
+      },
+      {
+        "id": "CA4S001_5__1",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "Countdown",
+        "data": {
+          "nodeId": "CA4S001_5",
+          "stepOrder": 1,
+          "match": {
+            "route_pt": "RoutePointB_0",
+            "route_path": [
+              "RoutePointF_7",
+              "RoutePointF_6",
+              "RoutePointF_5",
+              "RoutePointF_4",
+              "RoutePointF_3",
+              "RoutePointF_2",
+              "RoutePointF_1",
+              "RoutePointF_0",
+              "RoutePointG_0",
+              "RoutePointG_1",
+              "RoutePointG_2",
+              "RoutePointG_3",
+              "RoutePointG_4",
+              "RoutePointG_5",
+              "RoutePointG_6",
+              "RoutePointG_7",
+              "RoutePointG_8",
+              "RoutePointG_9",
+              "RoutePointG_10",
+              "RoutePointG_11",
+              "RoutePointG_12",
+              "RoutePointG_13",
+              "RoutePointG_14",
+              "RoutePointG_15",
+              "RoutePointB_11",
+              "RoutePointB_10",
+              "RoutePointB_9",
+              "RoutePointB_8",
+              "RoutePointB_7",
+              "RoutePointB_6",
+              "RoutePointB_5",
+              "RoutePointB_4",
+              "RoutePointB_3",
+              "RoutePointB_2",
+              "RoutePointB_1",
+              "RoutePointB_0"
+            ]
+          },
+          "seconds": 10800,
+          "routePt": {
+            "id": "RoutePointB_0",
+            "x": 1195,
+            "y": 379
+          },
+          "routePath": [
+            {
+              "id": "RoutePointF_7",
+              "x": 227,
+              "y": 321
+            },
+            {
+              "id": "RoutePointF_6",
+              "x": 289,
+              "y": 361
+            },
+            {
+              "id": "RoutePointF_5",
+              "x": 377,
+              "y": 311
+            },
+            {
+              "id": "RoutePointF_4",
+              "x": 378,
+              "y": 381
+            },
+            {
+              "id": "RoutePointF_3",
+              "x": 447,
+              "y": 379
+            },
+            {
+              "id": "RoutePointF_2",
+              "x": 578,
+              "y": 371
+            },
+            {
+              "id": "RoutePointF_1",
+              "x": 588,
+              "y": 342
+            },
+            {
+              "id": "RoutePointF_0",
+              "x": 674,
+              "y": 338
+            },
+            {
+              "id": "RoutePointG_0",
+              "x": 722,
+              "y": 326
+            },
+            {
+              "id": "RoutePointG_1",
+              "x": 750,
+              "y": 345
+            },
+            {
+              "id": "RoutePointG_2",
+              "x": 770,
+              "y": 371
+            },
+            {
+              "id": "RoutePointG_3",
+              "x": 784,
+              "y": 383
+            },
+            {
+              "id": "RoutePointG_4",
+              "x": 796,
+              "y": 408
+            },
+            {
+              "id": "RoutePointG_5",
+              "x": 812,
+              "y": 417
+            },
+            {
+              "id": "RoutePointG_6",
+              "x": 831,
+              "y": 421
+            },
+            {
+              "id": "RoutePointG_7",
+              "x": 846,
+              "y": 434
+            },
+            {
+              "id": "RoutePointG_8",
+              "x": 846,
+              "y": 408
+            },
+            {
+              "id": "RoutePointG_9",
+              "x": 862,
+              "y": 389
+            },
+            {
+              "id": "RoutePointG_10",
+              "x": 886,
+              "y": 393
+            },
+            {
+              "id": "RoutePointG_11",
+              "x": 916,
+              "y": 400
+            },
+            {
+              "id": "RoutePointG_12",
+              "x": 949,
+              "y": 430
+            },
+            {
+              "id": "RoutePointG_13",
+              "x": 942,
+              "y": 453
+            },
+            {
+              "id": "RoutePointG_14",
+              "x": 931,
+              "y": 491
+            },
+            {
+              "id": "RoutePointG_15",
+              "x": 971,
+              "y": 485
+            },
+            {
+              "id": "RoutePointB_11",
+              "x": 1001,
+              "y": 464
+            },
+            {
+              "id": "RoutePointB_10",
+              "x": 1011,
+              "y": 453
+            },
+            {
+              "id": "RoutePointB_9",
+              "x": 1026,
+              "y": 446
+            },
+            {
+              "id": "RoutePointB_8",
+              "x": 1074,
+              "y": 439
+            },
+            {
+              "id": "RoutePointB_7",
+              "x": 1082,
+              "y": 430
+            },
+            {
+              "id": "RoutePointB_6",
+              "x": 1103,
+              "y": 415
+            },
+            {
+              "id": "RoutePointB_5",
+              "x": 1123,
+              "y": 420
+            },
+            {
+              "id": "RoutePointB_4",
+              "x": 1147,
+              "y": 421
+            },
+            {
+              "id": "RoutePointB_3",
+              "x": 1169,
+              "y": 415
+            },
+            {
+              "id": "RoutePointB_2",
+              "x": 1179,
+              "y": 402
+            },
+            {
+              "id": "RoutePointB_1",
+              "x": 1191,
+              "y": 404
+            },
+            {
+              "id": "RoutePointB_0",
+              "x": 1195,
+              "y": 379
+            }
+          ]
+        }
+      },
+      {
+        "id": "CA4S001_5__2",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "NpcMessage",
+        "data": {
+          "nodeId": "CA4S001_5",
+          "stepOrder": 2,
+          "interval": 2.64,
+          "speaker": "C804",
+          "avatarId": "C804",
+          "l10nKey": "story:DAY3A:CA4S001_5:2"
+        }
+      },
+      {
+        "id": "CA4S001_5__3",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "NpcMessage",
+        "data": {
+          "nodeId": "CA4S001_5",
+          "stepOrder": 3,
+          "interval": 3.84,
+          "speaker": "C804",
+          "avatarId": "C804",
+          "l10nKey": "story:DAY3A:CA4S001_5:3"
+        }
+      },
+      {
+        "id": "CA4S001_5__4",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "NpcMessage",
+        "data": {
+          "nodeId": "CA4S001_5",
+          "stepOrder": 4,
+          "interval": 2.52,
+          "speaker": "C804",
+          "avatarId": "C804",
+          "l10nKey": "story:DAY3A:CA4S001_5:4"
+        }
+      },
+      {
+        "id": "CA4S001_5__5",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "Countdown",
+        "data": {
+          "nodeId": "CA4S001_5",
+          "stepOrder": 5,
+          "seconds": 30,
+          "timeout": {
+            "type": "default_choice",
+            "choice_id": "A"
+          }
+        }
+      },
+      {
+        "id": "CA4S001_5__6",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "PlayerChoice",
+        "data": {
+          "nodeId": "CA4S001_5",
+          "stepOrder": 6,
+          "choiceId": "A",
+          "nextNode": "CA4S001_6",
+          "l10nKey": "story:DAY3A:CA4S001_5:6"
+        }
+      },
+      {
+        "id": "CA4S001_5__7",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "PlayerChoice",
+        "data": {
+          "nodeId": "CA4S001_5",
+          "stepOrder": 7,
+          "choiceId": "B",
+          "nextNode": "CA4S001_7",
+          "l10nKey": "story:DAY3A:CA4S001_5:7"
+        }
+      },
+      {
+        "id": "CA4S001_6__1",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "NpcMessage",
+        "data": {
+          "nodeId": "CA4S001_6",
+          "stepOrder": 1,
+          "interval": 2.76,
+          "speaker": "C804",
+          "avatarId": "C804",
+          "l10nKey": "story:DAY3A:CA4S001_6:1"
+        }
+      },
+      {
+        "id": "CA4S001_7__1",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "NpcMessage",
+        "data": {
+          "nodeId": "CA4S001_7",
+          "stepOrder": 1,
+          "interval": 2.64,
+          "speaker": "C804",
+          "avatarId": "C804",
+          "l10nKey": "story:DAY3A:CA4S001_7:1"
+        }
+      },
+      {
+        "id": "CA4S001_8__1",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "Countdown",
+        "data": {
+          "nodeId": "CA4S001_8",
+          "stepOrder": 1,
+          "match": {
+            "route_pt": "RoutePointA_0",
+            "route_path": [
+              "RoutePointA_21",
+              "RoutePointA_20",
+              "RoutePointA_19",
+              "RoutePointA_18",
+              "RoutePointA_17",
+              "RoutePointA_16",
+              "RoutePointA_15",
+              "RoutePointA_14",
+              "RoutePointA_13",
+              "RoutePointA_12",
+              "RoutePointA_11",
+              "RoutePointA_10",
+              "RoutePointA_9",
+              "RoutePointA_8",
+              "RoutePointA_7",
+              "RoutePointA_6",
+              "RoutePointA_5",
+              "RoutePointA_4",
+              "RoutePointA_3",
+              "RoutePointA_2",
+              "RoutePointA_1",
+              "RoutePointA_0"
+            ]
+          },
+          "seconds": 3600,
+          "routePt": {
+            "id": "RoutePointA_0",
+            "x": 1540,
+            "y": 696
+          },
+          "routePath": [
+            {
+              "id": "RoutePointA_21",
+              "x": 1198,
+              "y": 377
+            },
+            {
+              "id": "RoutePointA_20",
+              "x": 1221,
+              "y": 375
+            },
+            {
+              "id": "RoutePointA_19",
+              "x": 1228,
+              "y": 377
+            },
+            {
+              "id": "RoutePointA_18",
+              "x": 1243,
+              "y": 373
+            },
+            {
+              "id": "RoutePointA_17",
+              "x": 1272,
+              "y": 389
+            },
+            {
+              "id": "RoutePointA_16",
+              "x": 1291,
+              "y": 385
+            },
+            {
+              "id": "RoutePointA_15",
+              "x": 1302,
+              "y": 393
+            },
+            {
+              "id": "RoutePointA_14",
+              "x": 1327,
+              "y": 404
+            },
+            {
+              "id": "RoutePointA_13",
+              "x": 1361,
+              "y": 408
+            },
+            {
+              "id": "RoutePointA_12",
+              "x": 1365,
+              "y": 426
+            },
+            {
+              "id": "RoutePointA_11",
+              "x": 1382,
+              "y": 446
+            },
+            {
+              "id": "RoutePointA_10",
+              "x": 1385,
+              "y": 462
+            },
+            {
+              "id": "RoutePointA_9",
+              "x": 1404,
+              "y": 469
+            },
+            {
+              "id": "RoutePointA_8",
+              "x": 1412,
+              "y": 487
+            },
+            {
+              "id": "RoutePointA_7",
+              "x": 1425,
+              "y": 500
+            },
+            {
+              "id": "RoutePointA_6",
+              "x": 1468,
+              "y": 527
+            },
+            {
+              "id": "RoutePointA_5",
+              "x": 1507,
+              "y": 546
+            },
+            {
+              "id": "RoutePointA_4",
+              "x": 1517,
+              "y": 563
+            },
+            {
+              "id": "RoutePointA_3",
+              "x": 1522,
+              "y": 579
+            },
+            {
+              "id": "RoutePointA_2",
+              "x": 1545,
+              "y": 606
+            },
+            {
+              "id": "RoutePointA_1",
+              "x": 1551,
+              "y": 646
+            },
+            {
+              "id": "RoutePointA_0",
+              "x": 1540,
+              "y": 696
+            }
+          ]
+        }
+      },
+      {
+        "id": "CA4S001_8__2",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "SystemPrompt",
+        "data": {
+          "nodeId": "CA4S001_8",
+          "stepOrder": 2,
+          "interval": 1,
+          "sfx": "INGAME_Communicate_Start.wav",
+          "l10nKey": "story:DAY3A:CA4S001_8:2"
+        }
+      },
+      {
+        "id": "CA4S001_8__3",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "NpcMessage",
+        "data": {
+          "nodeId": "CA4S001_8",
+          "stepOrder": 3,
+          "interval": 3.12,
+          "speaker": "拾荒者",
+          "avatarId": "拾荒者",
+          "l10nKey": "story:DAY3A:CA4S001_8:3"
+        }
+      },
+      {
+        "id": "CA4S001_8__4",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "NpcMessage",
+        "data": {
+          "nodeId": "CA4S001_8",
+          "stepOrder": 4,
+          "interval": 2.76,
+          "speaker": "拾荒者",
+          "avatarId": "拾荒者",
+          "l10nKey": "story:DAY3A:CA4S001_8:4"
+        }
+      },
+      {
+        "id": "CA4S001_8__5",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "NpcMessage",
+        "data": {
+          "nodeId": "CA4S001_8",
+          "stepOrder": 5,
+          "interval": 3.48,
+          "speaker": "C804",
+          "avatarId": "C804",
+          "l10nKey": "story:DAY3A:CA4S001_8:5"
+        }
+      },
+      {
+        "id": "CA4S001_8__6",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "Countdown",
+        "data": {
+          "nodeId": "CA4S001_8",
+          "stepOrder": 6,
+          "seconds": 30,
+          "timeout": {
+            "type": "default_choice",
+            "choice_id": "A"
+          }
+        }
+      },
+      {
+        "id": "CA4S001_8__7",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "PlayerChoice",
+        "data": {
+          "nodeId": "CA4S001_8",
+          "stepOrder": 7,
+          "choiceId": "A",
+          "nextNode": "CA4S001_9",
+          "l10nKey": "story:DAY3A:CA4S001_8:7"
+        }
+      },
+      {
+        "id": "CA4S001_9__1",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "NpcMessage",
+        "data": {
+          "nodeId": "CA4S001_9",
+          "stepOrder": 1,
+          "interval": 3.12,
+          "speaker": "C804",
+          "avatarId": "C804",
+          "l10nKey": "story:DAY3A:CA4S001_9:1"
+        }
+      },
+      {
+        "id": "CA4S001_9__2",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "MemeMessage",
+        "data": {
+          "nodeId": "CA4S001_9",
+          "stepOrder": 2,
+          "interval": 1.8,
+          "memeId": "嘿嘿",
+          "speaker": "C804",
+          "avatarId": "C804"
+        }
+      },
+      {
+        "id": "CA4S001_9__3",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "NpcMessage",
+        "data": {
+          "nodeId": "CA4S001_9",
+          "stepOrder": 3,
+          "interval": 2.16,
+          "speaker": "拾荒者",
+          "avatarId": "拾荒者",
+          "l10nKey": "story:DAY3A:CA4S001_9:3"
+        }
+      },
+      {
+        "id": "CA4S001_9__4",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "NpcMessage",
+        "data": {
+          "nodeId": "CA4S001_9",
+          "stepOrder": 4,
+          "interval": 3.84,
+          "speaker": "拾荒者",
+          "avatarId": "拾荒者",
+          "l10nKey": "story:DAY3A:CA4S001_9:4"
+        }
+      },
+      {
+        "id": "CA4S001_9__5",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "NpcMessage",
+        "data": {
+          "nodeId": "CA4S001_9",
+          "stepOrder": 5,
+          "interval": 3.84,
+          "speaker": "拾荒者",
+          "avatarId": "拾荒者",
+          "l10nKey": "story:DAY3A:CA4S001_9:5"
+        }
+      },
+      {
+        "id": "CA4S001_9__6",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "NpcMessage",
+        "data": {
+          "nodeId": "CA4S001_9",
+          "stepOrder": 6,
+          "interval": 1.32,
+          "speaker": "C804",
+          "avatarId": "C804",
+          "l10nKey": "story:DAY3A:CA4S001_9:6"
+        }
+      },
+      {
+        "id": "CA4S001_9__7",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "NpcMessage",
+        "data": {
+          "nodeId": "CA4S001_9",
+          "stepOrder": 7,
+          "interval": 2.52,
+          "speaker": "C804",
+          "avatarId": "C804",
+          "l10nKey": "story:DAY3A:CA4S001_9:7"
+        }
+      },
+      {
+        "id": "CA4S001_9__8",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "NpcMessage",
+        "data": {
+          "nodeId": "CA4S001_9",
+          "stepOrder": 8,
+          "interval": 2.16,
+          "speaker": "C804",
+          "avatarId": "C804",
+          "l10nKey": "story:DAY3A:CA4S001_9:8"
+        }
+      },
+      {
+        "id": "CA4S001_9__9",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "AchievementUnlock",
+        "data": {
+          "nodeId": "CA4S001_9",
+          "stepOrder": 9,
+          "achievementId": "A23"
+        }
+      },
+      {
+        "id": "CA4S001_9__10",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "NpcMessage",
+        "data": {
+          "nodeId": "CA4S001_9",
+          "stepOrder": 10,
+          "interval": 1.8,
+          "speaker": "C804",
+          "avatarId": "C804",
+          "l10nKey": "story:DAY3A:CA4S001_9:10"
+        }
+      },
+      {
+        "id": "CA4S001_9__11",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "NpcMessage",
+        "data": {
+          "nodeId": "CA4S001_9",
+          "stepOrder": 11,
+          "interval": 1.8,
+          "speaker": "拾荒者",
+          "avatarId": "拾荒者",
+          "l10nKey": "story:DAY3A:CA4S001_9:11"
+        }
+      },
+      {
+        "id": "CA4S001_9__12",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "NpcMessage",
+        "data": {
+          "nodeId": "CA4S001_9",
+          "stepOrder": 12,
+          "interval": 2.16,
+          "speaker": "拾荒者",
+          "avatarId": "拾荒者",
+          "l10nKey": "story:DAY3A:CA4S001_9:12"
+        }
+      },
+      {
+        "id": "CA4S001_9__13",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "SystemPrompt",
+        "data": {
+          "nodeId": "CA4S001_9",
+          "stepOrder": 13,
+          "interval": 1,
+          "sfx": "INGAME_Communicate_End.wav",
+          "l10nKey": "story:DAY3A:CA4S001_9:13"
+        }
+      },
+      {
+        "id": "CA4S001_9__14",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "Countdown",
+        "data": {
+          "nodeId": "CA4S001_9",
+          "stepOrder": 14,
+          "seconds": 30,
+          "timeout": {
+            "type": "default_choice",
+            "choice_id": "A"
+          }
+        }
+      },
+      {
+        "id": "CA4S001_9__15",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "PlayerChoice",
+        "data": {
+          "nodeId": "CA4S001_9",
+          "stepOrder": 15,
+          "choiceId": "A",
+          "nextNode": "CA4S002",
+          "l10nKey": "story:DAY3A:CA4S001_9:15"
+        }
+      },
+      {
+        "id": "CA4S002__1",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "NpcMessage",
+        "data": {
+          "nodeId": "CA4S002",
+          "stepOrder": 1,
+          "interval": 2.88,
+          "speaker": "C804",
+          "avatarId": "C804",
+          "l10nKey": "story:DAY3A:CA4S002:1"
+        }
+      },
+      {
+        "id": "CA4S002__2",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "NpcMessage",
+        "data": {
+          "nodeId": "CA4S002",
+          "stepOrder": 2,
+          "interval": 2.28,
+          "speaker": "C804",
+          "avatarId": "C804",
+          "l10nKey": "story:DAY3A:CA4S002:2"
+        }
+      },
+      {
+        "id": "CA4S002__3",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "Countdown",
+        "data": {
+          "nodeId": "CA4S002",
+          "stepOrder": 3,
+          "seconds": 300
+        }
+      },
+      {
+        "id": "CA4S002__4",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "NpcMessage",
+        "data": {
+          "nodeId": "CA4S002",
+          "stepOrder": 4,
+          "interval": 2.52,
+          "speaker": "C804",
+          "avatarId": "C804",
+          "l10nKey": "story:DAY3A:CA4S002:4"
+        }
+      },
+      {
+        "id": "CA4S002__5",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "NpcMessage",
+        "data": {
+          "nodeId": "CA4S002",
+          "stepOrder": 5,
+          "interval": 2.64,
+          "speaker": "C804",
+          "avatarId": "C804",
+          "l10nKey": "story:DAY3A:CA4S002:5"
+        }
+      },
+      {
+        "id": "CA4S002__6",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "MemeMessage",
+        "data": {
+          "nodeId": "CA4S002",
+          "stepOrder": 6,
+          "interval": 1.8,
+          "memeId": "害羞",
+          "speaker": "C804",
+          "avatarId": "C804"
+        }
+      },
+      {
+        "id": "CA4S002__7",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "Countdown",
+        "data": {
+          "nodeId": "CA4S002",
+          "stepOrder": 7,
+          "bgm": "13",
+          "seconds": 30,
+          "timeout": {
+            "type": "default_choice",
+            "choice_id": "A"
+          }
+        }
+      },
+      {
+        "id": "CA4S002__8",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "PlayerChoice",
+        "data": {
+          "nodeId": "CA4S002",
+          "stepOrder": 8,
+          "choiceId": "A",
+          "nextNode": "CA4S002_1",
+          "l10nKey": "story:DAY3A:CA4S002:8"
+        }
+      },
+      {
+        "id": "CA4S002_1__1",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "NpcMessage",
+        "data": {
+          "nodeId": "CA4S002_1",
+          "stepOrder": 1,
+          "interval": 3.24,
+          "speaker": "C804",
+          "avatarId": "C804",
+          "l10nKey": "story:DAY3A:CA4S002_1:1"
+        }
+      },
+      {
+        "id": "CA4S002_1__2",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "NpcMessage",
+        "data": {
+          "nodeId": "CA4S002_1",
+          "stepOrder": 2,
+          "interval": 2.64,
+          "speaker": "C804",
+          "avatarId": "C804",
+          "l10nKey": "story:DAY3A:CA4S002_1:2"
+        }
+      },
+      {
+        "id": "CA4S002_1__3",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "PhotoMessage",
+        "data": {
+          "nodeId": "CA4S002_1",
+          "stepOrder": 3,
+          "interval": 5.4,
+          "photoId": "P37",
+          "speaker": "C804",
+          "avatarId": "C804",
+          "photoL10nKey": "photo:P37"
+        }
+      },
+      {
+        "id": "CA4S002_1__4",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "NpcMessage",
+        "data": {
+          "nodeId": "CA4S002_1",
+          "stepOrder": 4,
+          "interval": 2.16,
+          "speaker": "C804",
+          "avatarId": "C804",
+          "l10nKey": "story:DAY3A:CA4S002_1:4"
+        }
+      },
+      {
+        "id": "CA4S002_1__5",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "NpcMessage",
+        "data": {
+          "nodeId": "CA4S002_1",
+          "stepOrder": 5,
+          "interval": 4.44,
+          "speaker": "C804",
+          "avatarId": "C804",
+          "l10nKey": "story:DAY3A:CA4S002_1:5"
+        }
+      },
+      {
+        "id": "CA4S002_1__6",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "Countdown",
+        "data": {
+          "nodeId": "CA4S002_1",
+          "stepOrder": 6,
+          "seconds": 30,
+          "timeout": {
+            "type": "default_choice",
+            "choice_id": "A"
+          }
+        }
+      },
+      {
+        "id": "CA4S002_1__7",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "PlayerChoice",
+        "data": {
+          "nodeId": "CA4S002_1",
+          "stepOrder": 7,
+          "choiceId": "A",
+          "nextNode": "CA4S002_2",
+          "l10nKey": "story:DAY3A:CA4S002_1:7"
+        }
+      },
+      {
+        "id": "CA4S002_2__1",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "NpcMessage",
+        "data": {
+          "nodeId": "CA4S002_2",
+          "stepOrder": 1,
+          "interval": 2.52,
+          "speaker": "C804",
+          "avatarId": "C804",
+          "l10nKey": "story:DAY3A:CA4S002_2:1"
+        }
+      },
+      {
+        "id": "CA4S002_2__2",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "NpcMessage",
+        "data": {
+          "nodeId": "CA4S002_2",
+          "stepOrder": 2,
+          "interval": 3,
+          "speaker": "C804",
+          "avatarId": "C804",
+          "l10nKey": "story:DAY3A:CA4S002_2:2"
+        }
+      },
+      {
+        "id": "CA4S002_2__3",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "NpcMessage",
+        "data": {
+          "nodeId": "CA4S002_2",
+          "stepOrder": 3,
+          "interval": 2.04,
+          "sfx": "INGAME_Interfere_Weak.wav",
+          "speaker": "C804",
+          "avatarId": "C804",
+          "l10nKey": "story:DAY3A:CA4S002_2:3"
+        }
+      },
+      {
+        "id": "CA4S002_2__4",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "NpcMessage",
+        "data": {
+          "nodeId": "CA4S002_2",
+          "stepOrder": 4,
+          "interval": 2.28,
+          "speaker": "C804",
+          "avatarId": "C804",
+          "l10nKey": "story:DAY3A:CA4S002_2:4"
+        }
+      },
+      {
+        "id": "CA4S002_2__5",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "Countdown",
+        "data": {
+          "nodeId": "CA4S002_2",
+          "stepOrder": 5,
+          "seconds": 30,
+          "timeout": {
+            "type": "default_choice",
+            "choice_id": "A"
+          }
+        }
+      },
+      {
+        "id": "CA4S002_2__6",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "PlayerChoice",
+        "data": {
+          "nodeId": "CA4S002_2",
+          "stepOrder": 6,
+          "choiceId": "A",
+          "nextNode": "CA4S002_3",
+          "l10nKey": "story:DAY3A:CA4S002_2:6"
+        }
+      },
+      {
+        "id": "CA4S002_3__1",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "NpcMessage",
+        "data": {
+          "nodeId": "CA4S002_3",
+          "stepOrder": 1,
+          "interval": 2.16,
+          "speaker": "C804",
+          "avatarId": "C804",
+          "l10nKey": "story:DAY3A:CA4S002_3:1"
+        }
+      },
+      {
+        "id": "CA4S002_3__2",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "NpcMessage",
+        "data": {
+          "nodeId": "CA4S002_3",
+          "stepOrder": 2,
+          "interval": 2.04,
+          "speaker": "C804",
+          "avatarId": "C804",
+          "l10nKey": "story:DAY3A:CA4S002_3:2"
+        }
+      },
+      {
+        "id": "CA4S002_3__3",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "NpcMessage",
+        "data": {
+          "nodeId": "CA4S002_3",
+          "stepOrder": 3,
+          "interval": 2.04,
+          "speaker": "C804",
+          "avatarId": "C804",
+          "l10nKey": "story:DAY3A:CA4S002_3:3"
+        }
+      },
+      {
+        "id": "CA4S002_3__4",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "Countdown",
+        "data": {
+          "nodeId": "CA4S002_3",
+          "stepOrder": 4,
+          "seconds": 30,
+          "timeout": {
+            "type": "default_choice",
+            "choice_id": "A"
+          }
+        }
+      },
+      {
+        "id": "CA4S002_3__5",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "PlayerChoice",
+        "data": {
+          "nodeId": "CA4S002_3",
+          "stepOrder": 5,
+          "choiceId": "A",
+          "nextNode": "CA4S002_4",
+          "l10nKey": "story:DAY3A:CA4S002_3:5"
+        }
+      },
+      {
+        "id": "CA4S002_4__1",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "NpcMessage",
+        "data": {
+          "nodeId": "CA4S002_4",
+          "stepOrder": 1,
+          "interval": 2.28,
+          "sfx": "INGAME_Interfere_Med.wav",
+          "speaker": "C804",
+          "avatarId": "C804",
+          "l10nKey": "story:DAY3A:CA4S002_4:1"
+        }
+      },
+      {
+        "id": "CA4S002_4__2",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "Countdown",
+        "data": {
+          "nodeId": "CA4S002_4",
+          "stepOrder": 2,
+          "seconds": 30,
+          "timeout": {
+            "type": "default_choice",
+            "choice_id": "A"
+          }
+        }
+      },
+      {
+        "id": "CA4S002_4__3",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "PlayerChoice",
+        "data": {
+          "nodeId": "CA4S002_4",
+          "stepOrder": 3,
+          "choiceId": "A",
+          "nextNode": "CA4S002_5",
+          "l10nKey": "story:DAY3A:CA4S002_4:3"
+        }
+      },
+      {
+        "id": "CA4S002_5__1",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "NpcMessage",
+        "data": {
+          "nodeId": "CA4S002_5",
+          "stepOrder": 1,
+          "interval": 2.52,
+          "speaker": "C804",
+          "avatarId": "C804",
+          "l10nKey": "story:DAY3A:CA4S002_5:1"
+        }
+      },
+      {
+        "id": "CA4S002_5__2",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "Countdown",
+        "data": {
+          "nodeId": "CA4S002_5",
+          "stepOrder": 2,
+          "seconds": 30,
+          "timeout": {
+            "type": "default_choice",
+            "choice_id": "A"
+          }
+        }
+      },
+      {
+        "id": "CA4S002_5__3",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "PlayerChoice",
+        "data": {
+          "nodeId": "CA4S002_5",
+          "stepOrder": 3,
+          "choiceId": "A",
+          "nextNode": "CA4S002_6",
+          "l10nKey": "story:DAY3A:CA4S002_5:3"
+        }
+      },
+      {
+        "id": "CA4S002_6__1",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "NpcMessage",
+        "data": {
+          "nodeId": "CA4S002_6",
+          "stepOrder": 1,
+          "interval": 2.16,
+          "speaker": "C804",
+          "avatarId": "C804",
+          "l10nKey": "story:DAY3A:CA4S002_6:1"
+        }
+      },
+      {
+        "id": "CA4S002_6__2",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "NpcMessage",
+        "data": {
+          "nodeId": "CA4S002_6",
+          "stepOrder": 2,
+          "interval": 2.4,
+          "speaker": "C804",
+          "avatarId": "C804",
+          "l10nKey": "story:DAY3A:CA4S002_6:2"
+        }
+      },
+      {
+        "id": "CA4S002_6__3",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "MemeMessage",
+        "data": {
+          "nodeId": "CA4S002_6",
+          "stepOrder": 3,
+          "interval": 1.8,
+          "memeId": "大哭",
+          "speaker": "C804",
+          "avatarId": "C804"
+        }
+      },
+      {
+        "id": "CA4S002_6__4",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "Countdown",
+        "data": {
+          "nodeId": "CA4S002_6",
+          "stepOrder": 4,
+          "seconds": 30,
+          "timeout": {
+            "type": "default_choice",
+            "choice_id": "A"
+          }
+        }
+      },
+      {
+        "id": "CA4S002_6__5",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "PlayerChoice",
+        "data": {
+          "nodeId": "CA4S002_6",
+          "stepOrder": 5,
+          "choiceId": "A",
+          "nextNode": "CA4S002_7",
+          "l10nKey": "story:DAY3A:CA4S002_6:5"
+        }
+      },
+      {
+        "id": "CA4S002_7__1",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "NpcMessage",
+        "data": {
+          "nodeId": "CA4S002_7",
+          "stepOrder": 1,
+          "interval": 2.76,
+          "sfx": "INGAME_Interfere_Strong.wav",
+          "speaker": "C804",
+          "avatarId": "C804",
+          "l10nKey": "story:DAY3A:CA4S002_7:1"
+        }
+      },
+      {
+        "id": "CA4S002_7__2",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "NpcMessage",
+        "data": {
+          "nodeId": "CA4S002_7",
+          "stepOrder": 2,
+          "interval": 2.64,
+          "speaker": "C804",
+          "avatarId": "C804",
+          "l10nKey": "story:DAY3A:CA4S002_7:2"
+        }
+      },
+      {
+        "id": "CA4S002_7__3",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "NpcMessage",
+        "data": {
+          "nodeId": "CA4S002_7",
+          "stepOrder": 3,
+          "interval": 2.64,
+          "speaker": "C804",
+          "avatarId": "C804",
+          "l10nKey": "story:DAY3A:CA4S002_7:3"
+        }
+      },
+      {
+        "id": "CA4S002_7__4",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "NpcMessage",
+        "data": {
+          "nodeId": "CA4S002_7",
+          "stepOrder": 4,
+          "interval": 4.2,
+          "match": {
+            "interference_duck": true
+          },
+          "speaker": "C804",
+          "avatarId": "C804",
+          "l10nKey": "story:DAY3A:CA4S002_7:4"
+        }
+      },
+      {
+        "id": "CA4S002_7__5",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "NpcMessage",
+        "data": {
+          "nodeId": "CA4S002_7",
+          "stepOrder": 5,
+          "interval": 4.56,
+          "match": {
+            "interference_duck": false
+          },
+          "speaker": "C804",
+          "avatarId": "C804",
+          "l10nKey": "story:DAY3A:CA4S002_7:5"
+        }
+      },
+      {
+        "id": "CA4S002_7__6",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "Countdown",
+        "data": {
+          "nodeId": "CA4S002_7",
+          "stepOrder": 6,
+          "seconds": 30,
+          "timeout": {
+            "type": "default_choice",
+            "choice_id": "A"
+          }
+        }
+      },
+      {
+        "id": "CA4S002_7__7",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "PlayerChoice",
+        "data": {
+          "nodeId": "CA4S002_7",
+          "stepOrder": 7,
+          "choiceId": "A",
+          "nextNode": "CA4S002_8",
+          "l10nKey": "story:DAY3A:CA4S002_7:7"
+        }
+      },
+      {
+        "id": "CA4S002_8__1",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "Countdown",
+        "data": {
+          "nodeId": "CA4S002_8",
+          "stepOrder": 1,
+          "seconds": 30,
+          "timeout": {
+            "type": "default_choice",
+            "choice_id": "A"
+          }
+        }
+      },
+      {
+        "id": "CA4S002_8__2",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "PlayerChoice",
+        "data": {
+          "nodeId": "CA4S002_8",
+          "stepOrder": 2,
+          "choiceId": "A",
+          "nextNode": "CA4S002_9",
+          "l10nKey": "story:DAY3A:CA4S002_8:2"
+        }
+      },
+      {
+        "id": "CA4S002_9__1",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "NpcMessage",
+        "data": {
+          "nodeId": "CA4S002_9",
+          "stepOrder": 1,
+          "interval": 2.28,
+          "speaker": "C804",
+          "avatarId": "C804",
+          "displayName": "莉莉卡",
+          "displayNameL10nKey": "speaker:莉莉卡",
+          "l10nKey": "story:DAY3A:CA4S002_9:1"
+        }
+      },
+      {
+        "id": "CA4S002_9__2",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "Countdown",
+        "data": {
+          "nodeId": "CA4S002_9",
+          "stepOrder": 2,
+          "seconds": 30,
+          "timeout": {
+            "type": "default_choice",
+            "choice_id": "A"
+          }
+        }
+      },
+      {
+        "id": "CA4S002_9__3",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "PlayerChoice",
+        "data": {
+          "nodeId": "CA4S002_9",
+          "stepOrder": 3,
+          "choiceId": "A",
+          "nextNode": "CA4S003",
+          "l10nKey": "story:DAY3A:CA4S002_9:3"
+        }
+      },
+      {
+        "id": "CA4S003__1",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "SystemPrompt",
+        "data": {
+          "nodeId": "CA4S003",
+          "stepOrder": 1,
+          "interval": 1.92,
+          "sfx": "INGAME_Communicate_Shut.wav",
+          "l10nKey": "story:DAY3A:CA4S003:1"
+        }
+      },
+      {
+        "id": "CA4S003__2",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "Countdown",
+        "data": {
+          "nodeId": "CA4S003",
+          "stepOrder": 2,
+          "seconds": 30,
+          "timeout": {
+            "type": "default_choice",
+            "choice_id": "A"
+          }
+        }
+      },
+      {
+        "id": "CA4S003__3",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "PlayerChoice",
+        "data": {
+          "nodeId": "CA4S003",
+          "stepOrder": 3,
+          "choiceId": "A",
+          "nextNode": "CA4S004",
+          "l10nKey": "story:DAY3A:CA4S003:3"
+        }
+      },
+      {
+        "id": "CA4S004__1",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "Countdown",
+        "data": {
+          "nodeId": "CA4S004",
+          "stepOrder": 1,
+          "seconds": 30,
+          "timeout": {
+            "type": "default_choice",
+            "choice_id": "A"
+          }
+        }
+      },
+      {
+        "id": "CA4S004__2",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "PlayerChoice",
+        "data": {
+          "nodeId": "CA4S004",
+          "stepOrder": 2,
+          "choiceId": "A",
+          "nextNode": "CA4S005",
+          "l10nKey": "story:DAY3A:CA4S004:2"
+        }
+      },
+      {
+        "id": "CA4S005__1",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "Countdown",
+        "data": {
+          "nodeId": "CA4S005",
+          "stepOrder": 1,
+          "seconds": 30,
+          "timeout": {
+            "type": "default_choice",
+            "choice_id": "A"
+          }
+        }
+      },
+      {
+        "id": "CA4S005__2",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "PlayerChoice",
+        "data": {
+          "nodeId": "CA4S005",
+          "stepOrder": 2,
+          "choiceId": "A",
+          "nextNode": "CA4STAFF",
+          "l10nKey": "story:DAY3A:CA4S005:2"
+        }
+      },
+      {
+        "id": "CA4S101__1",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "SystemPrompt",
+        "data": {
+          "nodeId": "CA4S101",
+          "stepOrder": 1,
+          "interval": 1.8,
+          "bgm": "14",
+          "l10nKey": "story:DAY3A:CA4S101:1"
+        }
+      },
+      {
+        "id": "CA4S101__2",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "SystemPrompt",
+        "data": {
+          "nodeId": "CA4S101",
+          "stepOrder": 2,
+          "interval": 1.56,
+          "l10nKey": "story:DAY3A:CA4S101:2"
+        }
+      },
+      {
+        "id": "CA4S101__3",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "Countdown",
+        "data": {
+          "nodeId": "CA4S101",
+          "stepOrder": 3,
+          "seconds": 30,
+          "timeout": {
+            "type": "default_choice",
+            "choice_id": "A"
+          }
+        }
+      },
+      {
+        "id": "CA4S101__4",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "PlayerChoice",
+        "data": {
+          "nodeId": "CA4S101",
+          "stepOrder": 4,
+          "choiceId": "A",
+          "nextNode": "CA4S101_1",
+          "l10nKey": "story:DAY3A:CA4S101:4"
+        }
+      },
+      {
+        "id": "CA4S101_1__1",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "Countdown",
+        "data": {
+          "nodeId": "CA4S101_1",
+          "stepOrder": 1,
+          "seconds": 30,
+          "timeout": {
+            "type": "default_choice",
+            "choice_id": "A"
+          }
+        }
+      },
+      {
+        "id": "CA4S101_1__2",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "PlayerChoice",
+        "data": {
+          "nodeId": "CA4S101_1",
+          "stepOrder": 2,
+          "choiceId": "A",
+          "nextNode": "CA4S101_2",
+          "l10nKey": "story:DAY3A:CA4S101_1:2"
+        }
+      },
+      {
+        "id": "CA4S101_2__1",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "SystemPrompt",
+        "data": {
+          "nodeId": "CA4S101_2",
+          "stepOrder": 1,
+          "interval": 1,
+          "sfx": "INGAME_Communicate_Start.wav",
+          "l10nKey": "story:DAY3A:CA4S101_2:1"
+        }
+      },
+      {
+        "id": "CA4S101_2__2",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "PhotoMessage",
+        "data": {
+          "nodeId": "CA4S101_2",
+          "stepOrder": 2,
+          "interval": 6,
+          "photoId": "P38",
+          "speaker": "C804",
+          "avatarId": "C804",
+          "displayName": "C804（莉莉卡）",
+          "displayNameL10nKey": "speaker:C804（莉莉卡）",
+          "photoL10nKey": "photo:P38"
+        }
+      },
+      {
+        "id": "CA4S101_2__3",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "NpcMessage",
+        "data": {
+          "nodeId": "CA4S101_2",
+          "stepOrder": 3,
+          "interval": 1.32,
+          "speaker": "C804",
+          "avatarId": "C804",
+          "displayName": "C804（莉莉卡）",
+          "displayNameL10nKey": "speaker:C804（莉莉卡）",
+          "l10nKey": "story:DAY3A:CA4S101_2:3"
+        }
+      },
+      {
+        "id": "CA4S101_2__4",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "NpcMessage",
+        "data": {
+          "nodeId": "CA4S101_2",
+          "stepOrder": 4,
+          "interval": 1.44,
+          "speaker": "C804",
+          "avatarId": "C804",
+          "displayName": "C804（莉莉卡）",
+          "displayNameL10nKey": "speaker:C804（莉莉卡）",
+          "l10nKey": "story:DAY3A:CA4S101_2:4"
+        }
+      },
+      {
+        "id": "CA4S101_2__5",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "Countdown",
+        "data": {
+          "nodeId": "CA4S101_2",
+          "stepOrder": 5,
+          "seconds": 30,
+          "timeout": {
+            "type": "default_choice",
+            "choice_id": "A"
+          }
+        }
+      },
+      {
+        "id": "CA4S101_2__6",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "PlayerChoice",
+        "data": {
+          "nodeId": "CA4S101_2",
+          "stepOrder": 6,
+          "choiceId": "A",
+          "nextNode": "CA4S101_3",
+          "l10nKey": "story:DAY3A:CA4S101_2:6"
+        }
+      },
+      {
+        "id": "CA4S101_2__7",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "PlayerChoice",
+        "data": {
+          "nodeId": "CA4S101_2",
+          "stepOrder": 7,
+          "choiceId": "B",
+          "nextNode": "CA4S101_4",
+          "l10nKey": "story:DAY3A:CA4S101_2:7"
+        }
+      },
+      {
+        "id": "CA4S101_3__1",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "NpcMessage",
+        "data": {
+          "nodeId": "CA4S101_3",
+          "stepOrder": 1,
+          "interval": 1.92,
+          "speaker": "C804",
+          "avatarId": "C804",
+          "displayName": "C804（莉莉卡）",
+          "displayNameL10nKey": "speaker:C804（莉莉卡）",
+          "l10nKey": "story:DAY3A:CA4S101_3:1"
+        }
+      },
+      {
+        "id": "CA4S101_3__2",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "NpcMessage",
+        "data": {
+          "nodeId": "CA4S101_3",
+          "stepOrder": 2,
+          "interval": 1.44,
+          "speaker": "C804",
+          "avatarId": "C804",
+          "displayName": "C804（莉莉卡）",
+          "displayNameL10nKey": "speaker:C804（莉莉卡）",
+          "l10nKey": "story:DAY3A:CA4S101_3:2"
+        }
+      },
+      {
+        "id": "CA4S101_4__1",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "NpcMessage",
+        "data": {
+          "nodeId": "CA4S101_4",
+          "stepOrder": 1,
+          "interval": 2.28,
+          "speaker": "C804",
+          "avatarId": "C804",
+          "displayName": "C804（莉莉卡）",
+          "displayNameL10nKey": "speaker:C804（莉莉卡）",
+          "l10nKey": "story:DAY3A:CA4S101_4:1"
+        }
+      },
+      {
+        "id": "CA4S101_4__2",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "NpcMessage",
+        "data": {
+          "nodeId": "CA4S101_4",
+          "stepOrder": 2,
+          "interval": 1.44,
+          "speaker": "C804",
+          "avatarId": "C804",
+          "displayName": "C804（莉莉卡）",
+          "displayNameL10nKey": "speaker:C804（莉莉卡）",
+          "l10nKey": "story:DAY3A:CA4S101_4:2"
+        }
+      },
+      {
+        "id": "CA4S101_5__1",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "Countdown",
+        "data": {
+          "nodeId": "CA4S101_5",
+          "stepOrder": 1,
+          "seconds": 30,
+          "timeout": {
+            "type": "default_choice",
+            "choice_id": "A"
+          }
+        }
+      },
+      {
+        "id": "CA4S101_5__2",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "PlayerChoice",
+        "data": {
+          "nodeId": "CA4S101_5",
+          "stepOrder": 2,
+          "choiceId": "A",
+          "nextNode": "CA4S101_6",
+          "l10nKey": "story:DAY3A:CA4S101_5:2"
+        }
+      },
+      {
+        "id": "CA4S101_6__1",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "NpcMessage",
+        "data": {
+          "nodeId": "CA4S101_6",
+          "stepOrder": 1,
+          "interval": 3.6,
+          "speaker": "C804",
+          "avatarId": "C804",
+          "displayName": "C804（莉莉卡）",
+          "displayNameL10nKey": "speaker:C804（莉莉卡）",
+          "l10nKey": "story:DAY3A:CA4S101_6:1"
+        }
+      },
+      {
+        "id": "CA4S101_6__2",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "Countdown",
+        "data": {
+          "nodeId": "CA4S101_6",
+          "stepOrder": 2,
+          "seconds": 30,
+          "timeout": {
+            "type": "default_choice",
+            "choice_id": "A"
+          }
+        }
+      },
+      {
+        "id": "CA4S101_6__3",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "PlayerChoice",
+        "data": {
+          "nodeId": "CA4S101_6",
+          "stepOrder": 3,
+          "choiceId": "A",
+          "nextNode": "CA4S101_6A",
+          "l10nKey": "story:DAY3A:CA4S101_6:3"
+        }
+      },
+      {
+        "id": "CA4S101_6__4",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "PlayerChoice",
+        "data": {
+          "nodeId": "CA4S101_6",
+          "stepOrder": 4,
+          "choiceId": "B",
+          "nextNode": "CA4S101_6B",
+          "l10nKey": "story:DAY3A:CA4S101_6:4"
+        }
+      },
+      {
+        "id": "CA4S101_6__5",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "PlayerChoice",
+        "data": {
+          "nodeId": "CA4S101_6",
+          "stepOrder": 5,
+          "choiceId": "C",
+          "nextNode": "CA4S101_6C",
+          "l10nKey": "story:DAY3A:CA4S101_6:5"
+        }
+      },
+      {
+        "id": "CA4S101_6A__1",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "NpcMessage",
+        "data": {
+          "nodeId": "CA4S101_6A",
+          "stepOrder": 1,
+          "interval": 1.44,
+          "speaker": "C804",
+          "avatarId": "C804",
+          "displayName": "C804（莉莉卡）",
+          "displayNameL10nKey": "speaker:C804（莉莉卡）",
+          "l10nKey": "story:DAY3A:CA4S101_6A:1"
+        }
+      },
+      {
+        "id": "CA4S101_6A__2",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "MemeMessage",
+        "data": {
+          "nodeId": "CA4S101_6A",
+          "stepOrder": 2,
+          "interval": 1.8,
+          "memeId": "嘿嘿",
+          "speaker": "C804",
+          "avatarId": "C804",
+          "displayName": "C804（莉莉卡）",
+          "displayNameL10nKey": "speaker:C804（莉莉卡）"
+        }
+      },
+      {
+        "id": "CA4S101_6B__1",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "NpcMessage",
+        "data": {
+          "nodeId": "CA4S101_6B",
+          "stepOrder": 1,
+          "interval": 2.16,
+          "speaker": "C804",
+          "avatarId": "C804",
+          "displayName": "C804（莉莉卡）",
+          "displayNameL10nKey": "speaker:C804（莉莉卡）",
+          "l10nKey": "story:DAY3A:CA4S101_6B:1"
+        }
+      },
+      {
+        "id": "CA4S101_6B__2",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "MemeMessage",
+        "data": {
+          "nodeId": "CA4S101_6B",
+          "stepOrder": 2,
+          "interval": 1.8,
+          "memeId": "害羞",
+          "speaker": "C804",
+          "avatarId": "C804",
+          "displayName": "C804（莉莉卡）",
+          "displayNameL10nKey": "speaker:C804（莉莉卡）"
+        }
+      },
+      {
+        "id": "CA4S101_6C__1",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "NpcMessage",
+        "data": {
+          "nodeId": "CA4S101_6C",
+          "stepOrder": 1,
+          "interval": 2.52,
+          "speaker": "C804",
+          "avatarId": "C804",
+          "displayName": "C804（莉莉卡）",
+          "displayNameL10nKey": "speaker:C804（莉莉卡）",
+          "l10nKey": "story:DAY3A:CA4S101_6C:1"
+        }
+      },
+      {
+        "id": "CA4S101_6C__2",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "MemeMessage",
+        "data": {
+          "nodeId": "CA4S101_6C",
+          "stepOrder": 2,
+          "interval": 1.8,
+          "memeId": "讨厌",
+          "speaker": "C804",
+          "avatarId": "C804",
+          "displayName": "C804（莉莉卡）",
+          "displayNameL10nKey": "speaker:C804（莉莉卡）"
+        }
+      },
+      {
+        "id": "CA4S101_7__1",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "NpcMessage",
+        "data": {
+          "nodeId": "CA4S101_7",
+          "stepOrder": 1,
+          "interval": 1.32,
+          "speaker": "C804",
+          "avatarId": "C804",
+          "displayName": "C804（莉莉卡）",
+          "displayNameL10nKey": "speaker:C804（莉莉卡）",
+          "l10nKey": "story:DAY3A:CA4S101_7:1"
+        }
+      },
+      {
+        "id": "CA4S101_7__2",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "NpcMessage",
+        "data": {
+          "nodeId": "CA4S101_7",
+          "stepOrder": 2,
+          "interval": 2.64,
+          "speaker": "C804",
+          "avatarId": "C804",
+          "displayName": "C804（莉莉卡）",
+          "displayNameL10nKey": "speaker:C804（莉莉卡）",
+          "l10nKey": "story:DAY3A:CA4S101_7:2"
+        }
+      },
+      {
+        "id": "CA4S101_7__3",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "NpcMessage",
+        "data": {
+          "nodeId": "CA4S101_7",
+          "stepOrder": 3,
+          "interval": 3.48,
+          "speaker": "C804",
+          "avatarId": "C804",
+          "displayName": "C804（莉莉卡）",
+          "displayNameL10nKey": "speaker:C804（莉莉卡）",
+          "l10nKey": "story:DAY3A:CA4S101_7:3"
+        }
+      },
+      {
+        "id": "CA4S101_7__4",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "MemeMessage",
+        "data": {
+          "nodeId": "CA4S101_7",
+          "stepOrder": 4,
+          "interval": 1.8,
+          "memeId": "感谢",
+          "speaker": "C804",
+          "avatarId": "C804",
+          "displayName": "C804（莉莉卡）",
+          "displayNameL10nKey": "speaker:C804（莉莉卡）"
+        }
+      },
+      {
+        "id": "CA4S101_7__5",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "Countdown",
+        "data": {
+          "nodeId": "CA4S101_7",
+          "stepOrder": 5,
+          "seconds": 30,
+          "timeout": {
+            "type": "default_choice",
+            "choice_id": "A"
+          }
+        }
+      },
+      {
+        "id": "CA4S101_7__6",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "PlayerChoice",
+        "data": {
+          "nodeId": "CA4S101_7",
+          "stepOrder": 6,
+          "choiceId": "A",
+          "nextNode": "CA4S101_8",
+          "l10nKey": "story:DAY3A:CA4S101_7:6"
+        }
+      },
+      {
+        "id": "CA4S101_7__7",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "PlayerChoice",
+        "data": {
+          "nodeId": "CA4S101_7",
+          "stepOrder": 7,
+          "choiceId": "B",
+          "nextNode": "CA4S101_8",
+          "l10nKey": "story:DAY3A:CA4S101_7:7"
+        }
+      },
+      {
+        "id": "CA4S101_8__1",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "NpcMessage",
+        "data": {
+          "nodeId": "CA4S101_8",
+          "stepOrder": 1,
+          "interval": 2.64,
+          "speaker": "C804",
+          "avatarId": "C804",
+          "displayName": "C804（莉莉卡）",
+          "displayNameL10nKey": "speaker:C804（莉莉卡）",
+          "l10nKey": "story:DAY3A:CA4S101_8:1"
+        }
+      },
+      {
+        "id": "CA4S101_8__2",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "Countdown",
+        "data": {
+          "nodeId": "CA4S101_8",
+          "stepOrder": 2,
+          "seconds": 30,
+          "timeout": {
+            "type": "default_choice",
+            "choice_id": "A"
+          }
+        }
+      },
+      {
+        "id": "CA4S101_8__3",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "PlayerChoice",
+        "data": {
+          "nodeId": "CA4S101_8",
+          "stepOrder": 3,
+          "choiceId": "A",
+          "nextNode": "CA4S102",
+          "l10nKey": "story:DAY3A:CA4S101_8:3"
+        }
+      },
+      {
+        "id": "CA4S102__1",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "NpcMessage",
+        "data": {
+          "nodeId": "CA4S102",
+          "stepOrder": 1,
+          "interval": 2.28,
+          "speaker": "C804",
+          "avatarId": "C804",
+          "displayName": "C804（莉莉卡）",
+          "displayNameL10nKey": "speaker:C804（莉莉卡）",
+          "l10nKey": "story:DAY3A:CA4S102:1"
+        }
+      },
+      {
+        "id": "CA4S102__2",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "AchievementUnlock",
+        "data": {
+          "nodeId": "CA4S102",
+          "stepOrder": 2,
+          "achievementId": "A26"
+        }
+      },
+      {
+        "id": "CA4STAFF__1",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "Credits",
+        "data": {
+          "nodeId": "CA4STAFF",
+          "stepOrder": 1,
+          "nextNode": "CA4S101"
+        }
+      }
+    ],
+    "edges": [
+      {
+        "id": "CA4S000__1->CA4S000__2",
+        "type": "default",
+        "source": "CA4S000__1",
+        "target": "CA4S000__2",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S000__2->CA4S000__3",
+        "type": "default",
+        "source": "CA4S000__2",
+        "target": "CA4S000__3",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S000__3->CA4S000__4__comp.flowchart.tysy_release.flow.timeout_default",
+        "type": "default",
+        "source": "CA4S000__3",
+        "target": "CA4S000__4",
+        "markerEnd": "arrow",
+        "animated": false,
+        "label": "comp.flowchart.tysy_release.flow.timeout_default",
+        "style": {
+          "stroke": "orange"
+        },
+        "labelBgStyle": {
+          "fill": "orange"
+        }
+      },
+      {
+        "id": "CA4S000__3->CA4S000__5",
+        "type": "default",
+        "source": "CA4S000__3",
+        "target": "CA4S000__5",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S000__4->CA4S000_1__1",
+        "type": "default",
+        "source": "CA4S000__4",
+        "target": "CA4S000_1__1",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S000__5->CA4S000_2__1",
+        "type": "default",
+        "source": "CA4S000__5",
+        "target": "CA4S000_2__1",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S000_1__1->CA4S000_1__2",
+        "type": "default",
+        "source": "CA4S000_1__1",
+        "target": "CA4S000_1__2",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S000_1__2->CA4S000_3__1",
+        "type": "default",
+        "source": "CA4S000_1__2",
+        "target": "CA4S000_3__1",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S000_2__1->CA4S000_2__2",
+        "type": "default",
+        "source": "CA4S000_2__1",
+        "target": "CA4S000_2__2",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S000_2__2->CA4S000_3__1",
+        "type": "default",
+        "source": "CA4S000_2__2",
+        "target": "CA4S000_3__1",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S000_3__1->CA4S000_3__2",
+        "type": "default",
+        "source": "CA4S000_3__1",
+        "target": "CA4S000_3__2",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S000_3__2->CA4S000_3__3",
+        "type": "default",
+        "source": "CA4S000_3__2",
+        "target": "CA4S000_3__3",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S000_3__3->CA4S000_3__4",
+        "type": "default",
+        "source": "CA4S000_3__3",
+        "target": "CA4S000_3__4",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S000_3__4->CA4S000_3__5",
+        "type": "default",
+        "source": "CA4S000_3__4",
+        "target": "CA4S000_3__5",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S000_3__5->CA4S000_3__6",
+        "type": "default",
+        "source": "CA4S000_3__5",
+        "target": "CA4S000_3__6",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S000_3__6->CA4S000_3__7",
+        "type": "default",
+        "source": "CA4S000_3__6",
+        "target": "CA4S000_3__7",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S000_3__7->CA4S000_3__8",
+        "type": "default",
+        "source": "CA4S000_3__7",
+        "target": "CA4S000_3__8",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S000_3__8->CA4S000_3__9__comp.flowchart.tysy_release.flow.timeout_default",
+        "type": "default",
+        "source": "CA4S000_3__8",
+        "target": "CA4S000_3__9",
+        "markerEnd": "arrow",
+        "animated": false,
+        "label": "comp.flowchart.tysy_release.flow.timeout_default",
+        "style": {
+          "stroke": "orange"
+        },
+        "labelBgStyle": {
+          "fill": "orange"
+        }
+      },
+      {
+        "id": "CA4S000_3__8->CA4S000_3__10",
+        "type": "default",
+        "source": "CA4S000_3__8",
+        "target": "CA4S000_3__10",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S000_3__9->CA4S000_4__1",
+        "type": "default",
+        "source": "CA4S000_3__9",
+        "target": "CA4S000_4__1",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S000_3__10->CA4S000_5__1",
+        "type": "default",
+        "source": "CA4S000_3__10",
+        "target": "CA4S000_5__1",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S000_4__1->CA4S000_4__2",
+        "type": "default",
+        "source": "CA4S000_4__1",
+        "target": "CA4S000_4__2",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S000_4__2->CA4S000_6__1",
+        "type": "default",
+        "source": "CA4S000_4__2",
+        "target": "CA4S000_6__1",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S000_5__1->CA4S000_5__2",
+        "type": "default",
+        "source": "CA4S000_5__1",
+        "target": "CA4S000_5__2",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S000_5__2->CA4S000_5__3",
+        "type": "default",
+        "source": "CA4S000_5__2",
+        "target": "CA4S000_5__3",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S000_5__3->CA4S000_6__1",
+        "type": "default",
+        "source": "CA4S000_5__3",
+        "target": "CA4S000_6__1",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S000_6__1->CA4S000_6__2",
+        "type": "default",
+        "source": "CA4S000_6__1",
+        "target": "CA4S000_6__2",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S000_6__2->CA4S000_6__3",
+        "type": "default",
+        "source": "CA4S000_6__2",
+        "target": "CA4S000_6__3",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S000_6__3->CA4S000_6__4",
+        "type": "default",
+        "source": "CA4S000_6__3",
+        "target": "CA4S000_6__4",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S000_6__4->CA4S000_6__5",
+        "type": "default",
+        "source": "CA4S000_6__4",
+        "target": "CA4S000_6__5",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S000_6__5->CA4S000_6__6__comp.flowchart.tysy_release.flow.timeout_default",
+        "type": "default",
+        "source": "CA4S000_6__5",
+        "target": "CA4S000_6__6",
+        "markerEnd": "arrow",
+        "animated": false,
+        "label": "comp.flowchart.tysy_release.flow.timeout_default",
+        "style": {
+          "stroke": "orange"
+        },
+        "labelBgStyle": {
+          "fill": "orange"
+        }
+      },
+      {
+        "id": "CA4S000_6__6->CA4S000_7__1",
+        "type": "default",
+        "source": "CA4S000_6__6",
+        "target": "CA4S000_7__1",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S000_7__1->CA4S000_7__2",
+        "type": "default",
+        "source": "CA4S000_7__1",
+        "target": "CA4S000_7__2",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S000_7__2->CA4S000_7__3",
+        "type": "default",
+        "source": "CA4S000_7__2",
+        "target": "CA4S000_7__3",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S000_7__3->CA4S000_7__4",
+        "type": "default",
+        "source": "CA4S000_7__3",
+        "target": "CA4S000_7__4",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S000_7__4->CA4S000_7__5",
+        "type": "default",
+        "source": "CA4S000_7__4",
+        "target": "CA4S000_7__5",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S000_7__5->CA4S000_7__6",
+        "type": "default",
+        "source": "CA4S000_7__5",
+        "target": "CA4S000_7__6",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S000_7__6->CA4S000_7__7",
+        "type": "default",
+        "source": "CA4S000_7__6",
+        "target": "CA4S000_7__7",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S000_7__7->CA4S000_7__8",
+        "type": "default",
+        "source": "CA4S000_7__7",
+        "target": "CA4S000_7__8",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S000_7__8->CA4S000_7__9",
+        "type": "default",
+        "source": "CA4S000_7__8",
+        "target": "CA4S000_7__9",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S000_7__9->CA4S000_7__10",
+        "type": "default",
+        "source": "CA4S000_7__9",
+        "target": "CA4S000_7__10",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S000_7__10->CA4S000_7__11",
+        "type": "default",
+        "source": "CA4S000_7__10",
+        "target": "CA4S000_7__11",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S000_7__11->CA4S000_7__12",
+        "type": "default",
+        "source": "CA4S000_7__11",
+        "target": "CA4S000_7__12",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S000_7__12->CA4S000_7__13",
+        "type": "default",
+        "source": "CA4S000_7__12",
+        "target": "CA4S000_7__13",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S000_7__13->CA4S000_7__14__comp.flowchart.tysy_release.flow.timeout_default",
+        "type": "default",
+        "source": "CA4S000_7__13",
+        "target": "CA4S000_7__14",
+        "markerEnd": "arrow",
+        "animated": false,
+        "label": "comp.flowchart.tysy_release.flow.timeout_default",
+        "style": {
+          "stroke": "orange"
+        },
+        "labelBgStyle": {
+          "fill": "orange"
+        }
+      },
+      {
+        "id": "CA4S000_7__13->CA4S000_7__15",
+        "type": "default",
+        "source": "CA4S000_7__13",
+        "target": "CA4S000_7__15",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S000_7__14->CA4S001__1",
+        "type": "default",
+        "source": "CA4S000_7__14",
+        "target": "CA4S001__1",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S000_7__15->CA4S001__1",
+        "type": "default",
+        "source": "CA4S000_7__15",
+        "target": "CA4S001__1",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S001__1->CA4S001__2",
+        "type": "default",
+        "source": "CA4S001__1",
+        "target": "CA4S001__2",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S001__2->CA4S001__3",
+        "type": "default",
+        "source": "CA4S001__2",
+        "target": "CA4S001__3",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S001__3->CA4S001__4",
+        "type": "default",
+        "source": "CA4S001__3",
+        "target": "CA4S001__4",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S001__4->CA4S001__5",
+        "type": "default",
+        "source": "CA4S001__4",
+        "target": "CA4S001__5",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S001__5->CA4S001__6",
+        "type": "default",
+        "source": "CA4S001__5",
+        "target": "CA4S001__6",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S001__6->CA4S001__7",
+        "type": "default",
+        "source": "CA4S001__6",
+        "target": "CA4S001__7",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S001__7->CA4S001__8",
+        "type": "default",
+        "source": "CA4S001__7",
+        "target": "CA4S001__8",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S001__8->CA4S001__9__comp.flowchart.tysy_release.flow.timeout_default",
+        "type": "default",
+        "source": "CA4S001__8",
+        "target": "CA4S001__9",
+        "markerEnd": "arrow",
+        "animated": false,
+        "label": "comp.flowchart.tysy_release.flow.timeout_default",
+        "style": {
+          "stroke": "orange"
+        },
+        "labelBgStyle": {
+          "fill": "orange"
+        }
+      },
+      {
+        "id": "CA4S001__9->CA4S001_1__1",
+        "type": "default",
+        "source": "CA4S001__9",
+        "target": "CA4S001_1__1",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S001_1__1->CA4S001_1__2",
+        "type": "default",
+        "source": "CA4S001_1__1",
+        "target": "CA4S001_1__2",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S001_1__2->CA4S001_1__3",
+        "type": "default",
+        "source": "CA4S001_1__2",
+        "target": "CA4S001_1__3",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S001_1__3->CA4S001_1__4",
+        "type": "default",
+        "source": "CA4S001_1__3",
+        "target": "CA4S001_1__4",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S001_1__4->CA4S001_1__5__comp.flowchart.tysy_release.flow.timeout_default",
+        "type": "default",
+        "source": "CA4S001_1__4",
+        "target": "CA4S001_1__5",
+        "markerEnd": "arrow",
+        "animated": false,
+        "label": "comp.flowchart.tysy_release.flow.timeout_default",
+        "style": {
+          "stroke": "orange"
+        },
+        "labelBgStyle": {
+          "fill": "orange"
+        }
+      },
+      {
+        "id": "CA4S001_1__5->CA4S001_2__1",
+        "type": "default",
+        "source": "CA4S001_1__5",
+        "target": "CA4S001_2__1",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S001_2__1->CA4S001_2__2",
+        "type": "default",
+        "source": "CA4S001_2__1",
+        "target": "CA4S001_2__2",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S001_2__2->CA4S001_2__3",
+        "type": "default",
+        "source": "CA4S001_2__2",
+        "target": "CA4S001_2__3",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S001_2__3->CA4S001_2__4",
+        "type": "default",
+        "source": "CA4S001_2__3",
+        "target": "CA4S001_2__4",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S001_2__4->CA4S001_2__5",
+        "type": "default",
+        "source": "CA4S001_2__4",
+        "target": "CA4S001_2__5",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S001_2__5->CA4S001_2__6",
+        "type": "default",
+        "source": "CA4S001_2__5",
+        "target": "CA4S001_2__6",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S001_2__6->CA4S001_2__7",
+        "type": "default",
+        "source": "CA4S001_2__6",
+        "target": "CA4S001_2__7",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S001_2__7->CA4S001_2__8__comp.flowchart.tysy_release.flow.timeout_default",
+        "type": "default",
+        "source": "CA4S001_2__7",
+        "target": "CA4S001_2__8",
+        "markerEnd": "arrow",
+        "animated": false,
+        "label": "comp.flowchart.tysy_release.flow.timeout_default",
+        "style": {
+          "stroke": "orange"
+        },
+        "labelBgStyle": {
+          "fill": "orange"
+        }
+      },
+      {
+        "id": "CA4S001_2__7->CA4S001_2__9",
+        "type": "default",
+        "source": "CA4S001_2__7",
+        "target": "CA4S001_2__9",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S001_2__8->CA4S001_3__1",
+        "type": "default",
+        "source": "CA4S001_2__8",
+        "target": "CA4S001_3__1",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S001_2__9->CA4S001_3__1",
+        "type": "default",
+        "source": "CA4S001_2__9",
+        "target": "CA4S001_3__1",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S001_3__1->CA4S001_3__2",
+        "type": "default",
+        "source": "CA4S001_3__1",
+        "target": "CA4S001_3__2",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S001_3__2->CA4S001_3__3",
+        "type": "default",
+        "source": "CA4S001_3__2",
+        "target": "CA4S001_3__3",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S001_3__3->CA4S001_3__4",
+        "type": "default",
+        "source": "CA4S001_3__3",
+        "target": "CA4S001_3__4",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S001_3__4->CA4S001_3__5",
+        "type": "default",
+        "source": "CA4S001_3__4",
+        "target": "CA4S001_3__5",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S001_3__5->CA4S001_3__6",
+        "type": "default",
+        "source": "CA4S001_3__5",
+        "target": "CA4S001_3__6",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S001_3__6->CA4S001_3__7",
+        "type": "default",
+        "source": "CA4S001_3__6",
+        "target": "CA4S001_3__7",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S001_3__7->CA4S001_3__8",
+        "type": "default",
+        "source": "CA4S001_3__7",
+        "target": "CA4S001_3__8",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S001_3__8->CA4S001_3__9",
+        "type": "default",
+        "source": "CA4S001_3__8",
+        "target": "CA4S001_3__9",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S001_3__9->CA4S001_3__10",
+        "type": "default",
+        "source": "CA4S001_3__9",
+        "target": "CA4S001_3__10",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S001_3__10->CA4S001_3__11",
+        "type": "default",
+        "source": "CA4S001_3__10",
+        "target": "CA4S001_3__11",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S001_3__11->CA4S001_3__12",
+        "type": "default",
+        "source": "CA4S001_3__11",
+        "target": "CA4S001_3__12",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S001_3__12->CA4S001_3__13__comp.flowchart.tysy_release.flow.timeout_default",
+        "type": "default",
+        "source": "CA4S001_3__12",
+        "target": "CA4S001_3__13",
+        "markerEnd": "arrow",
+        "animated": false,
+        "label": "comp.flowchart.tysy_release.flow.timeout_default",
+        "style": {
+          "stroke": "orange"
+        },
+        "labelBgStyle": {
+          "fill": "orange"
+        }
+      },
+      {
+        "id": "CA4S001_3__13->CA4S001_4__1",
+        "type": "default",
+        "source": "CA4S001_3__13",
+        "target": "CA4S001_4__1",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S001_4__1->CA4S001_4__2",
+        "type": "default",
+        "source": "CA4S001_4__1",
+        "target": "CA4S001_4__2",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S001_4__2->CA4S001_4__3",
+        "type": "default",
+        "source": "CA4S001_4__2",
+        "target": "CA4S001_4__3",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S001_4__3->CA4S001_4__4",
+        "type": "default",
+        "source": "CA4S001_4__3",
+        "target": "CA4S001_4__4",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S001_4__4->CA4S001_4__5__comp.flowchart.tysy_release.flow.timeout_default",
+        "type": "default",
+        "source": "CA4S001_4__4",
+        "target": "CA4S001_4__5",
+        "markerEnd": "arrow",
+        "animated": false,
+        "label": "comp.flowchart.tysy_release.flow.timeout_default",
+        "style": {
+          "stroke": "orange"
+        },
+        "labelBgStyle": {
+          "fill": "orange"
+        }
+      },
+      {
+        "id": "CA4S001_4__5->CA4S001_5__1",
+        "type": "default",
+        "source": "CA4S001_4__5",
+        "target": "CA4S001_5__1",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S001_5__1->CA4S001_5__2",
+        "type": "default",
+        "source": "CA4S001_5__1",
+        "target": "CA4S001_5__2",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S001_5__2->CA4S001_5__3",
+        "type": "default",
+        "source": "CA4S001_5__2",
+        "target": "CA4S001_5__3",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S001_5__3->CA4S001_5__4",
+        "type": "default",
+        "source": "CA4S001_5__3",
+        "target": "CA4S001_5__4",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S001_5__4->CA4S001_5__5",
+        "type": "default",
+        "source": "CA4S001_5__4",
+        "target": "CA4S001_5__5",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S001_5__5->CA4S001_5__6__comp.flowchart.tysy_release.flow.timeout_default",
+        "type": "default",
+        "source": "CA4S001_5__5",
+        "target": "CA4S001_5__6",
+        "markerEnd": "arrow",
+        "animated": false,
+        "label": "comp.flowchart.tysy_release.flow.timeout_default",
+        "style": {
+          "stroke": "orange"
+        },
+        "labelBgStyle": {
+          "fill": "orange"
+        }
+      },
+      {
+        "id": "CA4S001_5__5->CA4S001_5__7",
+        "type": "default",
+        "source": "CA4S001_5__5",
+        "target": "CA4S001_5__7",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S001_5__6->CA4S001_6__1",
+        "type": "default",
+        "source": "CA4S001_5__6",
+        "target": "CA4S001_6__1",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S001_5__7->CA4S001_7__1",
+        "type": "default",
+        "source": "CA4S001_5__7",
+        "target": "CA4S001_7__1",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S001_6__1->CA4S001_8__1",
+        "type": "default",
+        "source": "CA4S001_6__1",
+        "target": "CA4S001_8__1",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S001_7__1->CA4S001_8__1",
+        "type": "default",
+        "source": "CA4S001_7__1",
+        "target": "CA4S001_8__1",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S001_8__1->CA4S001_8__2",
+        "type": "default",
+        "source": "CA4S001_8__1",
+        "target": "CA4S001_8__2",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S001_8__2->CA4S001_8__3",
+        "type": "default",
+        "source": "CA4S001_8__2",
+        "target": "CA4S001_8__3",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S001_8__3->CA4S001_8__4",
+        "type": "default",
+        "source": "CA4S001_8__3",
+        "target": "CA4S001_8__4",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S001_8__4->CA4S001_8__5",
+        "type": "default",
+        "source": "CA4S001_8__4",
+        "target": "CA4S001_8__5",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S001_8__5->CA4S001_8__6",
+        "type": "default",
+        "source": "CA4S001_8__5",
+        "target": "CA4S001_8__6",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S001_8__6->CA4S001_8__7__comp.flowchart.tysy_release.flow.timeout_default",
+        "type": "default",
+        "source": "CA4S001_8__6",
+        "target": "CA4S001_8__7",
+        "markerEnd": "arrow",
+        "animated": false,
+        "label": "comp.flowchart.tysy_release.flow.timeout_default",
+        "style": {
+          "stroke": "orange"
+        },
+        "labelBgStyle": {
+          "fill": "orange"
+        }
+      },
+      {
+        "id": "CA4S001_8__7->CA4S001_9__1",
+        "type": "default",
+        "source": "CA4S001_8__7",
+        "target": "CA4S001_9__1",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S001_9__1->CA4S001_9__2",
+        "type": "default",
+        "source": "CA4S001_9__1",
+        "target": "CA4S001_9__2",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S001_9__2->CA4S001_9__3",
+        "type": "default",
+        "source": "CA4S001_9__2",
+        "target": "CA4S001_9__3",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S001_9__3->CA4S001_9__4",
+        "type": "default",
+        "source": "CA4S001_9__3",
+        "target": "CA4S001_9__4",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S001_9__4->CA4S001_9__5",
+        "type": "default",
+        "source": "CA4S001_9__4",
+        "target": "CA4S001_9__5",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S001_9__5->CA4S001_9__6",
+        "type": "default",
+        "source": "CA4S001_9__5",
+        "target": "CA4S001_9__6",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S001_9__6->CA4S001_9__7",
+        "type": "default",
+        "source": "CA4S001_9__6",
+        "target": "CA4S001_9__7",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S001_9__7->CA4S001_9__8",
+        "type": "default",
+        "source": "CA4S001_9__7",
+        "target": "CA4S001_9__8",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S001_9__8->CA4S001_9__9",
+        "type": "default",
+        "source": "CA4S001_9__8",
+        "target": "CA4S001_9__9",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S001_9__9->CA4S001_9__10",
+        "type": "default",
+        "source": "CA4S001_9__9",
+        "target": "CA4S001_9__10",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S001_9__10->CA4S001_9__11",
+        "type": "default",
+        "source": "CA4S001_9__10",
+        "target": "CA4S001_9__11",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S001_9__11->CA4S001_9__12",
+        "type": "default",
+        "source": "CA4S001_9__11",
+        "target": "CA4S001_9__12",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S001_9__12->CA4S001_9__13",
+        "type": "default",
+        "source": "CA4S001_9__12",
+        "target": "CA4S001_9__13",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S001_9__13->CA4S001_9__14",
+        "type": "default",
+        "source": "CA4S001_9__13",
+        "target": "CA4S001_9__14",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S001_9__14->CA4S001_9__15__comp.flowchart.tysy_release.flow.timeout_default",
+        "type": "default",
+        "source": "CA4S001_9__14",
+        "target": "CA4S001_9__15",
+        "markerEnd": "arrow",
+        "animated": false,
+        "label": "comp.flowchart.tysy_release.flow.timeout_default",
+        "style": {
+          "stroke": "orange"
+        },
+        "labelBgStyle": {
+          "fill": "orange"
+        }
+      },
+      {
+        "id": "CA4S001_9__15->CA4S002__1",
+        "type": "default",
+        "source": "CA4S001_9__15",
+        "target": "CA4S002__1",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S002__1->CA4S002__2",
+        "type": "default",
+        "source": "CA4S002__1",
+        "target": "CA4S002__2",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S002__2->CA4S002__3",
+        "type": "default",
+        "source": "CA4S002__2",
+        "target": "CA4S002__3",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S002__3->CA4S002__4",
+        "type": "default",
+        "source": "CA4S002__3",
+        "target": "CA4S002__4",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S002__4->CA4S002__5",
+        "type": "default",
+        "source": "CA4S002__4",
+        "target": "CA4S002__5",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S002__5->CA4S002__6",
+        "type": "default",
+        "source": "CA4S002__5",
+        "target": "CA4S002__6",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S002__6->CA4S002__7",
+        "type": "default",
+        "source": "CA4S002__6",
+        "target": "CA4S002__7",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S002__7->CA4S002__8__comp.flowchart.tysy_release.flow.timeout_default",
+        "type": "default",
+        "source": "CA4S002__7",
+        "target": "CA4S002__8",
+        "markerEnd": "arrow",
+        "animated": false,
+        "label": "comp.flowchart.tysy_release.flow.timeout_default",
+        "style": {
+          "stroke": "orange"
+        },
+        "labelBgStyle": {
+          "fill": "orange"
+        }
+      },
+      {
+        "id": "CA4S002__8->CA4S002_1__1",
+        "type": "default",
+        "source": "CA4S002__8",
+        "target": "CA4S002_1__1",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S002_1__1->CA4S002_1__2",
+        "type": "default",
+        "source": "CA4S002_1__1",
+        "target": "CA4S002_1__2",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S002_1__2->CA4S002_1__3",
+        "type": "default",
+        "source": "CA4S002_1__2",
+        "target": "CA4S002_1__3",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S002_1__3->CA4S002_1__4",
+        "type": "default",
+        "source": "CA4S002_1__3",
+        "target": "CA4S002_1__4",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S002_1__4->CA4S002_1__5",
+        "type": "default",
+        "source": "CA4S002_1__4",
+        "target": "CA4S002_1__5",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S002_1__5->CA4S002_1__6",
+        "type": "default",
+        "source": "CA4S002_1__5",
+        "target": "CA4S002_1__6",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S002_1__6->CA4S002_1__7__comp.flowchart.tysy_release.flow.timeout_default",
+        "type": "default",
+        "source": "CA4S002_1__6",
+        "target": "CA4S002_1__7",
+        "markerEnd": "arrow",
+        "animated": false,
+        "label": "comp.flowchart.tysy_release.flow.timeout_default",
+        "style": {
+          "stroke": "orange"
+        },
+        "labelBgStyle": {
+          "fill": "orange"
+        }
+      },
+      {
+        "id": "CA4S002_1__7->CA4S002_2__1",
+        "type": "default",
+        "source": "CA4S002_1__7",
+        "target": "CA4S002_2__1",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S002_2__1->CA4S002_2__2",
+        "type": "default",
+        "source": "CA4S002_2__1",
+        "target": "CA4S002_2__2",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S002_2__2->CA4S002_2__3",
+        "type": "default",
+        "source": "CA4S002_2__2",
+        "target": "CA4S002_2__3",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S002_2__3->CA4S002_2__4",
+        "type": "default",
+        "source": "CA4S002_2__3",
+        "target": "CA4S002_2__4",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S002_2__4->CA4S002_2__5",
+        "type": "default",
+        "source": "CA4S002_2__4",
+        "target": "CA4S002_2__5",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S002_2__5->CA4S002_2__6__comp.flowchart.tysy_release.flow.timeout_default",
+        "type": "default",
+        "source": "CA4S002_2__5",
+        "target": "CA4S002_2__6",
+        "markerEnd": "arrow",
+        "animated": false,
+        "label": "comp.flowchart.tysy_release.flow.timeout_default",
+        "style": {
+          "stroke": "orange"
+        },
+        "labelBgStyle": {
+          "fill": "orange"
+        }
+      },
+      {
+        "id": "CA4S002_2__6->CA4S002_3__1",
+        "type": "default",
+        "source": "CA4S002_2__6",
+        "target": "CA4S002_3__1",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S002_3__1->CA4S002_3__2",
+        "type": "default",
+        "source": "CA4S002_3__1",
+        "target": "CA4S002_3__2",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S002_3__2->CA4S002_3__3",
+        "type": "default",
+        "source": "CA4S002_3__2",
+        "target": "CA4S002_3__3",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S002_3__3->CA4S002_3__4",
+        "type": "default",
+        "source": "CA4S002_3__3",
+        "target": "CA4S002_3__4",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S002_3__4->CA4S002_3__5__comp.flowchart.tysy_release.flow.timeout_default",
+        "type": "default",
+        "source": "CA4S002_3__4",
+        "target": "CA4S002_3__5",
+        "markerEnd": "arrow",
+        "animated": false,
+        "label": "comp.flowchart.tysy_release.flow.timeout_default",
+        "style": {
+          "stroke": "orange"
+        },
+        "labelBgStyle": {
+          "fill": "orange"
+        }
+      },
+      {
+        "id": "CA4S002_3__5->CA4S002_4__1",
+        "type": "default",
+        "source": "CA4S002_3__5",
+        "target": "CA4S002_4__1",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S002_4__1->CA4S002_4__2",
+        "type": "default",
+        "source": "CA4S002_4__1",
+        "target": "CA4S002_4__2",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S002_4__2->CA4S002_4__3__comp.flowchart.tysy_release.flow.timeout_default",
+        "type": "default",
+        "source": "CA4S002_4__2",
+        "target": "CA4S002_4__3",
+        "markerEnd": "arrow",
+        "animated": false,
+        "label": "comp.flowchart.tysy_release.flow.timeout_default",
+        "style": {
+          "stroke": "orange"
+        },
+        "labelBgStyle": {
+          "fill": "orange"
+        }
+      },
+      {
+        "id": "CA4S002_4__3->CA4S002_5__1",
+        "type": "default",
+        "source": "CA4S002_4__3",
+        "target": "CA4S002_5__1",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S002_5__1->CA4S002_5__2",
+        "type": "default",
+        "source": "CA4S002_5__1",
+        "target": "CA4S002_5__2",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S002_5__2->CA4S002_5__3__comp.flowchart.tysy_release.flow.timeout_default",
+        "type": "default",
+        "source": "CA4S002_5__2",
+        "target": "CA4S002_5__3",
+        "markerEnd": "arrow",
+        "animated": false,
+        "label": "comp.flowchart.tysy_release.flow.timeout_default",
+        "style": {
+          "stroke": "orange"
+        },
+        "labelBgStyle": {
+          "fill": "orange"
+        }
+      },
+      {
+        "id": "CA4S002_5__3->CA4S002_6__1",
+        "type": "default",
+        "source": "CA4S002_5__3",
+        "target": "CA4S002_6__1",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S002_6__1->CA4S002_6__2",
+        "type": "default",
+        "source": "CA4S002_6__1",
+        "target": "CA4S002_6__2",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S002_6__2->CA4S002_6__3",
+        "type": "default",
+        "source": "CA4S002_6__2",
+        "target": "CA4S002_6__3",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S002_6__3->CA4S002_6__4",
+        "type": "default",
+        "source": "CA4S002_6__3",
+        "target": "CA4S002_6__4",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S002_6__4->CA4S002_6__5__comp.flowchart.tysy_release.flow.timeout_default",
+        "type": "default",
+        "source": "CA4S002_6__4",
+        "target": "CA4S002_6__5",
+        "markerEnd": "arrow",
+        "animated": false,
+        "label": "comp.flowchart.tysy_release.flow.timeout_default",
+        "style": {
+          "stroke": "orange"
+        },
+        "labelBgStyle": {
+          "fill": "orange"
+        }
+      },
+      {
+        "id": "CA4S002_6__5->CA4S002_7__1",
+        "type": "default",
+        "source": "CA4S002_6__5",
+        "target": "CA4S002_7__1",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S002_7__1->CA4S002_7__2",
+        "type": "default",
+        "source": "CA4S002_7__1",
+        "target": "CA4S002_7__2",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S002_7__2->CA4S002_7__3",
+        "type": "default",
+        "source": "CA4S002_7__2",
+        "target": "CA4S002_7__3",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S002_7__3->CA4S002_7__4",
+        "type": "default",
+        "source": "CA4S002_7__3",
+        "target": "CA4S002_7__4",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S002_7__4->CA4S002_7__5",
+        "type": "default",
+        "source": "CA4S002_7__4",
+        "target": "CA4S002_7__5",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S002_7__5->CA4S002_7__6",
+        "type": "default",
+        "source": "CA4S002_7__5",
+        "target": "CA4S002_7__6",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S002_7__6->CA4S002_7__7__comp.flowchart.tysy_release.flow.timeout_default",
+        "type": "default",
+        "source": "CA4S002_7__6",
+        "target": "CA4S002_7__7",
+        "markerEnd": "arrow",
+        "animated": false,
+        "label": "comp.flowchart.tysy_release.flow.timeout_default",
+        "style": {
+          "stroke": "orange"
+        },
+        "labelBgStyle": {
+          "fill": "orange"
+        }
+      },
+      {
+        "id": "CA4S002_7__7->CA4S002_8__1",
+        "type": "default",
+        "source": "CA4S002_7__7",
+        "target": "CA4S002_8__1",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S002_8__1->CA4S002_8__2__comp.flowchart.tysy_release.flow.timeout_default",
+        "type": "default",
+        "source": "CA4S002_8__1",
+        "target": "CA4S002_8__2",
+        "markerEnd": "arrow",
+        "animated": false,
+        "label": "comp.flowchart.tysy_release.flow.timeout_default",
+        "style": {
+          "stroke": "orange"
+        },
+        "labelBgStyle": {
+          "fill": "orange"
+        }
+      },
+      {
+        "id": "CA4S002_8__2->CA4S002_9__1",
+        "type": "default",
+        "source": "CA4S002_8__2",
+        "target": "CA4S002_9__1",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S002_9__1->CA4S002_9__2",
+        "type": "default",
+        "source": "CA4S002_9__1",
+        "target": "CA4S002_9__2",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S002_9__2->CA4S002_9__3__comp.flowchart.tysy_release.flow.timeout_default",
+        "type": "default",
+        "source": "CA4S002_9__2",
+        "target": "CA4S002_9__3",
+        "markerEnd": "arrow",
+        "animated": false,
+        "label": "comp.flowchart.tysy_release.flow.timeout_default",
+        "style": {
+          "stroke": "orange"
+        },
+        "labelBgStyle": {
+          "fill": "orange"
+        }
+      },
+      {
+        "id": "CA4S002_9__3->CA4S003__1",
+        "type": "default",
+        "source": "CA4S002_9__3",
+        "target": "CA4S003__1",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S003__1->CA4S003__2",
+        "type": "default",
+        "source": "CA4S003__1",
+        "target": "CA4S003__2",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S003__2->CA4S003__3__comp.flowchart.tysy_release.flow.timeout_default",
+        "type": "default",
+        "source": "CA4S003__2",
+        "target": "CA4S003__3",
+        "markerEnd": "arrow",
+        "animated": false,
+        "label": "comp.flowchart.tysy_release.flow.timeout_default",
+        "style": {
+          "stroke": "orange"
+        },
+        "labelBgStyle": {
+          "fill": "orange"
+        }
+      },
+      {
+        "id": "CA4S003__3->CA4S004__1",
+        "type": "default",
+        "source": "CA4S003__3",
+        "target": "CA4S004__1",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S004__1->CA4S004__2__comp.flowchart.tysy_release.flow.timeout_default",
+        "type": "default",
+        "source": "CA4S004__1",
+        "target": "CA4S004__2",
+        "markerEnd": "arrow",
+        "animated": false,
+        "label": "comp.flowchart.tysy_release.flow.timeout_default",
+        "style": {
+          "stroke": "orange"
+        },
+        "labelBgStyle": {
+          "fill": "orange"
+        }
+      },
+      {
+        "id": "CA4S004__2->CA4S005__1",
+        "type": "default",
+        "source": "CA4S004__2",
+        "target": "CA4S005__1",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S005__1->CA4S005__2__comp.flowchart.tysy_release.flow.timeout_default",
+        "type": "default",
+        "source": "CA4S005__1",
+        "target": "CA4S005__2",
+        "markerEnd": "arrow",
+        "animated": false,
+        "label": "comp.flowchart.tysy_release.flow.timeout_default",
+        "style": {
+          "stroke": "orange"
+        },
+        "labelBgStyle": {
+          "fill": "orange"
+        }
+      },
+      {
+        "id": "CA4S005__2->CA4STAFF__1",
+        "type": "default",
+        "source": "CA4S005__2",
+        "target": "CA4STAFF__1",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S101__1->CA4S101__2",
+        "type": "default",
+        "source": "CA4S101__1",
+        "target": "CA4S101__2",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S101__2->CA4S101__3",
+        "type": "default",
+        "source": "CA4S101__2",
+        "target": "CA4S101__3",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S101__3->CA4S101__4__comp.flowchart.tysy_release.flow.timeout_default",
+        "type": "default",
+        "source": "CA4S101__3",
+        "target": "CA4S101__4",
+        "markerEnd": "arrow",
+        "animated": false,
+        "label": "comp.flowchart.tysy_release.flow.timeout_default",
+        "style": {
+          "stroke": "orange"
+        },
+        "labelBgStyle": {
+          "fill": "orange"
+        }
+      },
+      {
+        "id": "CA4S101__4->CA4S101_1__1",
+        "type": "default",
+        "source": "CA4S101__4",
+        "target": "CA4S101_1__1",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S101_1__1->CA4S101_1__2__comp.flowchart.tysy_release.flow.timeout_default",
+        "type": "default",
+        "source": "CA4S101_1__1",
+        "target": "CA4S101_1__2",
+        "markerEnd": "arrow",
+        "animated": false,
+        "label": "comp.flowchart.tysy_release.flow.timeout_default",
+        "style": {
+          "stroke": "orange"
+        },
+        "labelBgStyle": {
+          "fill": "orange"
+        }
+      },
+      {
+        "id": "CA4S101_1__2->CA4S101_2__1",
+        "type": "default",
+        "source": "CA4S101_1__2",
+        "target": "CA4S101_2__1",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S101_2__1->CA4S101_2__2",
+        "type": "default",
+        "source": "CA4S101_2__1",
+        "target": "CA4S101_2__2",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S101_2__2->CA4S101_2__3",
+        "type": "default",
+        "source": "CA4S101_2__2",
+        "target": "CA4S101_2__3",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S101_2__3->CA4S101_2__4",
+        "type": "default",
+        "source": "CA4S101_2__3",
+        "target": "CA4S101_2__4",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S101_2__4->CA4S101_2__5",
+        "type": "default",
+        "source": "CA4S101_2__4",
+        "target": "CA4S101_2__5",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S101_2__5->CA4S101_2__6__comp.flowchart.tysy_release.flow.timeout_default",
+        "type": "default",
+        "source": "CA4S101_2__5",
+        "target": "CA4S101_2__6",
+        "markerEnd": "arrow",
+        "animated": false,
+        "label": "comp.flowchart.tysy_release.flow.timeout_default",
+        "style": {
+          "stroke": "orange"
+        },
+        "labelBgStyle": {
+          "fill": "orange"
+        }
+      },
+      {
+        "id": "CA4S101_2__5->CA4S101_2__7",
+        "type": "default",
+        "source": "CA4S101_2__5",
+        "target": "CA4S101_2__7",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S101_2__6->CA4S101_3__1",
+        "type": "default",
+        "source": "CA4S101_2__6",
+        "target": "CA4S101_3__1",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S101_2__7->CA4S101_4__1",
+        "type": "default",
+        "source": "CA4S101_2__7",
+        "target": "CA4S101_4__1",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S101_3__1->CA4S101_3__2",
+        "type": "default",
+        "source": "CA4S101_3__1",
+        "target": "CA4S101_3__2",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S101_3__2->CA4S101_5__1",
+        "type": "default",
+        "source": "CA4S101_3__2",
+        "target": "CA4S101_5__1",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S101_4__1->CA4S101_4__2",
+        "type": "default",
+        "source": "CA4S101_4__1",
+        "target": "CA4S101_4__2",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S101_4__2->CA4S101_5__1",
+        "type": "default",
+        "source": "CA4S101_4__2",
+        "target": "CA4S101_5__1",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S101_5__1->CA4S101_5__2__comp.flowchart.tysy_release.flow.timeout_default",
+        "type": "default",
+        "source": "CA4S101_5__1",
+        "target": "CA4S101_5__2",
+        "markerEnd": "arrow",
+        "animated": false,
+        "label": "comp.flowchart.tysy_release.flow.timeout_default",
+        "style": {
+          "stroke": "orange"
+        },
+        "labelBgStyle": {
+          "fill": "orange"
+        }
+      },
+      {
+        "id": "CA4S101_5__2->CA4S101_6__1",
+        "type": "default",
+        "source": "CA4S101_5__2",
+        "target": "CA4S101_6__1",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S101_6__1->CA4S101_6__2",
+        "type": "default",
+        "source": "CA4S101_6__1",
+        "target": "CA4S101_6__2",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S101_6__2->CA4S101_6__3__comp.flowchart.tysy_release.flow.timeout_default",
+        "type": "default",
+        "source": "CA4S101_6__2",
+        "target": "CA4S101_6__3",
+        "markerEnd": "arrow",
+        "animated": false,
+        "label": "comp.flowchart.tysy_release.flow.timeout_default",
+        "style": {
+          "stroke": "orange"
+        },
+        "labelBgStyle": {
+          "fill": "orange"
+        }
+      },
+      {
+        "id": "CA4S101_6__2->CA4S101_6__4",
+        "type": "default",
+        "source": "CA4S101_6__2",
+        "target": "CA4S101_6__4",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S101_6__2->CA4S101_6__5",
+        "type": "default",
+        "source": "CA4S101_6__2",
+        "target": "CA4S101_6__5",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S101_6__3->CA4S101_6A__1",
+        "type": "default",
+        "source": "CA4S101_6__3",
+        "target": "CA4S101_6A__1",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S101_6__4->CA4S101_6B__1",
+        "type": "default",
+        "source": "CA4S101_6__4",
+        "target": "CA4S101_6B__1",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S101_6__5->CA4S101_6C__1",
+        "type": "default",
+        "source": "CA4S101_6__5",
+        "target": "CA4S101_6C__1",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S101_6A__1->CA4S101_6A__2",
+        "type": "default",
+        "source": "CA4S101_6A__1",
+        "target": "CA4S101_6A__2",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S101_6A__2->CA4S101_7__1",
+        "type": "default",
+        "source": "CA4S101_6A__2",
+        "target": "CA4S101_7__1",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S101_6B__1->CA4S101_6B__2",
+        "type": "default",
+        "source": "CA4S101_6B__1",
+        "target": "CA4S101_6B__2",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S101_6B__2->CA4S101_7__1",
+        "type": "default",
+        "source": "CA4S101_6B__2",
+        "target": "CA4S101_7__1",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S101_6C__1->CA4S101_6C__2",
+        "type": "default",
+        "source": "CA4S101_6C__1",
+        "target": "CA4S101_6C__2",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S101_6C__2->CA4S101_7__1",
+        "type": "default",
+        "source": "CA4S101_6C__2",
+        "target": "CA4S101_7__1",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S101_7__1->CA4S101_7__2",
+        "type": "default",
+        "source": "CA4S101_7__1",
+        "target": "CA4S101_7__2",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S101_7__2->CA4S101_7__3",
+        "type": "default",
+        "source": "CA4S101_7__2",
+        "target": "CA4S101_7__3",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S101_7__3->CA4S101_7__4",
+        "type": "default",
+        "source": "CA4S101_7__3",
+        "target": "CA4S101_7__4",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S101_7__4->CA4S101_7__5",
+        "type": "default",
+        "source": "CA4S101_7__4",
+        "target": "CA4S101_7__5",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S101_7__5->CA4S101_7__6__comp.flowchart.tysy_release.flow.timeout_default",
+        "type": "default",
+        "source": "CA4S101_7__5",
+        "target": "CA4S101_7__6",
+        "markerEnd": "arrow",
+        "animated": false,
+        "label": "comp.flowchart.tysy_release.flow.timeout_default",
+        "style": {
+          "stroke": "orange"
+        },
+        "labelBgStyle": {
+          "fill": "orange"
+        }
+      },
+      {
+        "id": "CA4S101_7__5->CA4S101_7__7",
+        "type": "default",
+        "source": "CA4S101_7__5",
+        "target": "CA4S101_7__7",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S101_7__6->CA4S101_8__1",
+        "type": "default",
+        "source": "CA4S101_7__6",
+        "target": "CA4S101_8__1",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S101_7__7->CA4S101_8__1",
+        "type": "default",
+        "source": "CA4S101_7__7",
+        "target": "CA4S101_8__1",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S101_8__1->CA4S101_8__2",
+        "type": "default",
+        "source": "CA4S101_8__1",
+        "target": "CA4S101_8__2",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S101_8__2->CA4S101_8__3__comp.flowchart.tysy_release.flow.timeout_default",
+        "type": "default",
+        "source": "CA4S101_8__2",
+        "target": "CA4S101_8__3",
+        "markerEnd": "arrow",
+        "animated": false,
+        "label": "comp.flowchart.tysy_release.flow.timeout_default",
+        "style": {
+          "stroke": "orange"
+        },
+        "labelBgStyle": {
+          "fill": "orange"
+        }
+      },
+      {
+        "id": "CA4S101_8__3->CA4S102__1",
+        "type": "default",
+        "source": "CA4S101_8__3",
+        "target": "CA4S102__1",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4S102__1->CA4S102__2",
+        "type": "default",
+        "source": "CA4S102__1",
+        "target": "CA4S102__2",
+        "markerEnd": "arrow",
+        "animated": false
+      },
+      {
+        "id": "CA4STAFF__1->CA4S101__1",
+        "type": "default",
+        "source": "CA4STAFF__1",
+        "target": "CA4S101__1",
+        "markerEnd": "arrow",
+        "animated": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "catalog": {
+    "DAY0": {
+      "counts": {
+        "node": 1461,
+        "edge": 1593,
+        "otherFlowcharts": 1
+      },
+      "flowchartRefs": [
+        "DAY1"
+      ],
+      "currName": "DAY0",
+      "entryNodeId": "C01S001__1",
+      "storyNodeCount": 260
+    },
+    "DAY1": {
+      "counts": {
+        "node": 1114,
+        "edge": 1156,
+        "otherFlowcharts": 1
+      },
+      "flowchartRefs": [
+        "DAY2"
+      ],
+      "currName": "DAY1",
+      "entryNodeId": "C02S000__1",
+      "storyNodeCount": 192
+    },
+    "DAY2": {
+      "counts": {
+        "node": 622,
+        "edge": 638,
+        "otherFlowcharts": 1
+      },
+      "flowchartRefs": [
+        "DAY3"
+      ],
+      "currName": "DAY2",
+      "entryNodeId": "C03S000__1",
+      "storyNodeCount": 102
+    },
+    "DAY3": {
+      "counts": {
+        "node": 544,
+        "edge": 555,
+        "otherFlowcharts": 2
+      },
+      "flowchartRefs": [
+        "DAY3A",
+        "DAY3B"
+      ],
+      "currName": "DAY3",
+      "entryNodeId": "C04S000__1",
+      "storyNodeCount": 72
+    },
+    "DAY3A": {
+      "counts": {
+        "node": 216,
+        "edge": 224,
+        "otherFlowcharts": 0
+      },
+      "flowchartRefs": [],
+      "currName": "DAY3A",
+      "entryNodeId": "CA4S000__1",
+      "storyNodeCount": 45
+    },
+    "DAY3B": {
+      "counts": {
+        "node": 250,
+        "edge": 256,
+        "otherFlowcharts": 0
+      },
+      "flowchartRefs": [],
+      "currName": "DAY3B",
+      "entryNodeId": "CB4S000__1",
+      "storyNodeCount": 46
+    }
+  },
+  "flowchartBeingRefed": {
+    "DAY0": [],
+    "DAY1": [
+      "DAY0"
+    ],
+    "DAY2": [
+      "DAY1"
+    ],
+    "DAY3": [
+      "DAY2"
+    ],
+    "DAY3A": [
+      "DAY3"
+    ],
+    "DAY3B": [
+      "DAY3"
+    ]
+  }
+}

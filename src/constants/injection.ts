@@ -18,6 +18,12 @@ import type { MergeInfo as MergeInfo_Aliya2Demo } from '@/components/flowchart/a
 import type { VariableUsage_Aliya1 } from '@/components/flowchart/aliya1/types/script9'
 import type { VariableUsage as VariableUsage_TysyDemo } from '@/components/flowchart/tysy_demo/types/script5'
 import type { CatalogData as CatalogData_TysyDemo } from '@/components/flowchart/tysy_demo/types/script4'
+import type {
+  CatalogData as CatalogData_TysyRelease,
+  FlowchartMetadata as FlowchartMetadata_TysyRelease,
+  L10nSingleLang as L10nSingleLang_TysyRelease,
+  TysyReleaseExternalIndex,
+} from '@/components/flowchart/tysy_release/types'
 
 type FlowchartDataSet_Aliya1 = Aliya1_FlowchartData | Aliya1_Android_DLC_FlowchartData
 
@@ -76,6 +82,24 @@ export const symbolFlowchartMetadata_TysyDemo = Symbol(
 export const symbolFlowchartVarUsage_TysyDemo = Symbol('var_usage_tysy_demo') as InjectionKey<
   Ref<VariableUsage_TysyDemo>
 >
+
+// ---------- tysy_release ----------
+
+export const symbolL10nDataSingleLang_TysyRelease = Symbol(
+  'l10n_data_tysy_release',
+) as InjectionKey<Ref<L10nSingleLang_TysyRelease>>
+
+export const symbolFlowchartCatalog_TysyRelease = Symbol(
+  'flowchart_catalog_tysy_release',
+) as InjectionKey<Ref<CatalogData_TysyRelease>>
+
+export const symbolFlowchartMetadata_TysyRelease = Symbol(
+  'flowchart_metadata_tysy_release',
+) as InjectionKey<Ref<FlowchartMetadata_TysyRelease>>
+
+export const symbolExternalIndex_TysyRelease = Symbol(
+  'external_index_tysy_release',
+) as InjectionKey<Ref<TysyReleaseExternalIndex>>
 
 // ---------- aliya2_demo ----------
 

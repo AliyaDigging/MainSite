@@ -9,6 +9,7 @@ import { DLC_NODE_TYPES } from '../nodes/aliya1_android_dlc'
 import { YCYTX_5_NODE_TYPES } from '../nodes/ycytx_5'
 import { PLAYTEST_NODE_TYPES } from '../nodes/2361_playtest'
 import { TYSY_DEMO_NODE_TYPES } from '../nodes/tysy_demo'
+import { TYSY_RELEASE_NODE_TYPES } from '../nodes/tysy_release'
 import { ALIYA2_DEMO_NODE_TYPES } from '../nodes/aliya2_demo'
 
 import * as Aliya1Nodes from '../nodes/aliya1'
@@ -16,6 +17,7 @@ import * as DLCNodes from '../nodes/aliya1_android_dlc'
 import * as Ycytx5Nodes from '../nodes/ycytx_5'
 import * as Playtest_2361_Nodes from '../nodes/2361_playtest'
 import * as TysyDemoNodes from '../nodes/tysy_demo'
+import * as TysyReleaseNodes from '../nodes/tysy_release'
 import * as Aliya2DemoNodes from '../nodes/aliya2_demo'
 
 /**
@@ -196,6 +198,34 @@ registerGameConfig({
   },
   nodeTypes: [...TYSY_DEMO_NODE_TYPES],
   imageBasePath: '/aliya/tysy_demo/images/',
+})
+
+registerGameConfig({
+  gameId: 'tysy_release',
+  nodeComponents: {
+    NpcMessage: TysyReleaseNodes.NpcMessage,
+    PlayerMessage: TysyReleaseNodes.PlayerMessage,
+    SystemPrompt: TysyReleaseNodes.SystemPrompt,
+    PhotoMessage: TysyReleaseNodes.PhotoMessage,
+    MemeMessage: TysyReleaseNodes.MemeMessage,
+    Countdown: TysyReleaseNodes.Countdown,
+    ChoicesGroup: TysyReleaseNodes.ChoicesGroup,
+    PlayerChoice: TysyReleaseNodes.PlayerChoice,
+    PlayerInput: TysyReleaseNodes.PlayerInput,
+    StatusChange: TysyReleaseNodes.StatusChange,
+    AvatarChange: TysyReleaseNodes.AvatarChange,
+    MapTrigger: TysyReleaseNodes.MapTrigger,
+    AchievementUnlock: TysyReleaseNodes.AchievementUnlock,
+    LocationState: TysyReleaseNodes.LocationState,
+    GuideOverlay: TysyReleaseNodes.GuideOverlay,
+    Jump: TysyReleaseNodes.Jump,
+    BossFailure: TysyReleaseNodes.BossFailure,
+    Credits: TysyReleaseNodes.Credits,
+    Ending: TysyReleaseNodes.Ending,
+    SwitchDay: TysyReleaseNodes.SwitchDay,
+  },
+  nodeTypes: [...TYSY_RELEASE_NODE_TYPES],
+  imageBasePath: '/aliya/tysy_release/images/',
 })
 
 registerGameConfig({

@@ -9,6 +9,7 @@ import { getJson } from '@/utils/fetch'
 import Aliya1 from '@/components/view_resource/Aliya1.vue'
 import Ycytx5 from '@/components/view_resource/Ycytx5.vue'
 import TysyDemo from '@/components/view_resource/TysyDemo.vue'
+import TysyRelease from '@/components/view_resource/TysyRelease.vue'
 import Aliya2Demo from '@/components/view_resource/Aliya2Demo.vue'
 import GameAndVersionSelector from '@/components/GameAndVersionSelector.vue'
 import { useRoute, useRouter } from 'vue-router'
@@ -110,6 +111,11 @@ watch(
         />
         <TysyDemo
           v-else-if="gameId.toLowerCase() === 'tysy_demo'"
+          :game-id="gameId"
+          :version-id="versionId"
+        />
+        <TysyRelease
+          v-else-if="gameId.toLowerCase() === 'tysy_release'"
           :game-id="gameId"
           :version-id="versionId"
         />
